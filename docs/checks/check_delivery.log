@@ -65,7 +65,7 @@ PASS  21 site and design files scanned: no client name, no lorem ipsum, no real 
 
 7. delivery documents
 PASS  README.md present (4971 chars)
-PASS  SOLUTION.md present (5073 chars)
+PASS  SOLUTION.md present (5206 chars)
 PASS  CHANGELOG.md present (2919 chars)
 PASS  REVIEW.md present (2471 chars)
 PASS  assets.json present (459 chars)
