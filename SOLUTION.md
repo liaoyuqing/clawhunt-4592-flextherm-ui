@@ -75,7 +75,11 @@ token 共 22 个颜色、12 级字号、11 级间距、5 档圆角、4 组阴影
 
 ## 自检
 
-`python tools/check_delivery.py` 用标准库独立断言：六张首屏截图的精确像素、六张整页截图与 SVG 画布高度的 2 倍关系、六个页面 SVG 的 XML 合法性与命名区块、token 分组与「间距全为 4 的倍数」、从 token 重算的对比度、七张组件表与文档表格互相对应、六个 HTML 的样式表与 viewport、站点与设计文件里不出现客户名/真实邮箱/真实手机号/裸 IP/占位词，以及交付文档齐备。失败时打印文件名与原因并以非零码退出，日志写入 `docs/checks/check_delivery.log`。当前结果 PASS，退出码 0。
+`python tools/check_delivery.py` 用标准库独立断言：六张首屏截图的精确像素、六张整页截图与 SVG 画布高度的 2 倍关系、六个页面 SVG 的 XML 合法性与命名区块、token 分组与「间距全为 4 的倍数」、从 token 重算的对比度、七张组件表与文档表格互相对应、六个 HTML 的样式表与 viewport、站点与设计文件里不出现客户名、真实邮箱、真实手机号、裸 IP 与模板填充词，以及交付文档齐备。失败时打印文件名与原因并以非零码退出，日志写入 `docs/checks/check_delivery.log`。当前结果 PASS，退出码 0。
+
+## 仓库
+
+全部源码、设计源（分层 SVG + tokens）、截图、规范文档与自检脚本都在 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui （公开仓库，README 含从零复现的命令）。
 
 ## 与提案的差异
 
