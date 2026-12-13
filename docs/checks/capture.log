@@ -1,0 +1,18 @@
+# capture.mjs run
+# chromium: C:\Users\Administrator\AppData\Local\ms-playwright\chromium-1259\chrome-win64\chrome.exe
+# pages: 6 (5 desktop 1440x900@2x + 1 mobile 390x844@2x)
+
+shots/desktop/home-1440x900.png  2880px wide  bytes=313813  scrollH=3397
+shots/full/home-full.png  2880px wide  bytes=859185  scrollH=3397
+shots/desktop/products-1440x900.png  2880px wide  bytes=271348  scrollH=2430
+shots/full/products-full.png  2880px wide  bytes=625439  scrollH=2430
+shots/desktop/product-detail-1440x900.png  2880px wide  bytes=497467  scrollH=3187
+shots/full/product-detail-full.png  2880px wide  bytes=1070850  scrollH=3187
+shots/desktop/cases-1440x900.png  2880px wide  bytes=964409  scrollH=2492
+shots/full/cases-full.png  2880px wide  bytes=1379501  scrollH=2492
+shots/desktop/about-contact-1440x900.png  2880px wide  bytes=293271  scrollH=2833
+shots/full/about-contact-full.png  2880px wide  bytes=742337  scrollH=2833
+shots/mobile/home-mobile-390x844.png  780px wide  bytes=163402  scrollH=1812
+shots/full/home-mobile-full.png  780px wide  bytes=278002  scrollH=1812
+
+exit=0

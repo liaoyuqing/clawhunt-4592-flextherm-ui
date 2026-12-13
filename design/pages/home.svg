@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical - home - vector source, editable layers, 1440 x 3397 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3397" viewBox="0 0 1440 3397" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif">
+  <title>home</title>
+  <defs><linearGradient id="grad-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#0b6b78"/><stop offset="0.33" stop-color="#2e9baa"/><stop offset="0.67" stop-color="#c9803f"/><stop offset="1.00" stop-color="#e0a75f"/></linearGradient></defs>
+  <g id="page-home">
+    <g id="body-1">
+      <rect x="0" y="0" width="1440" height="3396.8" fill="#ffffff"/>
+      <g id="nav">
+        <rect x="0" y="0" width="1440" height="85" fill="#ffffff"/><rect x="0" y="84" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-1">
+          <g id="brand-1">
+<g id="art" transform="translate(120,27) scale(1,1)"><rect x=".75" y=".75" width="28.5" height="28.5" rx="6" fill="#0B6B78"></rect><path d="M7.2 19.4c2.2 0 2.6-6.2 4.8-6.2s2.6 9.2 4.8 9.2 2.6-8.2 4.8-8.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"></path></g>            <g id="wordmark-1">
+<text x="162" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" letter-spacing="2.5" xml:space="preserve">Therma</text>              <g id="span-1">
+<text x="240" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
+              </g>
+            </g>
+          </g>          <g id="nav-links-1">
+            <g id="nav-link-1">
+<text x="556.5" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Systems</text>
+            </g>            <g id="nav-link-2">
+<text x="644.7" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Services</text>
+            </g>            <g id="nav-link-3">
+<text x="733.2" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Evidence</text>
+            </g>            <g id="nav-link-4">
+<text x="826.5" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Company</text>
+            </g>
+          </g>          <g id="nav-cta-1">
+            <rect x="1159.2" y="19.6" width="160.8" height="1" fill="#101c24"/><rect x="1159.2" y="63.4" width="160.8" height="1" fill="#101c24"/><rect x="1159.2" y="19.6" width="1" height="44.8" fill="#101c24"/><rect x="1319" y="19.6" width="1" height="44.8" fill="#101c24"/>
+<text x="1178.2" y="45.4" font-family="system-ui" font-size="13" font-weight="600" fill="#101c24" xml:space="preserve">Book a briefing</text><g id="art" transform="translate(1289,36) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></g>
+          </g>
+        </g>
+      </g>      <g id="hero">
+        <rect x="0" y="85" width="1440" height="682" fill="#ffffff"/><rect x="0" y="766" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-2">
+          <g id="div-1">
+            <g id="eyebrow-1">
+<text x="120" y="160.7" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">Precision thermal therapy · since 2011</text>
+            </g>            <g id="display-1">
+<text x="120" y="237.7" font-family="system-ui" font-size="64" font-weight="600" fill="#101c24" letter-spacing="-2" xml:space="preserve">Thermal precision,</text><text x="120" y="302.9" font-family="system-ui" font-size="64" font-weight="600" fill="#101c24" letter-spacing="-2" xml:space="preserve">engineered for</text>              <g id="em-1">
+<text x="120" y="368.2" font-family="system-ui" font-size="64" font-weight="600" fill="#0b6b78" letter-spacing="-2" xml:space="preserve">human care</text>
+              </g><text x="476.8" y="368.2" font-family="system-ui" font-size="64" font-weight="600" fill="#101c24" letter-spacing="-2" xml:space="preserve">.</text>
+            </g>            <g id="lead-1">
+<text x="120" y="426.1" font-family="system-ui" font-size="18" font-weight="400" fill="#3e5261" xml:space="preserve">Warming, monitoring and far-infrared systems that hold</text><text x="120" y="455.3" font-family="system-ui" font-size="18" font-weight="400" fill="#3e5261" xml:space="preserve">a patient's core temperature inside ±0.1 °C — quietly, in</text><text x="120" y="484.4" font-family="system-ui" font-size="18" font-weight="400" fill="#3e5261" xml:space="preserve">42 countries.</text>
+            </g>            <g id="hero-actions-1">
+              <g id="btn-1">
+                <rect x="120" y="525.9" width="166.3" height="48" rx="2" fill="#0b6b78"/>
+<text x="145" y="553.7" font-family="system-ui" font-size="15" font-weight="600" fill="#ffffff" xml:space="preserve">Book a briefing</text>
+              </g>              <g id="btn-2">
+                <rect x="298.3" y="525.9" width="195.6" height="1" fill="#7e8d99"/><rect x="298.3" y="572.9" width="195.6" height="1" fill="#7e8d99"/><rect x="298.3" y="525.9" width="1" height="48" fill="#7e8d99"/><rect x="492.9" y="525.9" width="1" height="48" fill="#7e8d99"/>
+<text x="323.3" y="553.7" font-family="system-ui" font-size="15" font-weight="600" fill="#101c24" xml:space="preserve">Explore systems</text><g id="art" transform="translate(454.9,542.9) scale(1,1)"><path d="M2.5 7h9M8 3.5 11.5 7 8 10.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></g>
+              </g>
+            </g>            <g id="trust-1">
+              <rect x="120" y="629.9" width="640" height="1" fill="#e1e7eb"/>
+              <g id="trust-item-1">
+                <g id="trust-k-1">
+<text x="120" y="676.7" font-family="ui-monospace" font-size="20" font-weight="400" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">0.1 °C</text>
+                </g>                <g id="trust-v-1">
+<text x="120" y="703.8" font-family="system-ui" font-size="12" font-weight="400" fill="#647585" letter-spacing="0.1" xml:space="preserve">control accuracy</text>
+                </g>
+              </g>              <g id="trust-item-2">
+                <g id="trust-k-2">
+<text x="251.9" y="676.7" font-family="ui-monospace" font-size="20" font-weight="400" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">42</text>
+                </g>                <g id="trust-v-2">
+<text x="251.9" y="703.8" font-family="system-ui" font-size="12" font-weight="400" fill="#647585" letter-spacing="0.1" xml:space="preserve">countries deployed</text>
+                </g>
+              </g>              <g id="trust-item-3">
+                <g id="trust-k-3">
+<text x="400.4" y="676.7" font-family="ui-monospace" font-size="20" font-weight="400" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">8,400+</text>
+                </g>                <g id="trust-v-3">
+<text x="400.4" y="703.8" font-family="system-ui" font-size="12" font-weight="400" fill="#647585" letter-spacing="0.1" xml:space="preserve">units in clinical use</text>
+                </g>
+              </g>
+            </g>
+          </g>          <g id="panel-1">
+            <rect x="824" y="149" width="496" height="376.6" rx="4" fill="#0a141c"/>
+            <g id="panel-head-1">
+              <g id="span-2">
+<text x="848" y="183.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#7f97a4" letter-spacing="1.8" xml:space="preserve">Patient core · live</text>
+              </g>              <g id="panel-live-1">
+                <g id="dot-1">
+                  <rect x="1200.7" y="178.5" width="5" height="5" rx="50" fill="#7fc4ce"/>
+                </g><text x="1211.7" y="183.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#7fc4ce" letter-spacing="1.8" xml:space="preserve">Closed loop</text>
+              </g>
+            </g>            <g id="panel-read-1">
+              <g id="panel-num-1">
+<text x="848" y="243.3" font-family="ui-monospace" font-size="46" font-weight="400" fill="#ffffff" letter-spacing="-1.4" xml:space="preserve">36.8</text>
+              </g>              <g id="panel-unit-1">
+<text x="960.3" y="245.3" font-family="ui-monospace" font-size="13" font-weight="400" fill="#7f97a4" xml:space="preserve">°C</text>
+              </g>
+            </g>            <g id="panel-cap-1">
+<text x="848" y="272.2" font-family="system-ui" font-size="11" font-weight="400" fill="#7f97a4" letter-spacing="0.4" xml:space="preserve">SETPOINT 37.0 · Δ −0.2 · DRIFT 0.04 °C/h</text>
+            </g><g id="art" transform="translate(848,286.6) scale(1,1)">
+  <defs>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FC4CE" stop-opacity=".34"></stop>
+      <stop offset="1" stop-color="#7FC4CE" stop-opacity="0"></stop>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E8FA5"></stop><stop offset=".62" stop-color="#7FC4CE"></stop><stop offset="1" stop-color="#E0A75F"></stop>
+    </linearGradient>
+  </defs>
+  <g stroke="#22343F" stroke-width="1">
+    <path d="M0 24h440M0 58h440M0 92h440M0 126h440"></path>
+  </g>
+  <g stroke="#1A2C37" stroke-width="1" stroke-dasharray="2 4">
+    <path d="M88 0v150M176 0v150M264 0v150M352 0v150"></path>
+  </g>
+  <path d="M0 118 L24 114 L48 120 L72 108 L96 100 L120 104 L144 92 L168 88 L192 94 L216 80 L240 76 L264 82 L288 70 L312 66 L336 72 L360 58 L384 54 L408 60 L432 46 L440 44 L440 150 L0 150 Z" fill="url(#area)"></path>
+  <path d="M0 118 L24 114 L48 120 L72 108 L96 100 L120 104 L144 92 L168 88 L192 94 L216 80 L240 76 L264 82 L288 70 L312 66 L336 72 L360 58 L384 54 L408 60 L432 46 L440 44" fill="none" stroke="url(#stroke)" stroke-width="2" stroke-linejoin="round"></path>
+  <circle cx="440" cy="44" r="4" fill="#fff"></circle><circle cx="440" cy="44" r="8" fill="none" stroke="#7FC4CE" stroke-opacity=".5"></circle>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#5E7684" letter-spacing="1">
+    <text x="150" y="142">02:00</text><text x="300" y="142">04:00</text>
+  </g>
+</g>            <g id="panel-foot-1">
+              <rect x="848" y="446.6" width="448" height="1" fill="#22343f"/>
+              <g id="div-2">
+                <g id="span-3">
+<text x="848" y="471.2" font-family="ui-monospace" font-size="9" font-weight="400" fill="#5e7684" letter-spacing="1.4" xml:space="preserve">Mode</text>
+                </g>                <g id="b-1">
+<text x="848" y="493.3" font-family="ui-monospace" font-size="13" font-weight="500" fill="#d7e2e7" xml:space="preserve">Active warming</text>
+                </g>
+              </g>              <g id="div-3">
+                <g id="span-4">
+<text x="1001.3" y="471.2" font-family="ui-monospace" font-size="9" font-weight="400" fill="#5e7684" letter-spacing="1.4" xml:space="preserve">Loop</text>
+                </g>                <g id="b-2">
+<text x="1001.3" y="493.3" font-family="ui-monospace" font-size="13" font-weight="500" fill="#d7e2e7" xml:space="preserve">Closed</text>
+                </g>
+              </g>              <g id="div-4">
+                <g id="span-5">
+<text x="1154.7" y="471.2" font-family="ui-monospace" font-size="9" font-weight="400" fill="#5e7684" letter-spacing="1.4" xml:space="preserve">Uptime</text>
+                </g>                <g id="b-3">
+<text x="1154.7" y="493.3" font-family="ui-monospace" font-size="13" font-weight="500" fill="#d7e2e7" xml:space="preserve">99.98 %</text>
+                </g>
+              </g>
+            </g>            <g id="chip-float-1">
+              <rect x="798" y="348.4" width="170.5" height="59.2" rx="2" fill="#ffffff"/>
+              <g id="b-4">
+<text x="814" y="382.3" font-family="ui-monospace" font-size="15" font-weight="700" fill="#101c24" xml:space="preserve">±0.1 °C</text>
+              </g>              <g id="span-6">
+<text x="887.5" y="371.6" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">closed-loop</text><text x="887.5" y="389.2" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">accuracy</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-systems">
+        <g id="wrap-3">
+          <g id="sec-head-1">
+            <g id="div-5">
+              <g id="kicker-1">
+                <g id="kicker-line-1">
+                  <rect x="120" y="871.3" width="28" height="1" fill="#0b6b78"/>
+                </g>                <g id="eyebrow-2">
+<text x="160" y="874.7" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">01 — Systems</text>
+                </g>
+              </g>              <g id="h2-1">
+<text x="120" y="927.5" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">Three platforms. One</text><text x="120" y="966.3" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">thermal language.</text>
+              </g>
+            </g>            <g id="p-1">
+<text x="985.8" y="896" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">Every system shares the same control loop,</text><text x="985.8" y="920" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">the same interface grammar and the same</text><text x="985.8" y="944" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">service contract — so a ward can deploy</text><text x="985.8" y="968" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">one or all three.</text>
+            </g>
+          </g>          <g id="grid-1">
+            <g id="sys-1">
+              <rect x="120" y="1024.1" width="384" height="352" rx="4" fill="#ffffff"/><rect x="120" y="1024.1" width="384" height="1" fill="#e1e7eb"/><rect x="120" y="1375.1" width="384" height="1" fill="#e1e7eb"/><rect x="120" y="1024.1" width="1" height="352" fill="#e1e7eb"/><rect x="503" y="1024.1" width="1" height="352" fill="#e1e7eb"/>
+              <g id="sys-idx-1">
+<text x="155" y="1065.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.6" xml:space="preserve">WC—300</text>
+              </g>              <g id="sys-thumb-1">
+                <rect x="145" y="1049.1" width="334" height="132" rx="2" fill="#f4f7f8"/>
+<g id="art" transform="translate(252,1077.1) scale(1,1)"><rect x="8" y="6" width="104" height="64" rx="7" fill="#fff" stroke="#C9D4DA"></rect><rect x="16" y="14" width="60" height="34" rx="3" fill="#0A141C"></rect><path d="M20 36c4 0 5-9 9-9s5 13 9 13 5-11 9-11 5 7 9 7" fill="none" stroke="#7FC4CE" stroke-width="1.6" stroke-linecap="round"></path><rect x="16" y="54" width="18" height="5" rx="2.5" fill="#E1E7EB"></rect><rect x="38" y="54" width="10" height="5" rx="2.5" fill="#E1E7EB"></rect><circle cx="90" cy="26" r="9" fill="none" stroke="#0B6B78" stroke-width="1.4"></circle><circle cx="90" cy="26" r="3" fill="#0B6B78"></circle><rect x="80" y="44" width="20" height="3.5" rx="1.75" fill="#C9D4DA"></rect><rect x="80" y="52" width="14" height="3.5" rx="1.75" fill="#C9D4DA"></rect></g>
+              </g>              <g id="sys-body-1">
+                <g id="sys-name-1">
+                  <g id="h3-1">
+<text x="145" y="1221.4" font-family="system-ui" font-size="20" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">WarmCare 300</text>
+                  </g>                  <g id="sys-sku-1">
+<text x="389.8" y="1222.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1" xml:space="preserve">PERIOPERATIVE</text>
+                  </g>
+                </g>                <g id="p-2">
+<text x="145" y="1253.2" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Forced-air warming with six blanket profiles and</text><text x="145" y="1275.6" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">0.1 °C resolution across the whole dose range.</text>
+                </g>
+              </g>              <g id="sys-foot-1">
+                <g id="chips-1">
+                  <g id="chip-1">
+                    <rect x="145" y="1325.1" width="65.2" height="26" rx="999" fill="#ffffff"/><rect x="145" y="1325.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="145" y="1350.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="145" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="209.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="155" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">MDR IIa</text>
+                  </g>                  <g id="chip-2">
+                    <rect x="216.2" y="1325.1" width="71.7" height="26" rx="999" fill="#ffffff"/><rect x="216.2" y="1325.1" width="71.7" height="1" fill="#e1e7eb"/><rect x="216.2" y="1350.1" width="71.7" height="1" fill="#e1e7eb"/><rect x="216.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="286.9" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="226.2" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">11 modes</text>
+                  </g>
+                </g>                <g id="link-arrow-1">
+<text x="424.8" y="1342" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" xml:space="preserve">View</text><g id="art" transform="translate(467,1332.1) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></g>
+                </g>
+              </g>
+            </g>            <g id="sys-2">
+              <rect x="528" y="1024.1" width="384" height="352" rx="4" fill="#ffffff"/><rect x="528" y="1024.1" width="384" height="1" fill="#e1e7eb"/><rect x="528" y="1375.1" width="384" height="1" fill="#e1e7eb"/><rect x="528" y="1024.1" width="1" height="352" fill="#e1e7eb"/><rect x="911" y="1024.1" width="1" height="352" fill="#e1e7eb"/>
+              <g id="sys-idx-2">
+<text x="563" y="1065.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.6" xml:space="preserve">TS—100</text>
+              </g>              <g id="sys-thumb-2">
+                <rect x="553" y="1049.1" width="334" height="132" rx="2" fill="#f4f7f8"/>
+<g id="art" transform="translate(660,1077.1) scale(1,1)"><circle cx="60" cy="38" r="27" fill="none" stroke="#C9D4DA"></circle><circle cx="60" cy="38" r="18" fill="#fff" stroke="#0B6B78" stroke-width="1.4"></circle><circle cx="60" cy="38" r="4" fill="#0B6B78"></circle><path d="M60 4v14M60 58v14M26 38h14M80 38h14" stroke="#C9D4DA" stroke-width="1.4" stroke-linecap="round"></path><path d="M60 20a18 18 0 0 1 15.6 9" fill="none" stroke="#A9642A" stroke-width="2" stroke-linecap="round"></path></g>
+              </g>              <g id="sys-body-2">
+                <g id="sys-name-2">
+                  <g id="h3-2">
+<text x="553" y="1221.4" font-family="system-ui" font-size="20" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">ThermaScan</text>
+                  </g>                  <g id="sys-sku-2">
+<text x="818.4" y="1222.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1" xml:space="preserve">MONITORING</text>
+                  </g>
+                </g>                <g id="p-3">
+<text x="553" y="1253.2" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Continuous core-temperature monitoring with</text><text x="553" y="1275.6" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">predictive drift alerts before the trend</text><text x="553" y="1298" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">becomes a risk.</text>
+                </g>
+              </g>              <g id="sys-foot-2">
+                <g id="chips-2">
+                  <g id="chip-3">
+                    <rect x="553" y="1325.1" width="65.2" height="26" rx="999" fill="#ffffff"/><rect x="553" y="1325.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="553" y="1350.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="553" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="617.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="563" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">MDR IIa</text>
+                  </g>                  <g id="chip-4">
+                    <rect x="624.2" y="1325.1" width="84.6" height="26" rx="999" fill="#ffffff"/><rect x="624.2" y="1325.1" width="84.6" height="1" fill="#e1e7eb"/><rect x="624.2" y="1350.1" width="84.6" height="1" fill="#e1e7eb"/><rect x="624.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="707.8" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="634.2" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">HL7 / FHIR</text>
+                  </g>
+                </g>                <g id="link-arrow-2">
+<text x="832.8" y="1342" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" xml:space="preserve">View</text><g id="art" transform="translate(875,1332.1) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></g>
+                </g>
+              </g>
+            </g>            <g id="sys-3">
+              <rect x="936" y="1024.1" width="384" height="352" rx="4" fill="#ffffff"/><rect x="936" y="1024.1" width="384" height="1" fill="#e1e7eb"/><rect x="936" y="1375.1" width="384" height="1" fill="#e1e7eb"/><rect x="936" y="1024.1" width="1" height="352" fill="#e1e7eb"/><rect x="1319" y="1024.1" width="1" height="352" fill="#e1e7eb"/>
+              <g id="sys-idx-3">
+<text x="971" y="1065.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.6" xml:space="preserve">IT—700</text>
+              </g>              <g id="sys-thumb-3">
+                <rect x="961" y="1049.1" width="334" height="132" rx="2" fill="#f4f7f8"/>
+<g id="art" transform="translate(1068,1077.1) scale(1,1)"><rect x="24" y="10" width="72" height="56" rx="4" fill="#fff" stroke="#C9D4DA"></rect><path d="M36 24h48M36 32h48M36 40h48M36 48h48" stroke="#E1E7EB" stroke-width="2"></path><circle cx="42" cy="24" r="3" fill="#A9642A"></circle><circle cx="58" cy="32" r="3" fill="#C9803F"></circle><circle cx="70" cy="40" r="3" fill="#E0A75F"></circle><circle cx="48" cy="48" r="3" fill="#0B6B78"></circle><path d="M12 20c6 4 6 32 0 36M108 20c-6 4-6 32 0 36" fill="none" stroke="#7FC4CE" stroke-width="1.4" stroke-linecap="round"></path></g>
+              </g>              <g id="sys-body-3">
+                <g id="sys-name-3">
+                  <g id="h3-3">
+<text x="961" y="1221.4" font-family="system-ui" font-size="20" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">InfraTherapy 7</text>
+                  </g>                  <g id="sys-sku-3">
+<text x="1212.7" y="1222.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1" xml:space="preserve">FAR-INFRARED</text>
+                  </g>
+                </g>                <g id="p-4">
+<text x="961" y="1253.2" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Eight-zone far-infrared panel with timed</text><text x="961" y="1275.6" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">protocols for rehabilitation and</text><text x="961" y="1298" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">post-operative recovery.</text>
+                </g>
+              </g>              <g id="sys-foot-3">
+                <g id="chips-3">
+                  <g id="chip-5">
+                    <rect x="961" y="1325.1" width="65.2" height="26" rx="999" fill="#ffffff"/><rect x="961" y="1325.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="961" y="1350.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="961" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="1025.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="971" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">MDR IIa</text>
+                  </g>                  <g id="chip-6">
+                    <rect x="1032.2" y="1325.1" width="65.2" height="26" rx="999" fill="#ffffff"/><rect x="1032.2" y="1325.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="1032.2" y="1350.1" width="65.2" height="1" fill="#e1e7eb"/><rect x="1032.2" y="1325.1" width="1" height="26" fill="#e1e7eb"/><rect x="1096.4" y="1325.1" width="1" height="26" fill="#e1e7eb"/>
+<text x="1042.2" y="1340.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.6" xml:space="preserve">8 zones</text>
+                  </g>
+                </g>                <g id="link-arrow-3">
+<text x="1240.8" y="1342" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" xml:space="preserve">View</text><g id="art" transform="translate(1283,1332.1) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-principle">
+        <rect x="0" y="1472.1" width="1440" height="438.8" fill="#0a141c"/>
+        <g id="wrap-4">
+          <g id="div-6">
+            <g id="kicker-2">
+              <g id="kicker-line-2">
+                <rect x="120" y="1576.4" width="28" height="1" fill="#7fc4ce"/>
+              </g>              <g id="eyebrow-3">
+<text x="160" y="1579.8" font-family="ui-monospace" font-size="11" font-weight="500" fill="#7fc4ce" letter-spacing="2.2" xml:space="preserve">02 — Principle</text>
+              </g>
+            </g>            <g id="h2-2">
+<text x="120" y="1637.8" font-family="system-ui" font-size="40" font-weight="600" fill="#ffffff" letter-spacing="-1" xml:space="preserve">Temperature is a clinical</text><text x="120" y="1684.2" font-family="system-ui" font-size="40" font-weight="600" fill="#ffffff" letter-spacing="-1" xml:space="preserve">variable. We treat it</text><text x="120" y="1730.6" font-family="system-ui" font-size="40" font-weight="600" fill="#ffffff" letter-spacing="-1" xml:space="preserve">like one.</text>
+            </g>            <g id="thermal-1">
+              <rect x="120" y="1782.9" width="648.6" height="6" rx="99" fill="url(#grad-1)"/>
+            </g>            <g id="thermal-legend-1">
+              <g id="span-7">
+<text x="120" y="1809.3" font-family="ui-monospace" font-size="10" font-weight="400" fill="#5e7684" letter-spacing="1.2" xml:space="preserve">18 °C COOL</text>
+              </g>              <g id="span-8">
+<text x="426.7" y="1809.3" font-family="ui-monospace" font-size="10" font-weight="400" fill="#5e7684" letter-spacing="1.2" xml:space="preserve">31 °C</text>
+              </g>              <g id="span-9">
+<text x="698" y="1809.3" font-family="ui-monospace" font-size="10" font-weight="400" fill="#5e7684" letter-spacing="1.2" xml:space="preserve">44 °C WARM</text>
+              </g>
+            </g>
+          </g>          <g id="state-facts-1">
+            <g id="fact-1">
+              <rect x="840.6" y="1568.1" width="219.7" height="1" fill="#22343f"/>
+              <g id="b-5">
+<text x="840.6" y="1616.7" font-family="ui-monospace" font-size="26" font-weight="500" fill="#ffffff" letter-spacing="-0.5" xml:space="preserve">0.1 °C</text>
+              </g>              <g id="span-10">
+<text x="840.6" y="1648.7" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">Closed-loop resolution, verified at 1</text><text x="840.6" y="1666.7" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">Hz sampling</text>
+              </g>
+            </g>            <g id="fact-2">
+              <rect x="1100.3" y="1568.1" width="219.7" height="1" fill="#22343f"/>
+              <g id="b-6">
+<text x="1100.3" y="1616.7" font-family="ui-monospace" font-size="26" font-weight="500" fill="#ffffff" letter-spacing="-0.5" xml:space="preserve">12 yrs</text>
+              </g>              <g id="span-11">
+<text x="1100.3" y="1648.7" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">Of thermal engineering, one product</text><text x="1100.3" y="1666.7" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">family</text>
+              </g>
+            </g>            <g id="fact-3">
+              <rect x="840.6" y="1700.5" width="219.7" height="1" fill="#22343f"/>
+              <g id="b-7">
+<text x="840.6" y="1749.1" font-family="ui-monospace" font-size="26" font-weight="500" fill="#ffffff" letter-spacing="-0.5" xml:space="preserve">42</text>
+              </g>              <g id="span-12">
+<text x="840.6" y="1781.1" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">Countries with installed clinical base</text>
+              </g>
+            </g>            <g id="fact-4">
+              <rect x="1100.3" y="1700.5" width="219.7" height="1" fill="#22343f"/>
+              <g id="b-8">
+<text x="1100.3" y="1749.1" font-family="ui-monospace" font-size="26" font-weight="500" fill="#ffffff" letter-spacing="-0.5" xml:space="preserve">98.6 %</text>
+              </g>              <g id="span-13">
+<text x="1100.3" y="1781.1" font-family="system-ui" font-size="12" font-weight="400" fill="#7f97a4" xml:space="preserve">First-visit service resolution, 2025</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-cases">
+        <g id="wrap-5">
+          <g id="sec-head-2">
+            <g id="div-7">
+              <g id="kicker-3">
+                <g id="kicker-line-3">
+                  <rect x="120" y="2015.2" width="28" height="1" fill="#0b6b78"/>
+                </g>                <g id="eyebrow-4">
+<text x="160" y="2018.6" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">03 — Evidence</text>
+                </g>
+              </g>              <g id="h2-3">
+<text x="120" y="2071.4" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">Measured in theatres, not in</text><text x="120" y="2110.1" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">decks.</text>
+              </g>
+            </g>            <g id="link-arrow-4">
+<text x="1192.2" y="2112.7" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" xml:space="preserve">All case studies</text><g id="art" transform="translate(1308,2102.8) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></g>
+            </g>
+          </g>          <g id="grid-2">
+            <g id="case-1">
+              <rect x="120" y="2168" width="384" height="447.1" rx="4" fill="#ffffff"/><rect x="120" y="2168" width="384" height="1" fill="#e1e7eb"/><rect x="120" y="2614.1" width="384" height="1" fill="#e1e7eb"/><rect x="120" y="2168" width="1" height="447.1" fill="#e1e7eb"/><rect x="503" y="2168" width="1" height="447.1" fill="#e1e7eb"/>
+              <g id="case-art-1">
+                <rect x="121" y="2169" width="382" height="188" fill="#f4f7f8"/>
+<g id="art" transform="translate(121,2169) scale(1,1)"><rect width="380" height="188" fill="#F4F7F8"></rect><g stroke="#DCE5E9"><path d="M0 47h380M0 94h380M0 141h380M76 0v188M152 0v188M228 0v188M304 0v188"></path></g><path d="M0 132c34 0 40-42 74-42s40 58 74 58 40-70 74-70 40 34 74 34 40-18 84-18" fill="none" stroke="#0B6B78" stroke-width="2.2"></path><circle cx="296" cy="112" r="5" fill="#A9642A"></circle><g font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#8FA3AE" letter-spacing="1"><text x="16" y="24">RECOVERY BAY · 06:00—12:00</text></g></g>
+              </g>              <g id="case-body-1">
+                <g id="case-meta-1">
+                  <g id="span-14">
+<text x="145" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Acute care</text>
+                  </g>                  <g id="span-15">
+<text x="225.6" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">·</text>
+                  </g>                  <g id="span-16">
+<text x="242.7" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Singapore</text>
+                  </g>
+                </g>                <g id="h3-4">
+<text x="145" y="2426.5" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">Normothermia protocol across</text><text x="145" y="2452.2" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">14 theatres</text>
+                </g>                <g id="p-5">
+<text x="145" y="2484.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">A single warming standard replaced four local</text><text x="145" y="2504.8" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">practices and cut unplanned hypothermia events.</text>
+                </g>                <g id="case-kpi-1">
+                  <rect x="145" y="2529.9" width="334" height="1" fill="#e1e7eb"/>
+                  <g id="div-8">
+                    <g id="b-9">
+<text x="145" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">−41 %</text>
+                    </g>                    <g id="span-17">
+<text x="145" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">hypothermia</text>
+                    </g>
+                  </g>                  <g id="div-9">
+                    <g id="b-10">
+<text x="252.6" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">14</text>
+                    </g>                    <g id="span-18">
+<text x="252.6" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">theatres</text>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="case-2">
+              <rect x="528" y="2168" width="384" height="447.1" rx="4" fill="#ffffff"/><rect x="528" y="2168" width="384" height="1" fill="#e1e7eb"/><rect x="528" y="2614.1" width="384" height="1" fill="#e1e7eb"/><rect x="528" y="2168" width="1" height="447.1" fill="#e1e7eb"/><rect x="911" y="2168" width="1" height="447.1" fill="#e1e7eb"/>
+              <g id="case-art-2">
+                <rect x="529" y="2169" width="382" height="188" fill="#f4f7f8"/>
+<g id="art" transform="translate(529,2169) scale(1,1)"><rect width="380" height="188" fill="#F4F7F8"></rect><g fill="#DCE5E9"><rect x="46" y="110" width="26" height="58"></rect><rect x="86" y="88" width="26" height="80"></rect><rect x="126" y="64" width="26" height="104"></rect><rect x="166" y="96" width="26" height="72"></rect><rect x="206" y="48" width="26" height="120"></rect><rect x="246" y="76" width="26" height="92"></rect><rect x="286" y="40" width="26" height="128"></rect></g><rect x="206" y="48" width="26" height="120" fill="#0B6B78"></rect><path d="M40 176h300" stroke="#C9D4DA"></path><g font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#8FA3AE" letter-spacing="1"><text x="46" y="32">THERMAL DOSE / ZONE</text></g></g>
+              </g>              <g id="case-body-2">
+                <g id="case-meta-2">
+                  <g id="span-19">
+<text x="553" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Rehabilitation</text>
+                  </g>                  <g id="span-20">
+<text x="661.8" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">·</text>
+                  </g>                  <g id="span-21">
+<text x="678.9" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Munich</text>
+                  </g>
+                </g>                <g id="h3-5">
+<text x="553" y="2426.5" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">Far-infrared dosing for post-op</text><text x="553" y="2452.2" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">recovery</text>
+                </g>                <g id="p-6">
+<text x="553" y="2484.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Eight-zone panels replaced manual heat packs; protocol</text><text x="553" y="2504.8" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">adherence rose without extra staff time.</text>
+                </g>                <g id="case-kpi-2">
+                  <rect x="553" y="2529.9" width="334" height="1" fill="#e1e7eb"/>
+                  <g id="div-10">
+                    <g id="b-11">
+<text x="553" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">+27 %</text>
+                    </g>                    <g id="span-22">
+<text x="553" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">adherence</text>
+                    </g>
+                  </g>                  <g id="div-11">
+                    <g id="b-12">
+<text x="646.4" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">38</text>
+                    </g>                    <g id="span-23">
+<text x="646.4" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">beds</text>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="case-3">
+              <rect x="936" y="2168" width="384" height="447.1" rx="4" fill="#ffffff"/><rect x="936" y="2168" width="384" height="1" fill="#e1e7eb"/><rect x="936" y="2614.1" width="384" height="1" fill="#e1e7eb"/><rect x="936" y="2168" width="1" height="447.1" fill="#e1e7eb"/><rect x="1319" y="2168" width="1" height="447.1" fill="#e1e7eb"/>
+              <g id="case-art-3">
+                <rect x="937" y="2169" width="382" height="188" fill="#f4f7f8"/>
+<g id="art" transform="translate(937,2169) scale(1,1)"><rect width="380" height="188" fill="#F4F7F8"></rect><g fill="none" stroke="#C9D4DA"><circle cx="190" cy="94" r="78"></circle><circle cx="190" cy="94" r="56"></circle><circle cx="190" cy="94" r="34"></circle></g><circle cx="190" cy="94" r="12" fill="#0A141C"></circle><circle cx="152" cy="62" r="6" fill="#0B6B78"></circle><circle cx="228" cy="120" r="6" fill="#0B6B78"></circle><circle cx="240" cy="66" r="4" fill="#A9642A"></circle><g font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#8FA3AE" letter-spacing="1"><text x="24" y="32">SENSOR NETWORK / WARD 9</text></g></g>
+              </g>              <g id="case-body-3">
+                <g id="case-meta-3">
+                  <g id="span-24">
+<text x="961" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Monitoring</text>
+                  </g>                  <g id="span-25">
+<text x="1041.6" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">·</text>
+                  </g>                  <g id="span-26">
+<text x="1058.7" y="2391.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.2" xml:space="preserve">Shanghai</text>
+                  </g>
+                </g>                <g id="h3-6">
+<text x="961" y="2426.5" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">Continuous monitoring on a</text><text x="961" y="2452.2" font-family="system-ui" font-size="19" font-weight="600" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">60-bed ward</text>
+                </g>                <g id="p-7">
+<text x="961" y="2484.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Drift alerts moved from chart review to the bedside,</text><text x="961" y="2504.8" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">with a documented handover trail.</text>
+                </g>                <g id="case-kpi-3">
+                  <rect x="961" y="2529.9" width="334" height="1" fill="#e1e7eb"/>
+                  <g id="div-12">
+                    <g id="b-13">
+<text x="961" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">2.4 min</text>
+                    </g>                    <g id="span-27">
+<text x="961" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">alert latency</text>
+                    </g>
+                  </g>                  <g id="div-13">
+                    <g id="b-14">
+<text x="1073.8" y="2562.8" font-family="ui-monospace" font-size="17" font-weight="500" fill="#0b6b78" xml:space="preserve">60</text>
+                    </g>                    <g id="span-28">
+<text x="1073.8" y="2584.5" font-family="system-ui" font-size="10" font-weight="400" fill="#647585" letter-spacing="0.8" xml:space="preserve">beds</text>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-cta">
+        <rect x="0" y="3075.8" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-6">
+          <g id="div-14">
+            <g id="kicker-4">
+              <g id="kicker-line-4">
+                <rect x="120" y="2807.4" width="28" height="1" fill="#0b6b78"/>
+              </g>              <g id="eyebrow-5">
+<text x="160" y="2810.8" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">04 — Next step</text>
+              </g>
+            </g>            <g id="h2-4">
+<text x="120" y="2871.4" font-family="system-ui" font-size="44" font-weight="600" fill="#101c24" letter-spacing="-1.3" xml:space="preserve">Bring thermal precision</text><text x="120" y="2919.8" font-family="system-ui" font-size="44" font-weight="600" fill="#101c24" letter-spacing="-1.3" xml:space="preserve">to your next</text><text x="120" y="2968.2" font-family="system-ui" font-size="44" font-weight="600" fill="#101c24" letter-spacing="-1.3" xml:space="preserve">ward.</text>
+            </g>
+          </g>          <g id="cta-side-1">
+            <g id="p-8">
+<text x="865.6" y="2855.7" font-family="system-ui" font-size="14" font-weight="400" fill="#647585" xml:space="preserve">A 30-minute briefing with a clinical</text><text x="865.6" y="2878.1" font-family="system-ui" font-size="14" font-weight="400" fill="#647585" xml:space="preserve">specialist: your protocols, our dose</text><text x="865.6" y="2900.5" font-family="system-ui" font-size="14" font-weight="400" fill="#647585" xml:space="preserve">ranges, a written gap note.</text>
+            </g>            <g id="btn-3">
+              <rect x="865.6" y="2925.8" width="166.3" height="48" rx="2" fill="#0b6b78"/>
+<text x="890.6" y="2953.7" font-family="system-ui" font-size="15" font-weight="600" fill="#ffffff" xml:space="preserve">Book a briefing</text>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="footer">
+        <rect x="0" y="3076.8" width="1440" height="320" fill="#0a141c"/>
+        <g id="wrap-7">
+          <g id="foot-grid-1">
+            <g id="foot-brand-1">
+              <g id="brand-2">
+<g id="art" transform="translate(120,3140.8) scale(1,1)"><rect x=".75" y=".75" width="28.5" height="28.5" rx="6" fill="#0B6B78"></rect><path d="M7.2 19.4c2.2 0 2.6-6.2 4.8-6.2s2.6 9.2 4.8 9.2 2.6-8.2 4.8-8.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"></path></g>                <g id="wordmark-2">
+<text x="162" y="3159.7" font-family="system-ui" font-size="14" font-weight="600" fill="#ffffff" letter-spacing="2.5" xml:space="preserve">Therma</text>                  <g id="span-29">
+<text x="240" y="3159.7" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
+                  </g>
+                </g>
+              </g>              <g id="p-9">
+<text x="120" y="3200.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">Thermal therapy, patient monitoring</text><text x="120" y="3221.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">and far-infrared systems for clinical</text><text x="120" y="3243" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">teams. Engineered in Shanghai,</text><text x="120" y="3264.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">serviced worldwide.</text>
+              </g>
+            </g>            <g id="div-15">
+              <g id="h4-1">
+<text x="535.6" y="3149.2" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Systems</text>
+              </g>              <g id="ul-1">
+                <g id="li-1">
+                  <g id="a-1">
+<text x="535.6" y="3182.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">WarmCare 300</text>
+                  </g>
+                </g>                <g id="li-2">
+                  <g id="a-2">
+<text x="535.6" y="3208.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">ThermaScan</text>
+                  </g>
+                </g>                <g id="li-3">
+                  <g id="a-3">
+<text x="535.6" y="3235" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">InfraTherapy 7</text>
+                  </g>
+                </g>                <g id="li-4">
+                  <g id="a-4">
+<text x="535.6" y="3261.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">ThermaFlow</text>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="div-16">
+              <g id="h4-2">
+<text x="810.4" y="3149.2" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Company</text>
+              </g>              <g id="ul-2">
+                <g id="li-5">
+                  <g id="a-5">
+<text x="810.4" y="3182.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">About</text>
+                  </g>
+                </g>                <g id="li-6">
+                  <g id="a-6">
+<text x="810.4" y="3208.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Evidence</text>
+                  </g>
+                </g>                <g id="li-7">
+                  <g id="a-7">
+<text x="810.4" y="3235" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Services</text>
+                  </g>
+                </g>                <g id="li-8">
+                  <g id="a-8">
+<text x="810.4" y="3261.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Contact</text>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="div-17">
+              <g id="h4-3">
+<text x="1085.2" y="3149.2" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Contact</text>
+              </g>              <g id="ul-3">
+                <g id="li-9">
+<text x="1085.2" y="3182.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">hello@thermacare.example</text>
+                </g>                <g id="li-10">
+<text x="1085.2" y="3208.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">+1 555 0100</text>
+                </g>                <g id="li-11">
+<text x="1085.2" y="3235" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Shanghai · Singapore · Munich</text>
+                </g>
+              </g>
+            </g>
+          </g>          <g id="foot-base-1">
+            <rect x="120" y="3319.8" width="1200" height="1" fill="#22343f"/>
+            <g id="span-30">
+<text x="120" y="3351.2" font-family="ui-monospace" font-size="10" font-weight="400" fill="#4e6673" letter-spacing="1" xml:space="preserve">© 2026 THERMACARE MEDICAL SYSTEMS</text>
+            </g>            <g id="span-31">
+<text x="1025" y="3351.2" font-family="ui-monospace" font-size="10" font-weight="400" fill="#4e6673" letter-spacing="1" xml:space="preserve">MDR 2017/745 · ISO 13485:2016 · IEC 60601-1</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

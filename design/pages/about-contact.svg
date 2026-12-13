@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical - about-contact - vector source, editable layers, 1440 x 2833 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2833" viewBox="0 0 1440 2833" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif">
+  <title>about-contact</title>
+  <defs></defs>
+  <g id="page-about-contact">
+    <g id="body-1">
+      <rect x="0" y="0" width="1440" height="2833.3" fill="#ffffff"/>
+      <g id="nav">
+        <rect x="0" y="0" width="1440" height="85" fill="#ffffff"/><rect x="0" y="84" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-1">
+          <g id="brand-1">
+<g id="art" transform="translate(120,27) scale(1,1)"><rect x=".75" y=".75" width="28.5" height="28.5" rx="6" fill="#0B6B78"></rect><path d="M7.2 19.4c2.2 0 2.6-6.2 4.8-6.2s2.6 9.2 4.8 9.2 2.6-8.2 4.8-8.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"></path></g>            <g id="wordmark-1">
+<text x="162" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" letter-spacing="2.5" xml:space="preserve">Therma</text>              <g id="span-1">
+<text x="240" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
+              </g>
+            </g>
+          </g>          <g id="nav-links-1">
+            <g id="nav-link-1">
+<text x="555.1" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Systems</text>
+            </g>            <g id="nav-link-2">
+<text x="643.3" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Services</text>
+            </g>            <g id="nav-link-3">
+<text x="731.8" y="45.9" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Evidence</text>
+            </g>            <g id="nav-link-4">
+<text x="825.1" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" xml:space="preserve">Company</text>
+            </g>
+          </g>          <g id="nav-cta-1">
+            <rect x="1159.2" y="19.6" width="160.8" height="1" fill="#101c24"/><rect x="1159.2" y="63.4" width="160.8" height="1" fill="#101c24"/><rect x="1159.2" y="19.6" width="1" height="44.8" fill="#101c24"/><rect x="1319" y="19.6" width="1" height="44.8" fill="#101c24"/>
+<text x="1178.2" y="45.4" font-family="system-ui" font-size="13" font-weight="600" fill="#101c24" xml:space="preserve">Book a briefing</text><g id="art" transform="translate(1289,36) scale(1,1)"><path d="M2 6h7M6 2.5 9.5 6 6 9.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></g>
+          </g>
+        </g>
+      </g>      <g id="page-head">
+        <rect x="0" y="343.3" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-2">
+          <g id="crumb-1">
+            <g id="span-2">
+<text x="120" y="135.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#c9d4da" letter-spacing="1.4" xml:space="preserve">Home</text>
+            </g>            <g id="i-1">
+<text x="159" y="135.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">/</text>
+            </g><text x="176.3" y="135.4" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">Company</text>
+          </g>          <g id="phead-row-1">
+            <g id="h1-1">
+<text x="120" y="218.2" font-family="system-ui" font-size="54" font-weight="600" fill="#101c24" letter-spacing="-1.7" xml:space="preserve">A company that only</text><text x="120" y="274.3" font-family="system-ui" font-size="54" font-weight="600" fill="#101c24" letter-spacing="-1.7" xml:space="preserve">does temperature.</text>
+            </g>            <g id="p-1">
+<text x="968.2" y="204.2" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">One product family since 2011. No portfolio</text><text x="968.2" y="228.9" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">expansion, no adjacent categories —</text><text x="968.2" y="253.7" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">thermal control, monitoring and the service</text><text x="968.2" y="278.4" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">contract around it.</text>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-position">
+        <g id="about-lead-1">
+          <g id="kicker-1">
+            <g id="kicker-line-1">
+              <rect x="120" y="424.6" width="28" height="1" fill="#0b6b78"/>
+            </g>            <g id="eyebrow-1">
+<text x="160" y="428" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">01 — Position</text>
+            </g>
+          </g>          <g id="p-2">
+<text x="120" y="470.3" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">ThermaCARE started in a shared operating theatre in 2011,</text><text x="120" y="499.2" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">with a question that has not really changed: why does a</text><text x="120" y="528.1" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">patient's temperature drift when everything else in the</text><text x="120" y="557" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">room is controlled to the decimal?</text>
+          </g>          <g id="p-3">
+<text x="120" y="601.9" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">We build the loop that answers it — a warming platform, a</text><text x="120" y="630.8" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">monitoring platform, a far-infrared panel and the service</text><text x="120" y="659.7" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">layer that keeps all three calibrated. Everything is designed</text><text x="120" y="688.6" font-family="system-ui" font-size="17" font-weight="400" fill="#3e5261" xml:space="preserve">in Shanghai and assembled within 400 km of it.</text>
+          </g>          <g id="about-stats-1">
+            <g id="div-1">
+              <rect x="120" y="731" width="238" height="1" fill="#e1e7eb"/>
+              <g id="b-1">
+<text x="120" y="769.9" font-family="ui-monospace" font-size="22" font-weight="500" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">2011</text>
+              </g>              <g id="span-3">
+<text x="120" y="798.4" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">FOUNDED · SHANGHAI</text>
+              </g>
+            </g>            <g id="div-2">
+              <rect x="386" y="731" width="238" height="1" fill="#e1e7eb"/>
+              <g id="b-2">
+<text x="386" y="769.9" font-family="ui-monospace" font-size="22" font-weight="500" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">1,090</text>
+              </g>              <g id="span-4">
+<text x="386" y="798.4" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">STAFF ACROSS 3 HUBS</text>
+              </g>
+            </g>            <g id="div-3">
+              <rect x="120" y="820.8" width="238" height="1" fill="#e1e7eb"/>
+              <g id="b-3">
+<text x="120" y="859.7" font-family="ui-monospace" font-size="22" font-weight="500" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">8,400+</text>
+              </g>              <g id="span-5">
+<text x="120" y="888.2" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">UNITS IN CLINICAL USE</text>
+              </g>
+            </g>            <g id="div-4">
+              <rect x="386" y="820.8" width="238" height="1" fill="#e1e7eb"/>
+              <g id="b-4">
+<text x="386" y="859.7" font-family="ui-monospace" font-size="22" font-weight="500" fill="#101c24" letter-spacing="-0.4" xml:space="preserve">42</text>
+              </g>              <g id="span-6">
+<text x="386" y="888.2" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" letter-spacing="0.2" xml:space="preserve">COUNTRIES SERVED</text>
+              </g>
+            </g>
+          </g>          <g id="p-4">
+            <rect x="120" y="936.6" width="504" height="1" fill="#e1e7eb"/>
+<text x="120" y="976.4" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Regulatory: MDR 2017/745 class IIa, ISO 13485:2016, IEC 60601-1. Notified body</text><text x="120" y="998.5" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">0086. Not a substitute for clinical judgement.</text>
+          </g>
+        </g>        <g id="div-5">
+          <g id="kicker-2">
+            <g id="kicker-line-2">
+              <rect x="704" y="424.6" width="28" height="1" fill="#0b6b78"/>
+            </g>            <g id="eyebrow-2">
+<text x="744" y="428" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">02 — Milestones</text>
+            </g>
+          </g>          <g id="tl-1">
+            <g id="tl-i-1">
+              <g id="b-5">
+<text x="731" y="477.6" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="1.3" xml:space="preserve">2011</text>
+              </g>              <g id="h3-1">
+<text x="731" y="504.1" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Founded in Shanghai</text>
+              </g>              <g id="p-5">
+<text x="731" y="528.9" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">First forced-air prototype built with a theatre team at</text><text x="731" y="549.7" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">a 600-bed teaching hospital.</text>
+              </g>
+            </g>            <g id="tl-i-2">
+              <g id="b-6">
+<text x="731" y="604.4" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="1.3" xml:space="preserve">2015</text>
+              </g>              <g id="h3-2">
+<text x="731" y="630.9" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">CE marking, first export</text>
+              </g>              <g id="p-6">
+<text x="731" y="655.6" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Class IIa certification and the first 40 units shipped to</text><text x="731" y="676.4" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Southeast Asia.</text>
+              </g>
+            </g>            <g id="tl-i-3">
+              <g id="b-7">
+<text x="731" y="731.2" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="1.3" xml:space="preserve">2019</text>
+              </g>              <g id="h3-3">
+<text x="731" y="757.7" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Monitoring platform</text>
+              </g>              <g id="p-7">
+<text x="731" y="782.4" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">ThermaScan closes the loop between warming and</text><text x="731" y="803.2" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">observation.</text>
+              </g>
+            </g>            <g id="tl-i-4">
+              <g id="b-8">
+<text x="731" y="857.9" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="1.3" xml:space="preserve">2023</text>
+              </g>              <g id="h3-4">
+<text x="731" y="884.5" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Far-infrared family</text>
+              </g>              <g id="p-8">
+<text x="731" y="909.2" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">InfraTherapy 7 enters rehabilitation, eight zones,</text><text x="731" y="930" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">timed protocols.</text>
+              </g>
+            </g>            <g id="tl-i-5">
+              <g id="b-9">
+<text x="731" y="984.7" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="1.3" xml:space="preserve">2026</text>
+              </g>              <g id="h3-5">
+<text x="731" y="1011.3" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">42 countries, 8,400 units</text>
+              </g>              <g id="p-9">
+<text x="731" y="1036" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">Three service hubs, one calibration standard, 11</text><text x="731" y="1056.8" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">languages.</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-principles">
+        <rect x="0" y="1135.8" width="1440" height="440.3" fill="#f4f7f8"/>
+        <g id="wrap-3">
+          <g id="sec-head-1">
+            <g id="div-6">
+              <g id="kicker-3">
+                <g id="kicker-line-3">
+                  <rect x="120" y="1240.1" width="28" height="1" fill="#0b6b78"/>
+                </g>                <g id="eyebrow-3">
+<text x="160" y="1243.5" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">03 — Principles</text>
+                </g>
+              </g>              <g id="h2-1">
+<text x="120" y="1296.3" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">Three rules we design</text><text x="120" y="1335" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">against.</text>
+              </g>
+            </g>            <g id="p-10">
+<text x="985.8" y="1312.8" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">Written on the wall of the engineering room,</text><text x="985.8" y="1336.8" font-family="system-ui" font-size="15" font-weight="400" fill="#647585" xml:space="preserve">and used as review criteria for every interface.</text>
+            </g>
+          </g>          <g id="vals-1">
+            <g id="val-1">
+              <rect x="120" y="1392.9" width="384" height="2" fill="#101c24"/>
+              <g id="h3-6">
+<text x="120" y="1425.5" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Numbers before adjectives</text>
+              </g>              <g id="p-11">
+<text x="120" y="1452.3" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">If a claim cannot carry a number and a test protocol, it does</text><text x="120" y="1473.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">not go on a page or a screen.</text>
+              </g>
+            </g>            <g id="val-2">
+              <rect x="528" y="1392.9" width="384" height="2" fill="#101c24"/>
+              <g id="h3-7">
+<text x="528" y="1425.5" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Two taps, no modal</text>
+              </g>              <g id="p-12">
+<text x="528" y="1452.3" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">A nurse in gloves should reach any warming action in two</text><text x="528" y="1473.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">taps. No nested menus, no hidden modes.</text>
+              </g>
+            </g>            <g id="val-3">
+              <rect x="936" y="1392.9" width="384" height="2" fill="#101c24"/>
+              <g id="h3-8">
+<text x="936" y="1425.5" font-family="system-ui" font-size="16" font-weight="600" fill="#101c24" letter-spacing="-0.3" xml:space="preserve">Serviceable in place</text>
+              </g>              <g id="p-13">
+<text x="936" y="1452.3" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">If a part needs a bench, it is a design failure. Filters, probes</text><text x="936" y="1473.1" font-family="system-ui" font-size="13" font-weight="400" fill="#647585" xml:space="preserve">and ports are front-accessible.</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="section-contact">
+        <rect x="0" y="1576.1" width="1440" height="1" fill="#e1e7eb"/>
+        <g id="wrap-4">
+          <g id="div-7">
+            <g id="kicker-4">
+              <g id="kicker-line-4">
+                <rect x="120" y="1649.4" width="28" height="1" fill="#0b6b78"/>
+              </g>              <g id="eyebrow-4">
+<text x="160" y="1652.8" font-family="ui-monospace" font-size="11" font-weight="500" fill="#0b6b78" letter-spacing="2.2" xml:space="preserve">04 — Contact</text>
+              </g>
+            </g>            <g id="h2-2">
+<text x="120" y="1705.5" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">Tell us the ward. We</text><text x="120" y="1744.3" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">will send a</text><text x="120" y="1783" font-family="system-ui" font-size="34" font-weight="600" fill="#101c24" letter-spacing="-0.8" xml:space="preserve">one-page plan.</text>
+            </g>            <g id="p-14">
+<text x="120" y="1826" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">Briefings run 30 minutes with a clinical</text><text x="120" y="1849.8" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">specialist. Include bed count and current warming</text><text x="120" y="1873.6" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">practice and we will arrive with the</text><text x="120" y="1897.4" font-family="system-ui" font-size="14" font-weight="400" fill="#3e5261" xml:space="preserve">gap note already drafted.</text>
+            </g>            <g id="offices-1">
+              <g id="office-1">
+                <rect x="120" y="1940.1" width="660" height="1" fill="#e1e7eb"/><rect x="120" y="2041.5" width="660" height="1" fill="#e1e7eb"/>
+                <g id="div-8">
+                  <g id="h3-9">
+<text x="120" y="1972.2" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" xml:space="preserve">Shanghai — HQ &amp; manufacturing</text>
+                  </g>                  <g id="p-15">
+<text x="120" y="1995.1" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">Level 9, Harbor Tower, 88 Innovation Road</text><text x="120" y="2015.1" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">Mon—Fri 09:00—18:00 CST</text>
+                  </g>
+                </g>                <g id="b-10">
+<text x="699.4" y="1972.8" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="0.9" xml:space="preserve">+1 555 0100</text>
+                </g>
+              </g>              <g id="office-2">
+                <rect x="120" y="2142.9" width="660" height="1" fill="#e1e7eb"/>
+                <g id="div-9">
+                  <g id="h3-10">
+<text x="120" y="2073.6" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" xml:space="preserve">Singapore — APAC service hub</text>
+                  </g>                  <g id="p-16">
+<text x="120" y="2096.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">12 Marina Loop, Unit 06-14</text><text x="120" y="2116.5" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">Mon—Fri 09:00—18:00 SGT</text>
+                  </g>
+                </g>                <g id="b-11">
+<text x="699.4" y="2074.2" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="0.9" xml:space="preserve">+1 555 0100</text>
+                </g>
+              </g>              <g id="office-3">
+                <rect x="120" y="2244.3" width="660" height="1" fill="#e1e7eb"/>
+                <g id="div-10">
+                  <g id="h3-11">
+<text x="120" y="2175" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" xml:space="preserve">Munich — EMEA service hub</text>
+                  </g>                  <g id="p-17">
+<text x="120" y="2197.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">Industriestrasse 24, Building C</text><text x="120" y="2217.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#647585" xml:space="preserve">Mon—Fri 08:30—17:30 CET</text>
+                  </g>
+                </g>                <g id="b-12">
+<text x="699.4" y="2175.6" font-family="ui-monospace" font-size="11" font-weight="700" fill="#0b6b78" letter-spacing="0.9" xml:space="preserve">+1 555 0100</text>
+                </g>
+              </g>
+            </g>            <g id="maptile-1">
+              <rect x="120" y="2253.3" width="660" height="180" rx="4" fill="#0a141c"/>
+<g id="art" transform="translate(120,2253.3) scale(1.435,1)">
+          <rect width="460" height="180" fill="#0A141C"></rect>
+          <g stroke="#1E323D" stroke-width="1"><path d="M0 36h460M0 72h460M0 108h460M0 144h460M46 0v180M92 0v180M138 0v180M184 0v180M230 0v180M276 0v180M322 0v180M368 0v180M414 0v180"></path></g>
+          <path d="M0 118c60-20 90 26 150 6s96 30 156 6 106 18 154-4" fill="none" stroke="#0E8FA5" stroke-width="1.6" stroke-opacity=".7"></path>
+          <path d="M60 60h120v42H60zM250 40h120v56H250z" fill="none" stroke="#2C4250" stroke-width="1.2"></path>
+          <circle cx="120" cy="81" r="3" fill="#7FC4CE"></circle><circle cx="310" cy="68" r="3" fill="#E0A75F"></circle>
+          <g font-family="ui-monospace,Consolas,monospace" font-size="8" fill="#4E6673" letter-spacing="1.2"><text x="16" y="168">SERVICE COVERAGE · 42 COUNTRIES</text></g>
+        </g>
+            </g>
+          </g>          <g id="div-11">
+            <g id="form-1">
+              <rect x="860" y="1641.1" width="460" height="543.2" rx="4" fill="#ffffff"/><rect x="860" y="1641.1" width="460" height="1" fill="#e1e7eb"/><rect x="860" y="2183.3" width="460" height="1" fill="#e1e7eb"/><rect x="860" y="1641.1" width="1" height="543.2" fill="#e1e7eb"/><rect x="1319" y="1641.1" width="1" height="543.2" fill="#e1e7eb"/>
+              <g id="form-row-1">
+                <g id="label-1">
+<text x="889" y="1680.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">Name</text>
+                </g>                <g id="field-1">
+                  <rect x="889" y="1693.1" width="402" height="44" rx="2" fill="#ffffff"/><rect x="889" y="1693.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1736.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1693.1" width="1" height="44" fill="#7e8d99"/><rect x="1290" y="1693.1" width="1" height="44" fill="#7e8d99"/>
+<text x="902" y="1718.7" font-family="system-ui" font-size="13.5" font-weight="400" fill="#647585" xml:space="preserve">Your full name</text>
+                </g>
+              </g>              <g id="form-row-2">
+                <g id="label-2">
+<text x="889" y="1763.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">Work email</text>
+                </g>                <g id="field-2">
+                  <rect x="889" y="1776.1" width="402" height="44" rx="2" fill="#ffffff"/><rect x="889" y="1776.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1819.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1776.1" width="1" height="44" fill="#7e8d99"/><rect x="1290" y="1776.1" width="1" height="44" fill="#7e8d99"/>
+<text x="902" y="1801.7" font-family="system-ui" font-size="13.5" font-weight="400" fill="#647585" xml:space="preserve">name@hospital.example</text>
+                </g>
+              </g>              <g id="form-row-3">
+                <g id="label-3">
+<text x="889" y="1846.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">Organisation</text>
+                </g>                <g id="field-3">
+                  <rect x="889" y="1859.1" width="402" height="44" rx="2" fill="#ffffff"/><rect x="889" y="1859.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1902.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1859.1" width="1" height="44" fill="#7e8d99"/><rect x="1290" y="1859.1" width="1" height="44" fill="#7e8d99"/>
+<text x="902" y="1884.7" font-family="system-ui" font-size="13.5" font-weight="400" fill="#647585" xml:space="preserve">Hospital or clinic</text>
+                </g>
+              </g>              <g id="form-row-4">
+                <g id="label-4">
+<text x="889" y="1929.5" font-family="ui-monospace" font-size="10" font-weight="400" fill="#647585" letter-spacing="1.4" xml:space="preserve">What do you need?</text>
+                </g>                <g id="field-4">
+                  <rect x="889" y="1942.1" width="402" height="96" rx="2" fill="#ffffff"/><rect x="889" y="1942.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="2037.1" width="402" height="1" fill="#7e8d99"/><rect x="889" y="1942.1" width="1" height="96" fill="#7e8d99"/><rect x="1290" y="1942.1" width="1" height="96" fill="#7e8d99"/>
+<text x="902" y="1968.5" font-family="system-ui" font-size="13.5" font-weight="400" fill="#647585" xml:space="preserve">Bed count, specialty, current warming practice…</text>
+                </g>
+              </g>              <g id="btn-1">
+                <rect x="889" y="2060.1" width="402" height="48" rx="2" fill="#0b6b78"/>
+<text x="1040.5" y="2087.9" font-family="system-ui" font-size="15" font-weight="600" fill="#ffffff" xml:space="preserve">Send request</text>
+              </g>              <g id="form-note-1">
+<text x="889" y="2131.3" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" xml:space="preserve">Demonstration form — no data is transmitted. In production this posts to a</text><text x="889" y="2148.9" font-family="system-ui" font-size="11" font-weight="400" fill="#647585" xml:space="preserve">CRM endpoint with a double opt-in.</text>
+              </g>
+            </g>            <g id="div-12">
+              <rect x="860" y="2204.3" width="460" height="106.2" rx="4" fill="#f4f7f8"/><rect x="860" y="2204.3" width="460" height="1" fill="#e1e7eb"/><rect x="860" y="2309.5" width="460" height="1" fill="#e1e7eb"/><rect x="860" y="2204.3" width="1" height="106.2" fill="#e1e7eb"/><rect x="1319" y="2204.3" width="1" height="106.2" fill="#e1e7eb"/>
+              <g id="eyebrow-5">
+<text x="881" y="2233.7" font-family="ui-monospace" font-size="10" font-weight="500" fill="#0b6b78" letter-spacing="2" xml:space="preserve">Direct</text>
+              </g>              <g id="p-18">
+<text x="881" y="2262.1" font-family="system-ui" font-size="13" font-weight="400" fill="#3e5261" xml:space="preserve">hello@thermacare.example</text><text x="881" y="2284.1" font-family="system-ui" font-size="13" font-weight="400" fill="#3e5261" xml:space="preserve">+1 555 0100</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>      <g id="footer">
+        <rect x="0" y="2513.3" width="1440" height="320" fill="#0a141c"/>
+        <g id="wrap-5">
+          <g id="foot-grid-1">
+            <g id="foot-brand-1">
+              <g id="brand-2">
+<g id="art" transform="translate(120,2577.3) scale(1,1)"><rect x=".75" y=".75" width="28.5" height="28.5" rx="6" fill="#0B6B78"></rect><path d="M7.2 19.4c2.2 0 2.6-6.2 4.8-6.2s2.6 9.2 4.8 9.2 2.6-8.2 4.8-8.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"></path></g>                <g id="wordmark-2">
+<text x="162" y="2596.2" font-family="system-ui" font-size="14" font-weight="600" fill="#ffffff" letter-spacing="2.5" xml:space="preserve">Therma</text>                  <g id="span-7">
+<text x="240" y="2596.2" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
+                  </g>
+                </g>
+              </g>              <g id="p-19">
+<text x="120" y="2636.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">Thermal therapy, patient monitoring</text><text x="120" y="2658.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">and far-infrared systems for clinical</text><text x="120" y="2679.4" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">teams. Engineered in Shanghai,</text><text x="120" y="2700.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#7f97a4" xml:space="preserve">serviced worldwide.</text>
+              </g>
+            </g>            <g id="div-13">
+              <g id="h4-1">
+<text x="535.6" y="2585.7" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Systems</text>
+              </g>              <g id="ul-1">
+                <g id="li-1">
+                  <g id="a-1">
+<text x="535.6" y="2618.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">WarmCare 300</text>
+                  </g>
+                </g>                <g id="li-2">
+                  <g id="a-2">
+<text x="535.6" y="2645.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">ThermaScan</text>
+                  </g>
+                </g>                <g id="li-3">
+                  <g id="a-3">
+<text x="535.6" y="2671.4" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">InfraTherapy 7</text>
+                  </g>
+                </g>                <g id="li-4">
+                  <g id="a-4">
+<text x="535.6" y="2697.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">ThermaFlow</text>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="div-14">
+              <g id="h4-2">
+<text x="810.4" y="2585.7" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Company</text>
+              </g>              <g id="ul-2">
+                <g id="li-5">
+                  <g id="a-5">
+<text x="810.4" y="2618.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">About</text>
+                  </g>
+                </g>                <g id="li-6">
+                  <g id="a-6">
+<text x="810.4" y="2645.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Evidence</text>
+                  </g>
+                </g>                <g id="li-7">
+                  <g id="a-7">
+<text x="810.4" y="2671.4" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Services</text>
+                  </g>
+                </g>                <g id="li-8">
+                  <g id="a-8">
+<text x="810.4" y="2697.7" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Contact</text>
+                  </g>
+                </g>
+              </g>
+            </g>            <g id="div-15">
+              <g id="h4-3">
+<text x="1085.2" y="2585.7" font-family="ui-monospace" font-size="10" font-weight="500" fill="#5e7684" letter-spacing="1.8" xml:space="preserve">Contact</text>
+              </g>              <g id="ul-3">
+                <g id="li-9">
+<text x="1085.2" y="2618.9" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">hello@thermacare.example</text>
+                </g>                <g id="li-10">
+<text x="1085.2" y="2645.2" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">+1 555 0100</text>
+                </g>                <g id="li-11">
+<text x="1085.2" y="2671.4" font-family="system-ui" font-size="12.5" font-weight="400" fill="#94a6b2" xml:space="preserve">Shanghai · Singapore · Munich</text>
+                </g>
+              </g>
+            </g>
+          </g>          <g id="foot-base-1">
+            <rect x="120" y="2756.3" width="1200" height="1" fill="#22343f"/>
+            <g id="span-8">
+<text x="120" y="2787.7" font-family="ui-monospace" font-size="10" font-weight="400" fill="#4e6673" letter-spacing="1" xml:space="preserve">© 2026 THERMACARE MEDICAL SYSTEMS</text>
+            </g>            <g id="span-9">
+<text x="1025" y="2787.7" font-family="ui-monospace" font-size="10" font-weight="400" fill="#4e6673" letter-spacing="1" xml:space="preserve">MDR 2017/745 · ISO 13485:2016 · IEC 60601-1</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

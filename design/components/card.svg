@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical component sheet: card (content card) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+  <title>card</title>
+  <rect x="0" y="0" width="720" height="440" fill="#FFFFFF"/>
+  <text x="28" y="42" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#101C24" letter-spacing="-0.4">Card</text>
+  <text x="28" y="64" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="400" fill="#647585">CONTENT CARD · radius 4 · padding 24 · hairline #E1E7EB · hover lifts 2px with shadow 2</text>
+  <path d="M28 84H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="card-states">
+  <text x="28" y="108" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">DEFAULT / HOVER / SELECTED</text>
+  <text x="28" y="122" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">flat hairline · hover bg #F4F7F8 + arrow · selected 1.5px #0B6B78</text>
+  <g id="card-default">
+  <rect x="28" y="140" width="198" height="150" fill="#FFFFFF" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="46" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#101C24">WARMCARE 300</text>
+  <text x="46" y="192" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">Forced-air warming with</text>
+  <text x="46" y="208" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">six blanket profiles.</text>
+  <rect x="46" y="250" width="46" height="18" fill="#EAF2F4" rx="9"/>
+  <text x="69" y="263" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#0B6B78" text-anchor="middle">MDR IIa</text>
+  </g>
+  <g id="card-hover">
+  <rect x="246" y="140" width="198" height="150" fill="#F4F7F8" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="264" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#101C24">WARMCARE 300</text>
+  <text x="264" y="192" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">Forced-air warming with</text>
+  <text x="264" y="208" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">six blanket profiles.</text>
+  <rect x="264" y="250" width="46" height="18" fill="#EAF2F4" rx="9"/>
+  <text x="287" y="263" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#0B6B78" text-anchor="middle">MDR IIa</text>
+  <text x="426" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="400" fill="#0B6B78" text-anchor="end">↑</text>
+  </g>
+  <g id="card-selected">
+  <rect x="462" y="138" width="202" height="154" fill="none" rx="4" stroke="#0B6B78" stroke-width="1.5"/>
+  <rect x="464" y="140" width="198" height="150" fill="#FFFFFF" rx="4" stroke="#0B6B78" stroke-width="1"/>
+  <text x="482" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#101C24">WARMCARE 300</text>
+  <text x="482" y="192" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">Forced-air warming with</text>
+  <text x="482" y="208" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">six blanket profiles.</text>
+  <rect x="482" y="250" width="46" height="18" fill="#EAF2F4" rx="9"/>
+  <text x="505" y="263" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#0B6B78" text-anchor="middle">MDR IIa</text>
+  </g>
+  </g>
+  <g id="card-compact">
+  <text x="28" y="326" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">COMPACT</text>
+  <text x="28" y="340" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">same tokens, 92px height, 2 lines max, arrow top right</text>
+  <rect x="28" y="356" width="388" height="62" fill="#FFFFFF" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="46" y="382" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#101C24">THERMASCAN</text>
+  <text x="46" y="402" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#3E5261">Core monitoring, 60 beds.</text>
+  <text x="392" y="382" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="400" fill="#0B6B78" text-anchor="end">→</text>
+  </g>
+  <text x="28" y="432" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#647585" letter-spacing="0.5">PADDING 24 · TITLE 13/600 · BODY 11.5 · CHIP 8.5 MONO · GAP 16 · RADIUS 4</text>
+</svg>

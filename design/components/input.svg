@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical component sheet: input (text field) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580">
+  <title>input</title>
+  <rect x="0" y="0" width="720" height="580" fill="#FFFFFF"/>
+  <text x="28" y="42" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#101C24" letter-spacing="-0.4">Input</text>
+  <text x="28" y="64" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="400" fill="#647585">TEXT FIELD · 44px height · radius 2 · label 10px mono · helper 10px</text>
+  <path d="M28 84H692" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="28" y="128" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">REST</text>
+  <text x="28" y="142" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">border #7E8D99 3.41:1 · placeholder #647585</text>
+  <g id="input-rest">
+  <text x="300" y="120" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#647585" letter-spacing="1.2">WORK EMAIL</text>
+  <rect x="300" y="128" width="340" height="44" fill="#FFFFFF" rx="2" stroke="#7E8D99" stroke-width="1"/>
+  <text x="312" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#647585">name@hospital.example</text>
+  </g>
+  <path d="M28 212H692" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="28" y="220" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">FOCUS</text>
+  <text x="28" y="234" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">border #0E8FA5 + 2px ring, label stays put</text>
+  <g id="input-focus">
+  <text x="300" y="212" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#647585" letter-spacing="1.2">WORK EMAIL</text>
+  <rect x="297" y="223" width="346" height="50" fill="none" rx="3" stroke="#0E8FA5" stroke-width="2"/>
+  <rect x="300" y="220" width="340" height="44" fill="#FFFFFF" rx="2" stroke="#7E8D99" stroke-width="1"/>
+  <text x="312" y="247" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#101C24">name@hospital.example</text>
+  </g>
+  <path d="M28 304H692" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="28" y="312" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">FILLED</text>
+  <text x="28" y="326" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">label #101C24 · success tick #0B6B78</text>
+  <g id="input-filled">
+  <text x="300" y="304" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#647585" letter-spacing="1.2">WORK EMAIL</text>
+  <rect x="300" y="312" width="340" height="44" fill="#FFFFFF" rx="2" stroke="#7E8D99" stroke-width="1"/>
+  <text x="312" y="339" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#101C24">name@hospital.example</text>
+  <text x="628" y="339" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="400" fill="#0B6B78" text-anchor="end">✓</text>
+  </g>
+  <path d="M28 396H692" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="28" y="404" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">ERROR</text>
+  <text x="28" y="418" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">border &amp; helper #945522 · message 5.86:1</text>
+  <g id="input-error">
+  <text x="300" y="396" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#647585" letter-spacing="1.2">WORK EMAIL</text>
+  <rect x="300" y="404" width="340" height="44" fill="#FFFFFF" rx="2" stroke="#945522" stroke-width="1"/>
+  <text x="312" y="431" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#101C24">name@hospital.example</text>
+  <text x="300" y="466" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10" font-weight="400" fill="#945522">Enter a work email address</text>
+  </g>
+  <path d="M28 488H692" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="28" y="496" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">DISABLED</text>
+  <text x="28" y="510" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">bg #F4F7F8 · text #647585</text>
+  <g id="input-disabled">
+  <text x="300" y="488" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#647585" letter-spacing="1.2">WORK EMAIL</text>
+  <rect x="300" y="496" width="340" height="44" fill="#F4F7F8" rx="2" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="312" y="523" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#647585">name@hospital.example</text>
+  </g>
+  <path d="M28 580H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="input-annotation">
+  <text x="28" y="562" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#647585" letter-spacing="0.5">LABEL 10px MONO UPPERCASE · GAP 8 · PADDING 12 · TOUCH 44</text>
+  </g>
+</svg>

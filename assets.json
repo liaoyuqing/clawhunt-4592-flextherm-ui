@@ -1,0 +1,8 @@
+[
+  {
+    "kind": "github_repo",
+    "url": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui",
+    "title": "ThermaCARE Medical — corporate site UI redesign (design tokens, layered SVG source, component library, 5 desktop pages + mobile home)",
+    "note": "Design deliverable: 6 layered page SVGs with editable text, 22-colour token file, 7 component sheets, 12 dsf-2 screenshots, spec and Figma import guide. Design only, no front-end code."
+  }
+]

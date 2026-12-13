@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical component sheet: button (action button) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470">
+  <title>button</title>
+  <rect x="0" y="0" width="720" height="470" fill="#FFFFFF"/>
+  <text x="28" y="42" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#101C24" letter-spacing="-0.4">Button</text>
+  <text x="28" y="64" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="400" fill="#647585">PRIMARY / GHOST / DARK · 48px height · radius 2 · 24px padding · label 15/600</text>
+  <path d="M28 84H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-primary-default">
+  <text x="28" y="116" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">PRIMARY · DEFAULT</text>
+  <text x="28" y="130" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">bg #0B6B78 · label #FFFFFF · 6.20:1</text>
+  <rect x="300" y="86" width="168" height="48" fill="#0B6B78" rx="2"/>
+  <text x="384" y="115" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a briefing</text>
+  </g>
+  <path d="M28 156H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-primary-hover">
+  <text x="28" y="184" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">PRIMARY · HOVER</text>
+  <text x="28" y="198" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">bg #084F5A · geometry unchanged · 150ms ease-out</text>
+  <rect x="300" y="154" width="168" height="48" fill="#084F5A" rx="2"/>
+  <text x="384" y="183" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a briefing</text>
+  </g>
+  <path d="M28 224H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-primary-focus">
+  <text x="28" y="252" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">PRIMARY · FOCUS</text>
+  <text x="28" y="266" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">ring 2px #0E8FA5 at 2px offset, never removed</text>
+  <rect x="296" y="218" width="176" height="56" fill="none" rx="4" stroke="#0E8FA5" stroke-width="2"/>
+  <rect x="300" y="222" width="168" height="48" fill="#0B6B78" rx="2"/>
+  <text x="384" y="251" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Book a briefing</text>
+  </g>
+  <path d="M28 292H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-ghost-default">
+  <text x="28" y="320" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">GHOST · DEFAULT</text>
+  <text x="28" y="334" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">border #7E8D99 3.41:1 · label #101C24</text>
+  <rect x="300" y="290" width="168" height="48" fill="none" rx="2" stroke="#7E8D99" stroke-width="1"/>
+  <text x="384" y="319" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#101C24" text-anchor="middle">Explore systems</text>
+  </g>
+  <path d="M28 360H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-disabled">
+  <text x="28" y="388" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">PRIMARY · DISABLED</text>
+  <text x="28" y="402" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">bg #E1E7EB · label #647585 · not focusable</text>
+  <rect x="300" y="358" width="168" height="48" fill="#E1E7EB" rx="2"/>
+  <text x="384" y="387" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#647585" text-anchor="middle">Request a demo</text>
+  </g>
+  <path d="M28 428H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="btn-annotation">
+  <text x="28" y="452" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#647585" letter-spacing="0.5">TOUCH 168x48 · MIN TARGET 44 · ICON GAP 10 · TRANSITION 150ms ease-out</text>
+  </g>
+</svg>

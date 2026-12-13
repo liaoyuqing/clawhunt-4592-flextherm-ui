@@ -1,0 +1,82 @@
+1. screenshots
+PASS  shots/desktop/home-1440x900.png is 2880x1800 (1440x900 at dsf 2)
+PASS  shots/desktop/products-1440x900.png is 2880x1800 (1440x900 at dsf 2)
+PASS  shots/desktop/product-detail-1440x900.png is 2880x1800 (1440x900 at dsf 2)
+PASS  shots/desktop/cases-1440x900.png is 2880x1800 (1440x900 at dsf 2)
+PASS  shots/desktop/about-contact-1440x900.png is 2880x1800 (1440x900 at dsf 2)
+PASS  shots/mobile/home-mobile-390x844.png is 780x1688 (390x844 at dsf 2)
+
+2. layered page source (design/pages)
+PASS  design/pages/home.svg 1440 x 3397, 260 groups, 159 text nodes, 7 named sections
+PASS  design/pages/products.svg 1440 x 2430, 187 groups, 119 text nodes, 6 named sections
+PASS  design/pages/product-detail.svg 1440 x 3187, 248 groups, 159 text nodes, 8 named sections
+PASS  design/pages/cases.svg 1440 x 2492, 182 groups, 112 text nodes, 7 named sections
+PASS  design/pages/about-contact.svg 1440 x 2833, 175 groups, 127 text nodes, 6 named sections
+PASS  design/pages/home-mobile.svg 390 x 1812, 82 groups, 49 text nodes, 6 named sections
+PASS  shots/full/home-full.png is 2880x6794, matches the 3397px page at dsf 2
+PASS  shots/full/products-full.png is 2880x4860, matches the 2430px page at dsf 2
+PASS  shots/full/product-detail-full.png is 2880x6374, matches the 3187px page at dsf 2
+PASS  shots/full/cases-full.png is 2880x4984, matches the 2492px page at dsf 2
+PASS  shots/full/about-contact-full.png is 2880x5666, matches the 2833px page at dsf 2
+PASS  shots/full/home-mobile-full.png is 780x3624, matches the 1812px mobile page at dsf 2
+
+3. design tokens (design/tokens.json)
+PASS  design/tokens.json has the required groups: colors, typography, spacing, radius, shadow, grid
+PASS  design/tokens.json declares 22 colours, all six-digit hex
+PASS  spacing.scale has 11 steps, every one a multiple of 4 (8pt grid, 4px icon allowance)
+PASS  spacing.semantic has 7 layout values, all multiples of 4
+PASS  grid is 12 columns over a 1200px container (1440px canvas, 120px margin, 24px gutter)
+PASS  typography.scale has 12 steps with size, lineHeight, weight and letterSpacing
+
+4. contrast (recomputed here from the token hex values)
+PASS  semantic.textStrong #101C24 on neutral.surface #FFFFFF is 17.30:1 (text minimum 4.50:1)
+PASS  semantic.textBody #3E5261 on neutral.surface #FFFFFF is 8.13:1 (text minimum 4.50:1)
+PASS  semantic.textBody #3E5261 on neutral.surfaceAlt #F4F7F8 is 7.55:1 (text minimum 4.50:1)
+PASS  semantic.textMuted #647585 on neutral.surface #FFFFFF is 4.75:1 (text minimum 4.50:1)
+PASS  semantic.textOnInk #E6EDF1 on neutral.ink #0A141C is 15.71:1 (text minimum 4.50:1)
+PASS  semantic.textOnInkMuted #94A6B2 on neutral.ink #0A141C is 7.40:1 (text minimum 4.50:1)
+PASS  semantic.warning #945522 on brand.emberSoft #FBF1E7 is 5.26:1 (text minimum 4.50:1)
+PASS  neutral.uiBorder #7E8D99 on neutral.surface #FFFFFF is 3.41:1 (non-text minimum 3.00:1)
+PASS  neutral.uiBorder #7E8D99 on neutral.surfaceAlt #F4F7F8 is 3.17:1 (non-text minimum 3.00:1)
+      worst text pair 4.75:1, worst non-text pair 3.17:1
+PASS  token contrast annotations agree with this script within 0.06
+PASS  docs/spec.md quotes the body text colour #3E5261 and the surface #FFFFFF checked above
+
+5. component library (design/components)
+PASS  design/components holds 7 component sheets
+PASS  design/components/button.svg 720x470, 18 text nodes, 6 groups
+PASS  design/components/card.svg 720x440, 23 text nodes, 5 groups
+PASS  design/components/footer.svg 720x580, 23 text nodes, 3 groups
+PASS  design/components/input.svg 720x580, 25 text nodes, 6 groups
+PASS  design/components/nav.svg 720x486, 23 text nodes, 6 groups
+PASS  design/components/product-card.svg 720x830, 36 text nodes, 8 groups
+PASS  design/components/tag.svg 720x330, 15 text nodes, 5 groups
+PASS  design/components.md documents exactly the 7 sheets on disk
+PASS  every sheet documents at least 3 states (smallest: button.svg)
+
+6. site pages and content hygiene
+PASS  site/about.html links site.css, declares a viewport and names 6 sections
+PASS  site/cases.html links site.css, declares a viewport and names 7 sections
+PASS  site/index.html links site.css, declares a viewport and names 7 sections
+PASS  site/mobile.html links site.css, declares a viewport and names 6 sections
+PASS  site/product-detail.html links site.css, declares a viewport and names 8 sections
+PASS  site/products.html links site.css, declares a viewport and names 6 sections
+PASS  21 site and design files scanned: no client name, no lorem ipsum, no real email, phone or IP
+
+7. delivery documents
+PASS  README.md present (4971 chars)
+PASS  SOLUTION.md present (5073 chars)
+PASS  CHANGELOG.md present (2919 chars)
+PASS  REVIEW.md present (2471 chars)
+PASS  assets.json present (459 chars)
+PASS  session-id.txt present (37 chars)
+PASS  docs/spec.md present (11499 chars)
+PASS  docs/figma-import.md present (7608 chars)
+PASS  design/figma-import.md present (1380 chars)
+PASS  design/components.md present (3589 chars)
+PASS  design/tokens.json present (9622 chars)
+PASS  assets.json lists 1 asset(s), first is github_repo https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui
+
+------------------------------------------------------------------------
+RESULT: PASS (all assertions passed)
+checked from E:\AI接单\Clawhunt\delivery\work\4592\repo

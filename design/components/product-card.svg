@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ThermaCARE Medical component sheet: product-card (product tile) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="830" viewBox="0 0 720 830">
+  <title>product-card</title>
+  <rect x="0" y="0" width="720" height="830" fill="#FFFFFF"/>
+  <text x="28" y="42" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="22" font-weight="600" fill="#101C24" letter-spacing="-0.4">ProductCard</text>
+  <text x="28" y="64" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="400" fill="#647585">PRODUCT TILE - 232 wide, 296 tall - thumb 204x104 - radius 4 - index 8.5px mono</text>
+  <path d="M28 84H692" stroke="#E1E7EB" stroke-width="1"/>
+  <g id="pc-default-and-hover">
+  <text x="28" y="108" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">DEFAULT / HOVER</text>
+  <text x="28" y="122" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">hover lifts -2px, border #0B6B78, arrow shifts 3px, shadow 2</text>
+  <g id="pc-default">
+  <rect x="28" y="140" width="232" height="296" fill="#FFFFFF" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <rect x="42" y="154" width="204" height="104" fill="#F4F7F8" rx="2"/>
+  <g transform="translate(102,180)">
+  <rect x="0" y="0" width="84" height="50" rx="5" fill="#fff" stroke="#C9D4DA"/>
+  <rect x="6" y="6" width="48" height="26" rx="2" fill="#0A141C"/>
+  <path d="M9 24c3 0 4-7 6-7s4 9 6 9 4-7 6-7 4 5 6 5" fill="none" stroke="#7FC4CE" stroke-width="1.2"/>
+  <circle cx="70" cy="18" r="6" fill="none" stroke="#0B6B78"/>
+  <rect x="62" y="34" width="16" height="3" rx="1.5" fill="#C9D4DA"/>
+  </g>
+  <text x="42" y="280" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#647585" letter-spacing="0.8">01</text>
+  <text x="42" y="308" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#101C24" letter-spacing="-0.2">WarmCare 300</text>
+  <text x="42" y="326" font-family="ui-monospace,Consolas,monospace" font-size="8" font-weight="400" fill="#647585" letter-spacing="0.8">PERIOPERATIVE</text>
+  <text x="42" y="346" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">Forced-air warming with six</text>
+  <text x="42" y="360" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">blanket profiles and a 0.1 deg</text>
+  <rect x="42" y="380" width="42" height="16" fill="#FFFFFF" rx="8" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="63" y="391" font-family="ui-monospace,Consolas,monospace" font-size="7.5" font-weight="400" fill="#647585" letter-spacing="0.3" text-anchor="middle">MDR IIa</text>
+  <text x="246" y="391" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#0B6B78" text-anchor="end">View →</text>
+  </g>
+  <g id="pc-hover">
+  <rect x="278" y="138" width="236" height="300" fill="none" rx="4" stroke="#0B6B78" stroke-width="1.5"/>
+  <rect x="280" y="140" width="232" height="296" fill="#FFFFFF" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <rect x="294" y="154" width="204" height="104" fill="#F4F7F8" rx="2"/>
+  <g transform="translate(354,180)">
+  <rect x="0" y="0" width="84" height="50" rx="5" fill="#fff" stroke="#C9D4DA"/>
+  <rect x="6" y="6" width="48" height="26" rx="2" fill="#0A141C"/>
+  <path d="M9 24c3 0 4-7 6-7s4 9 6 9 4-7 6-7 4 5 6 5" fill="none" stroke="#7FC4CE" stroke-width="1.2"/>
+  <circle cx="70" cy="18" r="6" fill="none" stroke="#0B6B78"/>
+  <rect x="62" y="34" width="16" height="3" rx="1.5" fill="#C9D4DA"/>
+  </g>
+  <text x="294" y="280" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#647585" letter-spacing="0.8">01</text>
+  <text x="294" y="308" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#101C24" letter-spacing="-0.2">WarmCare 300</text>
+  <text x="294" y="326" font-family="ui-monospace,Consolas,monospace" font-size="8" font-weight="400" fill="#647585" letter-spacing="0.8">PERIOPERATIVE</text>
+  <text x="294" y="346" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">Forced-air warming with six</text>
+  <text x="294" y="360" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">blanket profiles and a 0.1 deg</text>
+  <rect x="294" y="380" width="42" height="16" fill="#FFFFFF" rx="8" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="315" y="391" font-family="ui-monospace,Consolas,monospace" font-size="7.5" font-weight="400" fill="#647585" letter-spacing="0.3" text-anchor="middle">MDR IIa</text>
+  <text x="498" y="391" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#0B6B78" text-anchor="end">View →</text>
+  </g>
+  </g>
+  <g id="pc-archived">
+  <text x="28" y="474" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="500" fill="#0B6B78" letter-spacing="0.6">ARCHIVED</text>
+  <text x="28" y="488" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#647585">whole tile at 55% opacity, neutral badge, no hover, link disabled</text>
+  <g id="pc-archived">
+  <rect x="280" y="506" width="232" height="296" fill="#FFFFFF" rx="4" stroke="#E1E7EB" stroke-width="1"/>
+  <rect x="294" y="520" width="204" height="104" fill="#F4F7F8" rx="2"/>
+  <g transform="translate(354,546)">
+  <rect x="0" y="0" width="84" height="50" rx="5" fill="#fff" stroke="#C9D4DA"/>
+  <rect x="6" y="6" width="48" height="26" rx="2" fill="#0A141C"/>
+  <path d="M9 24c3 0 4-7 6-7s4 9 6 9 4-7 6-7 4 5 6 5" fill="none" stroke="#7FC4CE" stroke-width="1.2"/>
+  <circle cx="70" cy="18" r="6" fill="none" stroke="#0B6B78"/>
+  <rect x="62" y="34" width="16" height="3" rx="1.5" fill="#C9D4DA"/>
+  </g>
+  <text x="294" y="646" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="400" fill="#647585" letter-spacing="0.8">01</text>
+  <text x="294" y="674" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="600" fill="#101C24" letter-spacing="-0.2">WarmCare 300</text>
+  <text x="294" y="692" font-family="ui-monospace,Consolas,monospace" font-size="8" font-weight="400" fill="#647585" letter-spacing="0.8">PERIOPERATIVE</text>
+  <text x="294" y="712" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">Forced-air warming with six</text>
+  <text x="294" y="726" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="10.5" font-weight="400" fill="#3E5261">blanket profiles and a 0.1 deg</text>
+  <rect x="294" y="746" width="42" height="16" fill="#FFFFFF" rx="8" stroke="#E1E7EB" stroke-width="1"/>
+  <text x="315" y="757" font-family="ui-monospace,Consolas,monospace" font-size="7.5" font-weight="400" fill="#647585" letter-spacing="0.3" text-anchor="middle">MDR IIa</text>
+  <text x="498" y="757" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#0B6B78" text-anchor="end">View →</text>
+  <rect x="280" y="506" width="232" height="296" fill="#FFFFFF" rx="4" opacity="0.55"/>
+  <rect x="302" y="530" width="62" height="18" fill="#101C24" rx="9"/>
+  <text x="333" y="542" font-family="ui-monospace,Consolas,monospace" font-size="7.5" font-weight="500" fill="#FFFFFF" letter-spacing="0.4" text-anchor="middle">ARCHIVED</text>
+  </g>
+  <text x="28" y="520" font-family="ui-monospace,Consolas,monospace" font-size="9" font-weight="500" fill="#647585" letter-spacing="0.6">ANATOMY</text>
+  <text x="28" y="542" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">1 thumb 204x104 radius 2</text>
+  <text x="28" y="562" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">2 index 8.5 mono muted</text>
+  <text x="28" y="582" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">3 title 15/600 ink, 1 line</text>
+  <text x="28" y="602" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">4 category 8 mono +8%</text>
+  <text x="28" y="622" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">5 body 10.5/1.4, 2 lines max</text>
+  <text x="28" y="642" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="400" fill="#3E5261">6 chips + link row at base</text>
+  <text x="28" y="672" font-family="ui-monospace,Consolas,monospace" font-size="9" font-weight="400" fill="#647585" letter-spacing="0.5">PADDING 14 - GAP 8 - MIN HEIGHT 352</text>
+  </g>
+</svg>
