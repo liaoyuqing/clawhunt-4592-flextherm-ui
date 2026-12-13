@@ -15,7 +15,7 @@ Windows + PowerShell；Python 3（仅标准库，PNG 尺寸直接读 IHDR，不�
 | `node tools/export_svg.mjs` | 6 个页面 SVG，退出码 0；home 1440x3397 / 251 组 / 159 文本，products 1440x2430 / 187 / 119，product-detail 1440x3187 / 243 / 159，cases 1440x2492 / 177 / 112，about-contact 1440x2833 / 173 / 127，home-mobile 390x1812 / 81 / 49 |
 | `node tools/capture.mjs` | 12 张 PNG，退出码 0；五张桌面首屏 2880x1800，移动首屏 780x1688；整页 home 2880x6794、products 2880x4860、product-detail 2880x6374、cases 2880x4984、about-contact 2880x5666、home-mobile 780x3624 |
 | `python tools/contrast_audit.py` | 全部组合通过；正文类最低 4.75:1，非文本最低 3.17:1 |
-| `python tools/check_delivery.py` | 63 条断言全部 PASS，RESULT: PASS，退出码 0（日志 `docs/checks/check_delivery.log`） |
+| `python tools/check_delivery.py` | 全部断言 PASS（日志逐条列出），RESULT: PASS，退出码 0（日志 `docs/checks/check_delivery.log`） |
 
 ## 逐项核对
 
