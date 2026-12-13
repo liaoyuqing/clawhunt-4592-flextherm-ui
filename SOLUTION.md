@@ -6,6 +6,8 @@
 
 ## AC1 可编辑设计源（Figma 等价物）
 
+**依据**：本单技术约定明确写「无 Figma 授权环境：以分层 SVG + design tokens JSON + 组件规范作为源文件等价物，并在正文如实说明」，因此本单按该等价物交付，不产出 .fig 二进制（.fig 无法在无 Figma 账号的环境里校验）。
+
 **做法**：本机无 Figma 授权，交付 Figma 可编辑源的等价物，同一份信息可无损导入：① 每页一张分层 SVG，图层按区块命名（`nav` / `hero` / `section-*` / `footer`），文字是真正的 `<text>` 元素而不是轮廓化的路径，导入后逐条可改；② `design/tokens.json` 收录颜色、字号阶梯、间距、圆角、阴影与栅格，可直接在 Figma 里建成 Color/Text/Effect styles；③ 七张组件状态表，作为组件库的视觉依据；④ 导入步骤文档。
 
 **证据文件**：`design/pages/` 六个 SVG；`design/tokens.json`；`design/components/` 七个 SVG；`design/components.md`；`docs/figma-import.md` 与随图走的 `design/figma-import.md`。
@@ -110,6 +112,27 @@ PASS  7 component sheets match the tables in docs/spec.md
 PASS  21 site and design files scanned: no client name, no real email, phone or IP
 RESULT: PASS (all assertions passed)
 ```
+### 从干净克隆复现（真实执行，非转述）
+
+```
+$ git clone --depth 1 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui clean
+$ cd clean && npm install
+added 1 package in 1s
+$ node tools/export_svg.mjs
+home  1440x3397  groups=251  text=159  kb=50
+products  1440x2430  groups=187  text=119  kb=39
+product-detail  1440x3187  groups=243  text=159  kb=45
+cases  1440x2492  groups=177  text=112  kb=32
+about-contact  1440x2833  groups=173  text=127  kb=34
+home-mobile  390x1812  groups=81  text=49  kb=16
+export exit=0
+$ python tools/build_components.py
+components written: 7
+$ python tools/check_delivery.py
+RESULT: PASS (all assertions passed)
+```
+
+即：全新目录、无本地缓存状态下，靠仓库自身与一条 `npm install` 就能重建 6 张分层 SVG、7 张组件表并让全部断言通过。
 ## 仓库
 
 全部源码、设计源（分层 SVG + tokens）、截图、规范文档与自检脚本都在 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui （公开仓库，README 含从零复现的命令）。

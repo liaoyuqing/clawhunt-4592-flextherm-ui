@@ -34,7 +34,7 @@ tools/
 ## Reproduce
 
 ```
-npm install                          # playwright-core, already vendored in node_modules
+npm install                          # one dependency: playwright-core (node_modules is not committed)
 python tools/build_components.py     # design/components/*.svg
 python tools/build_spec.py           # docs/spec.md from design/tokens.json
 node tools/export_svg.mjs            # design/pages/*.svg from site/*.html
@@ -43,7 +43,9 @@ python tools/contrast_audit.py       # docs/checks/contrast.log
 python tools/check_delivery.py       # docs/checks/check_delivery.log, exit 0 = pass
 ```
 
-`capture.mjs` uses the Chromium that ships with Playwright; no network access is needed and no webfont is loaded (the pages use a system font stack).
+`export_svg.mjs` and `capture.mjs` drive a local Chromium. They look for it in the Playwright browser cache (`%LOCALAPPDATA%\ms-playwright` on Windows, `~/.cache/ms-playwright` elsewhere) and can be pointed at any Chrome/Chromium with `PW_CHROMIUM` or `CHROME_PATH`. If the cache is empty, run `npx playwright install chromium` once. No network access is needed at run time and no webfont is loaded (the pages use a system font stack).
+
+Verified from a clean clone: `git clone` → `npm install` → `node tools/export_svg.mjs` prints the six canvas sizes below and `python tools/check_delivery.py` exits 0.
 
 ## What maps to what
 
