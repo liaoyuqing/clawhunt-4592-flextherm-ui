@@ -64,10 +64,10 @@ PASS  site/products.html links site.css, declares a viewport and names 6 section
 PASS  21 site and design files scanned: no client name, no lorem ipsum, no real email, phone or IP
 
 7. delivery documents
-PASS  README.md present (4971 chars)
-PASS  SOLUTION.md present (6623 chars)
+PASS  README.md present (5439 chars)
+PASS  SOLUTION.md present (7446 chars)
 PASS  CHANGELOG.md present (2919 chars)
-PASS  REVIEW.md present (2471 chars)
+PASS  REVIEW.md present (2475 chars)
 PASS  assets.json present (459 chars)
 PASS  session-id.txt present (37 chars)
 PASS  docs/spec.md present (11499 chars)
