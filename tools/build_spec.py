@@ -139,7 +139,7 @@ def main():
     A('| Button | 168x48, radius 2 | 0 24 | 15/600 | default, hover (#084F5A), focus (2px ring), ghost, disabled |')
     A('| Input | 340x44, radius 2 | 0 12 | label 10 mono +14%, value 13.5 | rest, focus, filled, error, disabled |')
     A('| Nav | 84 desktop; 64 scrolled and mobile | 0 24 | links 14, wordmark 12/600 +18% | desktop default, desktop scrolled, mobile 390 |')
-    A('| Card | 198x150, radius 4 | 22 | title 14/600, body 12 | default, hover, selected, compact |')
+    A('| Card | 198x150, radius 4 | 24 | title 14/600, body 12 | default, hover, selected, compact |')
     A('| ProductCard | 232x296, radius 4 | 14 | title 15/600, index 8.5 mono | default, hover, archived |')
     A('| Tag | height 22, radius pill | 4 9 | 10 mono +6% | neutral, brand, warning, count |')
     A('| Footer | ink band, four columns | 64 top | headers 8 mono, links 12.5 | desktop, compact/mobile |')
