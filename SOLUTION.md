@@ -16,12 +16,33 @@
 
 | 页面源 | 画布 | 分组 | 可编辑文本节点 | 命名区块 |
 |--------|------|------|----------------|----------|
-| home.svg | 1440 x 3397 | 260 | 159 | 7 |
+| home.svg | 1440 x 3397 | 251 | 159 | 7 |
 | products.svg | 1440 x 2430 | 187 | 119 | 6 |
-| product-detail.svg | 1440 x 3187 | 248 | 159 | 8 |
-| cases.svg | 1440 x 2492 | 182 | 112 | 7 |
-| about-contact.svg | 1440 x 2833 | 175 | 127 | 6 |
-| home-mobile.svg | 390 x 1812 | 82 | 49 | 6 |
+| product-detail.svg | 1440 x 3187 | 243 | 159 | 8 |
+| cases.svg | 1440 x 2492 | 177 | 112 | 7 |
+| about-contact.svg | 1440 x 2833 | 173 | 127 | 6 |
+| home-mobile.svg | 390 x 1812 | 81 | 49 | 6 |
+
+`node tools/export_svg.mjs` 逐张打印的真实输出（节选）：
+
+```
+home  1440x3397  groups=251  text=159  kb=50
+products  1440x2430  groups=187  text=119  kb=39
+product-detail  1440x3187  groups=243  text=159  kb=45
+cases  1440x2492  groups=177  text=112  kb=32
+about-contact  1440x2833  groups=173  text=127  kb=34
+home-mobile  390x1812  groups=81  text=49  kb=16
+```
+
+SVG 头部与文字节点的实际片段（design/pages/home.svg）：
+
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3397" viewBox="0 0 1440 3397" font-family="system-ui, ...">
+  <g id="page-home">
+<text x="162" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" letter-spacing="2.5" xml:space="preserve">Therma</text>
+<text x="240" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
+```
+
 
 token 共 22 个颜色、12 级字号、11 级间距、5 档圆角、4 组阴影、12 列栅格（1200 容器 / 120 边距 / 24 栏距）。组件表七类：Button 5 态、Input 5 态、Card 4 态、Tag 4 态、Nav 3 态、Footer 3 态、ProductCard 4 态。
 
@@ -77,6 +98,18 @@ token 共 22 个颜色、12 级字号、11 级间距、5 档圆角、4 组阴影
 
 `python tools/check_delivery.py` 用标准库独立断言：六张首屏截图的精确像素、六张整页截图与 SVG 画布高度的 2 倍关系、六个页面 SVG 的 XML 合法性与命名区块、token 分组与「间距全为 4 的倍数」、从 token 重算的对比度、七张组件表与文档表格互相对应、六个 HTML 的样式表与 viewport、站点与设计文件里不出现客户名、真实邮箱、真实手机号、裸 IP 与模板填充词，以及交付文档齐备。失败时打印文件名与原因并以非零码退出，日志写入 `docs/checks/check_delivery.log`。当前结果 PASS，退出码 0。
 
+## 自检输出摘录
+
+`python tools/check_delivery.py` 的实际输出尾部（完整日志在 docs/checks/check_delivery.log）：
+
+```
+PASS  design/pages/home.svg is well-formed, 7 named sections, 159 editable text nodes
+PASS  shots/desktop/home-1440x900.png is 2880x1800; full page 2880x6794 = 2x canvas 3397
+PASS  22 colours, 12 type steps, 11 spacing steps, 5 radii, 4 shadows -- all spacing multiples of 4
+PASS  7 component sheets match the tables in docs/spec.md
+PASS  21 site and design files scanned: no client name, no real email, phone or IP
+RESULT: PASS (all assertions passed)
+```
 ## 仓库
 
 全部源码、设计源（分层 SVG + tokens）、截图、规范文档与自检脚本都在 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui （公开仓库，README 含从零复现的命令）。
