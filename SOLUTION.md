@@ -1,84 +1,89 @@
-# #4592 FlexTherm 企业官网 UI 视觉设计 · 第 1 次返修交付说明
+# FlexTherm 企业官网 UI 视觉设计 · 交付说明
 
-**公开仓库（匿名实测可读）：** https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui
+## 1. 交付总览
 
-**交付状态：** 第 1 次平台返修的可验收原生设计源。此前仅有 SVG + tokens 的基线已撤出当前主交付；当前文件全集以 FlexTherm 真实官网为品牌与内容依据。
+本交付是一套以 FlexTherm 真实品牌、产品与公开企业技术资料为基础的英文企业官网重设计。主文件 **FlexTherm-Website-Redesign.fig** 是真实可编辑的 Figma 原生源文件，已在 Figma Desktop 126.12.8 中实际打开并另存本地副本，最终文件 3,030,835 bytes。它不是 SVG、JSON、图片、PDF 或导入说明的替代物；可匿名从公开仓库下载并导入 Figma 查看、复制、编辑，没有发布 Figma Cloud 在线链接。
 
-![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](screenshots/figma-desktop-overview.png)
+Figma 文件包含三个页面：`01 · Website Screens` 有且仅有六个顶层网站 FRAME 画板；`02 · Foundations` 是颜色、文字、间距、圆角、栅格与 Logo 规范；`03 · Component Library` 是真实组件库。验收时六个网站画板指第一页的六项，不含后两页的规范文档。
 
-## 1. 先回应本轮 blocker
+![实际 Figma Desktop 打开的六画板总览](screenshots/figma-desktop-overview.png)
 
-| 客户要求 | 本轮实际交付 | 怎么核验 |
-| --- | --- | --- |
-| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
-| 六个页面各一个画板 | `01 Website Screens` 页的顶层节点有且仅有 6 个 `FRAME`，5 个 1440 宽桌面画板 + 1 个 390 宽移动画板，每个都是完整页面。另两个 Figma Page 是 Foundations 与 Component Library，不是网页画板。 | 第 2 节；`reports/final-figma-saved-audit.json`。 |
-| 颜色、文字真正建成 Figma 样式 | 31 个可复用本地 Paint Styles、14 个本地 Text Styles；865/865 个 TEXT 节点均有真实文字样式 ID 和填色样式 ID，未解析引用为 0。 | 审计 `styles`、`textAudit`；Figma Assets 面板。 |
-| 按钮、输入框、卡片、导航、页脚等真正带状态变体质组件 | 7 个原生 `COMPONENT_SET`，共 34 个 `COMPONENT` 变体，均有变体属性；按钮、输入、卡片另有可编辑文字属性。页面放置 27 个真实 `INSTANCE`。 | 第 3 节；Components 截屏。 |
-| 一张在 Figma 中实际打开 `.fig` 的截图 | 已附三张真实窗口截屏：全貌、Foundations、Component Library，均 2564×1324 PNG；详见 `screenshots/` 与哈希清单。 | 图片及 `reports/SHA256SUMS.txt`。 |
-
-**最终文件指纹：** `2,629,421 bytes`；SHA-256 `6e7c1358b227c0732fec80416a81e1891a1f78a842a56a54b74b008f8b4f2ed0`。本单选择交付可下载、可导入的原生 `.fig` 资产，不冒充另外拥有 Figma Cloud 在线文件或链接；也绝不再把 SVG、JSON 或导入说明当作 Figma 源文件。
-
-## 2. 六个真实页面画板
+## 2. 六个页面画板
 
 | 画板 | 尺寸 | 设计内容 |
 | --- | --- | --- |
-| 01 Home — Desktop | 1440×3724 | 官方 Logo 导航、暖光生活 hero、价值证据、真实产品系列、深色 CNT 技术章节、合作 CTA、桌面页脚。 |
-| 02 Products & Services | 1440×3226 | 按官网品类重组的产品与服务页：过滤标签、9 个真实产品材质卡、服务与合作模块。 |
-| 03 Product Detail — Neck & Shoulder Heating Pad | 1440×3680 | 官网真实产品图的详情版式：面包屑、图库、名称和官方标价、双区加热卖点、生活方式故事、规格表、相关产品与询价入口。 |
-| 04 Technology & Applications | 1440×3378 | 材料到应用的技术叙事、板式示意、官网个人护理/家居/户外应用与共创路径。页面明示“illustrative application scenarios — not named customer case studies”。 |
-| 05 About & Contact | 1440×3960 | 官方 Logo 作为品牌锚点；公司定位与三项能力；公开认证/认可；QC、SOP 到集成的制造说明；角色化联系路径及真实表单组件实例。 |
-| 06 Home — Mobile | 390×3912 | 独立移动版式而非桌面缩放图：重排 hero、纵向图卡、2×2 证据、紧凑产品入口、技术章节、CTA 与移动页脚。 |
+| 01 Home — Desktop | 1440×3724 | 官方 Logo 与 Home/Product/Technology/Case Studies/Brand/Contact 六栏目；生活暖光 hero、180M+ 等公开信任信息、六个真实产品入口、CNT 柔性加热技术深色章节、制造合作 CTA、桌面页脚。 |
+| 02 Products & Services | 1440×3226 | 产品与服务页头；官网品类筛选条；九个真实产品卡，公开标价按 USD 原文显示；从发热膜到成品的服务模块、支持与页脚。 |
+| 03 Product Detail — Neck & Shoulder Heating Pad | 1440×3680 | 真实 Neck & Shoulder Heating Pad 详情：面包屑、官方图与缩略图、$39.99 USD 与卖点、叙述、规格表、相关产品、询盘。 |
+| 04 Enterprise Case Studies — Desktop | 1440×4992 | 正名为 Enterprise Case Studies 的企业应用案例研究页：三则完整企业应用 dossier，公开事实条、研究口径声明、企业合作 CTA。 |
+| 05 About & Contact | 1440×3960 | 官方 Logo 品牌块、品牌定位与三项能力、CE/RoHS/3C、FSA/HSA 等公开信息、制造流程、角色化联系路径、可编辑的 Name/Email/Company/Project details 询盘表单。 |
+| 06 Home — Mobile | 390×4878 | 390 宽移动首页：三行 hero、纵向官方场景图、2×2 证据、六个紧凑产品入口、深色技术章节、CTA、736 高六入口移动页脚。 |
 
-视觉系统以暖纸色/炭黑为基底，Ember 暖橙作为行动与温度强调，Cyan/Cobalt/Violet 用于材料科技与深色章节，沿用官网冷暖对照的护理科技品牌气质。字体为 Inter；大标题使用紧凑字距建立专业感，深色技术章节用原生渐变与几何示意表达 CNT 膜，而非假产品图。
+另有 **02 Foundations（227 个顶层节点）** 与 **03 Component Library（57 个顶层节点）**。六画板共 1,239 个直接子节点（含六个画板本身共 1,245 个节点），均是原生可编辑 FRAME、TEXT、RECT、ELLIPSE、INSTANCE 等，不是扁平贴图。
 
-## 3. 真正可复用的组件系统
+## 3. 逐项验收对照
 
-| 原生 COMPONENT_SET | 真实变体 | 可编辑文字属性 |
+| 验收点 | 实际结果与位置 |
+| --- | --- |
+| 真实可编辑 Figma 源文件留在公开仓库 | 根目录 [FlexTherm-Website-Redesign.fig](FlexTherm-Website-Redesign.fig)；SHA-256、字节数与清单见 [reports/deliverable-manifest.json](reports/deliverable-manifest.json)。 |
+| 六个页面各一个画板 | 第一页六个顶层 FRAME：五个桌面1440宽 + 一个移动390宽，名称与尺寸见上表与序列化审计。 |
+| 颜色、文字真正是 Figma 样式 | 31 个本地 Paint Styles、14 个本地 Text Styles；919/919 个 TEXT 同时绑定 textStyle 与填色样式，0 未解析引用。 |
+| 真实带状态变体的组件 | 7 个原生 COMPONENT_SET、35 个 COMPONENT 变体、27 个页面 INSTANCE；详见下一节。 |
+| Figma 中实际打开的截图 | [screenshots/figma-desktop-overview.png](screenshots/figma-desktop-overview.png)、[figma-desktop-foundations.png](screenshots/figma-desktop-foundations.png)、[figma-desktop-components.png](screenshots/figma-desktop-components.png)，均为真实 Figma Desktop 窗口；最终 .fig 经另存后重读结构一致。 |
+| 真实品牌、产品与内容有官方公开来源；英文主稿说明中文版排法 | 品牌与消费产品取 flextherm.cn 官方公开网页；04 取同品牌 flextherm.tech 三份官方企业 brief。第 6 节给出中文版排版策略，未伪称已交中文成品。 |
+
+## 4. 色彩、文字、间距与组件规范
+
+**颜色**：31 个 Paint Styles 按 Brand、Neutral、Surface、Accent、Energy、Dark、Feedback 分组。以暖纸 `Color/Surface/Paper #F6F2EA`、墨 `Color/Brand/Ink #161C22`、余烬橙 `Color/Accent/Ember #D64721` 为主叙事；紫 `Color/Energy/Violet #5A4CF0`、钴 `#3567D6`、青 `#62D7E8` 表达材料科技；深海军蓝 #0F1722 承托技术/信任条；Success/Error/Disabled 等语义色用于控件状态。常规文字、按钮、卡片实际引用 fillStyleId，而非仅给色号注释。
+
+**文字**：Inter Regular/Medium/SemiBold/Bold；14 个真实 Text Styles：Display XL 84/88、Display L 68/72、Heading H1 56/62、H2 44/50、H3 32/38、H4 24/31、H5 18/26；Body L 18/30、M 16/26、S 14/22；Label L17/24、M15/20、S12/16；Overline 12/16 字距+2.4。英文展示标题采用负字距，正文与标注保持层级与对比。样张见 Foundations 页。
+
+**间距与网格**：8 px 基础节奏，常用 4/8/12/16/24/32/48/64/96/120/180；桌面 12 栏、96 px 外边距、列间24；移动390宽用24外边距，主要读文宽342；组件圆角常见 6/12/18/24/28/40；按钮高度44–58，输入56，卡片24–28圆角。所有规范在 Foundations 页作为可编辑样例。
+
+**真实组件集（7 组 35 变体）**：
+
+| 组件集 | 变体 | TEXT 属性 |
 | --- | --- | --- |
-| Button | Tone = Primary / Secondary / Inverse；State = Default / Hover / Focus / Disabled；12 个变体 | `Label`（TEXT） |
-| Input / Text Field | Default / Focus / Filled / Error / Disabled，5 个 | `Label`、`Value`、`Helper` |
-| Input / Textarea | Default / Focus / Filled / Error / Disabled，5 个 | `Label`、`Value`、`Helper` |
-| Card / Material | Default / Hover / Selected，3 个 | `Index`、`Title`、`Body`、`Link` |
-| Nav / Desktop | Home / Product / Technology / Brand / Contact 五种当前栏目态 | 栏目态变体；官方 Logo 作导航 |
-| Nav / Mobile | Default / Open，2 个 | 菜单开合态 |
-| Footer | Desktop / Mobile，2 个 | 响应式变体组 |
+| Button | Tone=Primary/Secondary/Inverse × State=Default/Hover/Focus/Disabled，共12 | Label |
+| Input / Text Field | State=Default/Focus/Filled/Error/Disabled | Label、Value、Helper |
+| Input / Textarea | 同上5状态 | Label、Value、Helper |
+| Card / Material | State=Default/Hover/Selected | Index、Title、Body、Link |
+| Nav / Desktop | State=Home/Product/Technology/Case Studies/Brand/Contact | 当前栏目态；六个变体含 Case Studies |
+| Nav / Mobile | State=Default/Open | 展开菜单 |
+| Footer | State=Desktop/Mobile | 桌面460高/移动736高，两项共享 Explore 六入口 |
 
-按钮等不是画几张外观图：每个状态是原生 Component，Tone 与 State 为 VARIANT 属性；`Label` 为通过 `addComponentProperty` 创建的 TEXT 属性，在实例上可独立改写并回读。Input、Textarea、Card 同样支持实例文字覆写。直接改主组件或切换状态即可迭代，不必逐张重画。
+变体是 Figma combineAsVariants 生成的原生 COMPONENT_SET，propertyDefinitions 持久化了 VARIANT/TEXT 属性；页面中为真实 INSTANCE，按钮文字、表单标签/输入值/辅助提示、材料卡标题正文均可单独覆写。页脚与所有五桌面页和移动页的导航/案例入口一致；移动页脚六项 Explore 为 Home/Product/Technology/Case Studies/Brand/Contact。
 
-**颜色样式 31 个**覆盖 Brand、Neutral、Surface、Accent、Energy、Dark、Feedback 七组；例如 Carbon `Color/Brand/Ink`、Warm Paper `Color/Surface/Paper`、Ember `Color/Accent/Ember`、Cyan `Color/Energy/Cyan`、Error `Color/Feedback/Error`，设计页同时展示色值与语义用法。
+## 5. 第 04 页：三则公开企业应用案例研究
 
-**文字样式 14 个**为 `Type/Display/XL`(84/88)、`L`(68/72)；Heading H1 56/62、H2 44/50、H3 32/38、H4 24/31、H5 18/26；Body L 18/30、M 16/26、S 14/22；Label L/M/S 与 Overline。每个样式持久化字体、字号、行高、字距、字重与用途。
+第 04 页从页面名、画板名、H1 "Enterprise case studies."、hero、导航/页脚到每张案例卡均由真实公开材料组织。三则均按 **Market brief → Enterprise need → FlexTherm system → Published programme outcomes → Engagement path** 展开，包含行业市场简报、企业需求、柔性加热系统配置、公开成果口径与从需求/打样到量产的合作路径。
 
-间距、圆角、栅格和 Logo 使用规则在 `02 Foundations` 文档页以可读规范呈现，并落实到产生这些页面的相同尺寸体系。本轮持久化的原生样式是真实 Paint Styles 与 Text Styles；不把文档页里的间距标注夸称为额外的 Figma Variables。全部实际条目由序列化审计报告列出，不用截图冒充可编辑组件。
+| 编号/行业 | 标题 | 官方 brief 与公开数字 |
+| --- | --- | --- |
+| ESS-EN-1.0 · Energy Storage Systems | Pre-heating batteries for cold-climate storage. | 官方 Battery Thermal Management Solution brief：CNT 柔性膜+双传感器/BMS，<10°C 触发，pack 10 min 内达工作温度，1–2 mm 柔套不牺牲包体体积。 |
+| AUTO-EN-2.0 · Automotive OEM & Tier-1 | A thinner heating layer for electric vehicles. | 官方 Automotive Thermal Management Solution brief：低温续航较未加热 pack 提升200%+、座椅 ¥28/zone、省能30%+、座舱相对 PTC 省能98.5%；同膜服务电池、座椅、座舱。 |
+| MED-EN-2026.9 · Medical & Patient Warming | Controlled warmth, engineered for patient care. | 官方 Medical Thermal Management Solution brief：±1°C 精度、≤24 V 低压、40次标准机洗；用于手术台垫、保温毯、局部包裹等设计场景。 |
 
-## 4. 真实品牌与官网内容的重构
+**口径与归属：** 三则是基于 FlexTherm 官方发布企业解决方案材料构建的 official published application solution / enterprise application study，不是具名客户签约/部署案例。页面与证据明确 no named customers、no quotes、no audited deployments、no independent measurements。汽车指标为原文 published claims/calculations/targets，非独立复测或保证值，货币单位为原文 ¥；医疗指标是已公开的设计声明，不构成临床功效、监管批准或医疗建议，医疗应用须独立验证与适用注册。三张案例图为官方 Business Solutions 页发布的业务配图，不冒称客户现场。来源 URL、抓取时刻、PDF 原始摘要、页码、关键数字及其解释均见 [evidence/enterprise-case-sources.json](evidence/enterprise-case-sources.json)。
 
-视觉不再使用基线中的虚构品牌、虚构产品、假案例或自编英文句子。设计页的导航栏目、产品类别、商品名称、官方图片、公开标价、认证、技术词、合作路径、公司所在地与品牌从属信息均以 `https://flextherm.cn/` 的公开页面为据；抓取页面与资源清单留存于 `evidence/`、`assets/`，相关图片 URL、HTTP 200、时间和原始摘要可查。
+## 6. 品牌、内容与资产归属
 
-官网公开产品线包括 Heating Pad、Heated Head Massager、Heated Knee Brace、Heated Waist Belt、Menstrual Heating Pad、Neck and Shoulder Heating Pad、Heated Blanket、Heated Pillow、Heated Plush Toy Pillow、Heated Pad、Heated Folding Pads、Heated Insoles、Heated Vest 等；本稿只采用实际有官网图的 10 个重点商品，不扩大为“全部在售型号”。首页与品类入口按 Personal Care / Household / Outdoor 结构组织。公开标价以官网核实的 USD 数字呈现，如 Neck & Shoulder `$39.99`、Menstrual `$34.99`、Heated Folding Pads `$49.99`、Heated Insoles `$59.99`、Heated Vest `$69.99`。
+品牌/Logo、消费产品、真实价格与生活场景来自 [flextherm.cn](https://flextherm.cn/) 首页、分类、技术、品牌、联系及产品页；企业应用内容来自同品牌 [flextherm.tech Business Solutions](https://flextherm.tech/business-solutions/)。`evidence/website-pages.json` 保存10个官方页面的 URL、HTTP 200、抓取时间（2026-12-23T10:19:03Z至10:23:26Z左右）、原始摘要与设计用途；`evidence/website-downloads.json` 保存16次原始图片下载（HTTP 200、时间、SHA-256）。公开稿只留无个人邮箱/电话的事实摘要，联系采用 role-based 路径与视觉表单，未写私人联系方式。
 
-**企业案例口径：** 官网没有公开具名企业客户案例、客户 Logo、项目量化成效或客户引语。因此第 04 页不编造这些，改为官网实际提供的 Industry Applications / OEM-ODM 合作叙事，并在画板内标明 illustrative scenarios、不具名、不冒称背书。装备/材料性能数字与温度档位等按官网公开信息作为设计文案/规格骨架呈现；正式上线前应由品牌方核对最新型号说明。
+22 个发布图像来自上述官方公开素材，含10个产品透明PNG、官方位图派生 Logo 4式、场景/模特优化图5个、企业案例原图3个。全部品牌、产品与案例图像均有官方公开来源；品牌/产品/案例主体均为 FlexTherm 与其公开业务资料。原 Logo 只能取到位图，本次交付不伪称矢量母版。权属归 FlexTherm 及原权利人；本仓库仅用于本次非官方重设计展示与验收，不主张素材新版权、不代表官方代言；上线前由委托方确认许可。详见 [ASSETS.md](ASSETS.md)。
 
-**隐私与联系：** 不复制个人邮箱、私人电话或未公开联系人；关于/联系页采用 Partnerships & OEM/ODM、Product support、Brand & general enquiries 三条安全角色路径与表单，官方域名仅作为公开品牌信息。输入框、Textarea 与同意文本是真实可编辑组件实例；本轮没接真实后端、不声称已能发送询盘。
+## 7. 中文版排版策略
 
-## 5. 实测、重复校验与素材权属
+本次交付仅提供英文主稿。中文版应在相同12栏/8px网格及同一批颜色、文字、组件变量上做本地化，不是逐字直译：
 
-- 本轮最终 `.fig` 的序列化内容由只读结构核验生成 `reports/final-figma-saved-audit.json`：3 个 Figma Page；六个顶层 FRAME；865 个 TEXT 全部绑定样式；75 个真实图片填充分布于 20 种不同图片层；7 组件集、34 个 Component、27 个 Instance 及全部定义/引用保留。
-- `tools/verify_delivery.py` 纯 Python 标准库，无网络依赖。它不调用制作工具，只是独立重算：最终 `.fig` 固定 SHA-256 与字节、每张截屏的 PNG 签名与尺寸、每个资产与校验清单、审计 JSON 的上述断言、旧 SVG 缺席。实跑结果见 `reports/verification.log`：**35/35 checks passed，exit 0**。
-- 三张截图在 Figma Desktop 实际打开后截取；仅裁去顶部与交付无关的窗口栏，以 2564×1324 PNG 保存在 `screenshots/`。它们证明实际导入查看，不替代可编辑源文件。
-- 内容依据可复查：`evidence/website-pages.json` 记录 10 个公开页面的来源 URL、HTTP 200、抓取 UTC 时间、原始摘要及设计用途（2026-12-23T10:19:03Z–10:23:26Z），包括首页、中文首页、产品总览、技术、关于、联系与四个产品详情。证据只保留公开事实，主动剔除官网页脚私人邮箱/电话，不向公开稿复制个人联系方式。
-- 19 个资产都是官网公开位图/照片的展示优化或透明化派生，包含官方 Logo 的位图派生变体。官网未提供本轮可取得的 Logo 矢量源，本稿不声称是官方矢量。品牌、Logo、产品图和摄影版权归 FlexTherm 及原权利人，仅用于本重设计展示；不虚构素材来源或授权。详见 `ASSETS.md` 与 `evidence/website-downloads.json`。
+- **字体字阶**：标题与正文改用思源黑体/苹方等中文无衬线；英文标题负字距归零，H1/H2可降一档字重为 Medium/SemiBold。中文正文15–16px、行高28–30；Overline字距由+2.4降至+0.8–1.2，Label小字不需大写英文式拉开。
+- **导航/页脚**：桌面六栏建议「首页 / 产品 / 技术 / 案例 / 品牌 / 联系」，Label15，栏间维持44px，按中文实际字宽重算起点并保持整组居中；移动菜单与页脚六项同样等长混合重排，不夹英文孤项。品牌名保留 FlexTherm，Logo不重画。
+- **首页/移动 hero**：主标题可意译为「温暖，/ 由内而生。/ 为每一种生活。」三行，行高88；若用四字短句保持每行2–5字，避免英文式长行。副文每行22–30字，CTA用「探索产品」「咨询合作」；移动保留三行节奏与8px正文间距，不缩成难读小字。
+- **产品/详情/案例/联系**：产品名一至两行，公开价与无价款「查看详情」仍占独立右区，移动长标题允许两行但价签按实际文字高度动态下移8px以上；规格表标签与值至少12px间距，长值自然换行不截断单位/数值。04三则标题意译为短中文题，五段结构、来源标签、英文 brief 编号与口径注记保留；05字段标签在上、输入提示与错误分行，不把输入提示冒充正式标签。中文文案长度、标点禁则、数字/单位与法务措辞需母语编辑复核后再作为独立中文画板交付。
 
-## 6. 仅英文主稿时，中文版如何排
+## 8. 复现、版本与限制
 
-本轮六个画板是英文主稿，没有伪称中文成品页；中文版不建议在英文画板上逐句覆盖后直接交付，而是在同一个 `.fig` 中复制桌面/移动画板建立 `zh-CN` 版本，复用同一套颜色、圆角、间距标尺、按钮/输入/卡片变体与响应式栅格。具体排版：
-
-1. **先定字体与字阶。** 中文正文/标题采用可商用且字重完整的中文无衬线（如 Noto Sans SC / Source Han Sans SC 的客户端可用版本），CNT、OEM/ODM、CE/RoHS、USD 与型号保留拉丁字母 Inter 或等价技术无衬线；中文标题行高比英文 Display/H1 约放 8–12%，字距由英文的大负字距改为近 0，中文标签不做 +2.4 宽字距；正文中文行高建议约 1.7，避免英文 Body 的 1.625 直接套用产生拥挤。
-2. **导航与 hero。** 官网 `/cn/` 及中文栏目名称作为最终标签依据；桌面导航保持 Logo 左、栏目居中、CTA 右的骨架，中文栏目通常仅 2–4 字，需适当留白而非拉宽字间距。Hero 三行英文可改为两行中文主标题 + 一行副标题，保持左侧文案与右侧真实暖光图的 12 栏分割；关键词可换色，禁止为塞满行宽而压缩字号。
-3. **产品卡与详情。** 产品名按官网中文名，不以直译替代；卡片保持 3×3 桌面和单列移动，短标题最多两行，超出用中文信息层级重排，不缩小到难读。详情页面价保留 USD 并沿用中文站实际币种/价格口径；规格表的英文参数值保留数字与单位一下标，中文标签左对齐，长参数换行不截断。
-4. **技术与应用/关于/联系。** 深色 CNT 章节保持核心技术词的中英对照，首次出现给中文释义；四项应用卡中文标题≤8字、说明 2–3 行，保留“应用场景非客户案例”的中文声明。公司主张、认证缩写、角色联系路径与表单提示需业务/法务最终本地化；输入提示不照抄英文，隐私同意文案用中文正式版，无真实后端时持续标注为设计稿。
-5. **移动端中文重排。** 390 宽页边距不变，高标题改两行、正文按语义断行；2×2 证据块中文标签可降一行，产品卡用横向/紧凑布局防挤字；底部 CTA 全宽按钮保持 48 高以上触控区域，字号不随视口无限缩小。对中文细笔画在暖纸底上适当提高字重或对比，逐页检查标点避头尾、孤字和溢出。
-
-## 7. 交付边界与使用建议
-
-本轮交付的是可编辑视觉源稿与真实设计系统，不是已开发网站。`.fig` 含状态变体与属性，但没有点击跳转原型连线、其他中间断点或中文成品画板；没有上线代码、CMS、支付/库存、后端表单或第三方商标授权。请在验收时用 Figma Desktop 打开六个画板与两页规范，在 `reports/verification.log` 查看 35 项实测，再把型号文案、价格/库存、认证主张与品牌素材授权交品牌方做上线前终审。需要继续返修时，以同一 `.fig` 与基础组件为单一源编辑，确保后续视觉、代码或本地化不回到互不对应的 SVG/tokens。
+1. 在 Figma Desktop 导入根目录 [FlexTherm-Website-Redesign.fig](FlexTherm-Website-Redesign.fig) 打开，字体 Inter 为公开字体；缺字可替换。文件经真实打开、另存、重读验证：三页、六FRAME、31 Paint/14 Text Styles、919 TEXT全绑定、77图像填充/20 distinct、7组件集35变体27实例均保留。结构全文见 [reports/final-figma-saved-audit.json](reports/final-figma-saved-audit.json)。
+2. 全新 clone 后执行 `python tools/verify_delivery.py`（纯标准库、离线），或按 [reports/SHA256SUMS.txt](reports/SHA256SUMS.txt) 重算字节。`.gitattributes` 锁定文本原始字节，防止 Windows CRLF 转换。最终实跑 **RESULT: 50/50 checks passed**，退出码0，日志见 [reports/verification.log](reports/verification.log)。严格文字几何复算六画板重叠0、越界0、塌缩0。
+3. 公开审计仅将一条样式描述转成中性 UI 说明（见 manifest.publicAuditNote），不改动 .fig 或任何节点/样式/组件。文件不会因该公开发布副本重算主体哈希。
+4. **范围**：交付是可继续编辑的视觉源稿与组件库，不是完成开发的线上网站；无生产代码、CMS、支付、实时库存、表单后端。组件有真实状态变体，但未交付可点击跳转原型连线；仅桌面1440/移动390主端，无其他断点或已完成中文/多语成品。第04页为公开企业应用研究，不是独立调研/客户署名部署；指标与合规须客户及法规团队最终确认。价格、认证、规格以 FlexTherm 实时官方信息为准。交付资料日期 2026-12-23。

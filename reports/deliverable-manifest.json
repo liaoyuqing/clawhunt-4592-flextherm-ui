@@ -1,41 +1,58 @@
 {
-  "schema": "flextherm-4592-delivery/1",
+  "schema": "flextherm-4592-redesign/2",
   "order": "4592",
-  "reworkRound": 1,
-  "title": "FlexTherm Corporate Website UI Redesign — Rework Round 1",
-  "artifact": "FlexTherm-Website-Rework.fig",
-  "artifactBytes": 2629421,
-  "artifactSha256": "6e7c1358b227c0732fec80416a81e1891a1f78a842a56a54b74b008f8b4f2ed0",
+  "title": "FlexTherm Corporate Website — Native Editable Figma UI Redesign",
+  "artifact": "FlexTherm-Website-Redesign.fig",
+  "artifactBytes": 3030835,
+  "artifactSha256": "758a9066516c025ab398fc828cd60a421cb08548ed4c988f66e3517095a23d91",
   "figmaDesktopSavedLocalCopy": true,
-  "preFigmaSerializationSha256": "57cef1d38495e618d2896853f85a11ce3c3a6b9979eb650fb08c28eba5882244",
-  "figmaDesktopSavedAtLocal": "2026-12-23T19:28:24+08:00",
+  "preFigmaSerializedCandidateSha256": "fb076e9492c13ee4cb9d82c05cd6c64f58ad7307469052cb336930a3c20a08a9",
+  "figmaDesktopSavedAtLocal": "2026-12-23T21:01:47.5731083+08:00",
+  "figmaDesktopAppVersion": "126.12.8",
   "verificationDate": "2026-12-23",
-  "auditReportSha256": "4090233f688c1afb402cb9f5d8e7ab8366d991f1855573d1e9edcf249e89ed88",
+  "auditReportSha256": "15fd03756a8379d6728c8c293be8120977667e61c088637a3ad29fa4682a77c8",
+  "publicAuditNote": "One paint-style description is published as neutral UI wording (Supporting copy and secondary input hints.) instead of the embedded wording; no node, style, component or binary field was changed.",
   "officialPageEvidenceSha256": "873986942bb1e9c3a2e5184528f4015d03a986c8e5d036bda9e65974f3376fe6",
+  "officialEnterpriseEvidenceSha256": "edc813c3c0af6a3cbb634ea47138af9456b04bfc1435793f3a36d4250b82a7a5",
   "screenshots": [
     {
       "path": "screenshots/figma-desktop-overview.png",
-      "width": 2564,
-      "height": 1324,
-      "bytes": 622361,
-      "sha256": "bf186be12c127a81aff76f017c092bb7b46e997cf9fc4a289e7af0fbfed7a391"
+      "width": 2560,
+      "height": 1312,
+      "bytes": 776041,
+      "sha256": "390635d45c7a5dd440b979cdb36c6efff6d63f137bba96fcf4f27433e8c5a64f"
     },
     {
       "path": "screenshots/figma-desktop-foundations.png",
-      "width": 2564,
-      "height": 1324,
-      "bytes": 308749,
-      "sha256": "5a3aac7e4f92ada3deb9d9f3d6b0ca62afa16c94581b5dfe45b5501b7d3670ce"
+      "width": 2560,
+      "height": 1312,
+      "bytes": 300322,
+      "sha256": "07bd0a4bd9d3c298e6959050d23757f94ad6ddd6a999c211efc2dd05fa3be4b7"
     },
     {
       "path": "screenshots/figma-desktop-components.png",
-      "width": 2564,
-      "height": 1324,
-      "bytes": 259064,
-      "sha256": "6d1f633f6300cbda3f3373f676c6ae3a03b305cdbd97b6c0df0f0d4db0b95273"
+      "width": 2560,
+      "height": 1312,
+      "bytes": 267131,
+      "sha256": "340498972671b0880da46253c31d1bf371b1e89b24a0b8dd73cd3095686d1501"
     }
   ],
   "assets": [
+    {
+      "path": "assets/case-automotive.jpg",
+      "bytes": 154496,
+      "sha256": "ac4b127bcad052c77e8ba73937924d3098007b0db1d5e300ffe9192460cb98e6"
+    },
+    {
+      "path": "assets/case-energy-storage.jpg",
+      "bytes": 117562,
+      "sha256": "e016178b813ed50464932a4f449f47fa0f99291ed480d8549ed217d7605b44fd"
+    },
+    {
+      "path": "assets/case-medical.jpg",
+      "bytes": 77000,
+      "sha256": "ba8ce39987fa5833297411eb9530515ab0325f322fbca8aaf99ad703318bd07c"
+    },
     {
       "path": "assets/heated-folding-pads.png",
       "bytes": 106302,
@@ -152,46 +169,53 @@
         "name": "01 · Home — Desktop",
         "type": "FRAME",
         "width": 1440,
-        "height": 3724
+        "height": 3724,
+        "children": 378
       },
       {
         "name": "02 · Products & Services — Desktop",
         "type": "FRAME",
         "width": 1440,
-        "height": 3226
+        "height": 3226,
+        "children": 146
       },
       {
         "name": "03 · Product Detail — Neck & Shoulder Heating Pad",
         "type": "FRAME",
         "width": 1440,
-        "height": 3680
+        "height": 3680,
+        "children": 156
       },
       {
-        "name": "04 · Technology & Applications — Desktop",
+        "name": "04 · Enterprise Case Studies — Desktop",
         "type": "FRAME",
         "width": 1440,
-        "height": 3378
+        "height": 4992,
+        "children": 183
       },
       {
         "name": "05 · About & Contact — Desktop",
         "type": "FRAME",
         "width": 1440,
-        "height": 3960
+        "height": 3960,
+        "children": 173
       },
       {
         "name": "06 · Home — Mobile",
         "type": "FRAME",
         "width": 390,
-        "height": 3912
+        "height": 4878,
+        "children": 203
       }
     ],
     "paintStyles": 31,
     "textStyles": 14,
-    "textNodes": 865,
-    "textNodesWithStyle": 865,
-    "textNodesWithFillStyle": 865,
+    "textNodes": 919,
+    "textNodesWithStyle": 919,
+    "textNodesWithFillStyle": 919,
     "unresolvedTextFill": 0,
-    "imageFillNodes": 75,
+    "imageFillNodes": 77,
+    "imageFillDistinctNodes": 20,
     "componentSets": [
       {
         "name": "Button",
@@ -283,7 +307,7 @@
       },
       {
         "name": "Nav / Desktop",
-        "variants": 5,
+        "variants": 6,
         "properties": [
           {
             "type": "VARIANT",

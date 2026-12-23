@@ -1,0 +1,159 @@
+{
+  "schema": "flextherm-enterprise-case-sources-v1",
+  "capturedDateUtc": "2026-12-23",
+  "publicPage": {
+    "publisher": "FlexTherm",
+    "site": "https://flextherm.tech/",
+    "title": "Business Solutions",
+    "url": "https://flextherm.tech/business-solutions/",
+    "httpStatus": 200,
+    "contentType": "text/html",
+    "capturedAtUtc": "2026-12-23T12:23:42.859Z",
+    "bytes": 1316982,
+    "sha256": "ef77d5ee5af26babdc746676ecd29a26bd23a48ed8f5c70f87b94505b478288b",
+    "observedPositioning": "Five industries. One flexible platform.",
+    "note": "Separate English enterprise site of the same FlexTherm brand. Enterprise claims here are attributed to flextherm.tech, not to flextherm.cn."
+  },
+  "officialSolutionBriefs": [
+    {
+      "id": "ESS-EN-1.0",
+      "industry": "Energy Storage Systems",
+      "title": "Battery Thermal Management Solution",
+      "url": "https://flextherm.tech/wp-content/uploads/2026/09/FlexTherm-Battery-Thermal-Management-Solution-EN.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 53492,
+      "sha256": "2a1f577b9fc04d658a90aab906fd947aaa76bbfb3a2d5f55728dd770b36afa0d",
+      "pages": 4,
+      "extractedTextCharacters": 6330,
+      "publishedFiguresUsed": [
+        {
+          "value": "10 min",
+          "meaning": "Pack pre-heated to working temperature within 10 minutes."
+        },
+        {
+          "value": "1–2 mm",
+          "meaning": "Flexible heating jacket thickness; no loss of pack volume."
+        },
+        {
+          "value": "< 10°C",
+          "meaning": "Low-temperature trigger threshold in the reported dual-sensor control logic."
+        }
+      ],
+      "publishedCapabilitiesUsed": [
+        "CNT heating film around storage cells",
+        "Dual-sensor control integrated with existing pack BMS",
+        "Automatic pre-heating below 10°C and hold-mode control",
+        "Custom film layout, electrodes, NTC control board and firmware development",
+        "Compliance documentation support for RoHS, CE and electrical safety",
+        "Prototypes, validated tooling and scale-up path"
+      ],
+      "interpretation": "Reported features and targets in an official solution brief; not an independently tested result or a named deployment."
+    },
+    {
+      "id": "AUTO-EN-2.0",
+      "industry": "Automotive OEM & Tier-1",
+      "title": "Automotive Thermal Management Solution",
+      "url": "https://flextherm.tech/wp-content/uploads/2026/09/FlexTherm-Automotive-Thermal-Management-Solution-EN.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 58269,
+      "sha256": "127bc9b242ac154d9c711a6524ffd43f159ae1490ccfb541d2d690682226710e",
+      "pages": 6,
+      "extractedTextCharacters": 8873,
+      "publishedFiguresUsed": [
+        {
+          "value": "200%+",
+          "meaning": "Low-temperature range improvement versus an unheated pack; the brief presents this as a calculation/target, not necessarily a measured result."
+        },
+        {
+          "value": "¥28 / zone",
+          "meaning": "Reported integrated cost of CNT seat heating, compared with ¥35 per zone for a conventional solution."
+        },
+        {
+          "value": "30%+",
+          "meaning": "Reported lower energy use for CNT seat heating versus conventional seat heating."
+        },
+        {
+          "value": "98.5%",
+          "meaning": "Reported cabin-heating energy reduction versus PTC in a reference case."
+        }
+      ],
+      "publishedCapabilitiesUsed": [
+        "Traction battery pre-heating via flexible jacket or embedded cell array",
+        "Surface seat heating across backrest, cushion and leg support",
+        "Independent seat zones with low-voltage drive",
+        "Cabin radiant interior surfaces",
+        "Custom thermal profile, film layout, control board, firmware and production path"
+      ],
+      "interpretation": "Figures are published claims and calculations/targets from an official solution brief, not independent measurements, audited deployments or guaranteed outcomes."
+    },
+    {
+      "id": "MED-EN-2026.9",
+      "industry": "Medical & Patient Warming",
+      "title": "Medical Thermal Management Solution",
+      "url": "https://flextherm.tech/wp-content/uploads/2026/09/FlexTherm-Medical-Thermal-Management-Solution-EN.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 57823,
+      "sha256": "bb02f2c9eead4fe5e5998d2db8665a7907b67dc14316eba0fac2a700806a8b05",
+      "pages": 6,
+      "extractedTextCharacters": 9233,
+      "publishedFiguresUsed": [
+        {
+          "value": "±1 °C",
+          "meaning": "Reported temperature-control accuracy for the medical heating module."
+        },
+        {
+          "value": "≤24 V",
+          "meaning": "Low-voltage supply architecture across the published medical heating range."
+        },
+        {
+          "value": "40 cycles",
+          "meaning": "Reported standard machine-wash cycles with no loss of performance."
+        }
+      ],
+      "publishedCapabilitiesUsed": [
+        "Thin conformable surface heating rather than wire",
+        "Operating-table mattress heating layers, patient warming blankets, localised wraps and device-integrated modules",
+        "NTC sensing and FlexTherm control algorithms",
+        "Multi-layer over-current, over-temperature and abnormality protection",
+        "Washable and disinfectable design, custom development and compliance documentation support"
+      ],
+      "interpretation": "Published design claims only. Not clinical outcome evidence, regulatory clearance, medical advice or independent test data. Medical use requires independent device validation and applicable regulatory clearance."
+    }
+  ],
+  "images": [
+    {
+      "asset": "assets/case-energy-storage.jpg",
+      "role": "Energy Storage / published official page image",
+      "source": "flextherm.tech Business Solutions page",
+      "bytes": 117562,
+      "width": 1024,
+      "height": 768,
+      "sha256": "e016178b813ed50464932a4f449f47fa0f99291ed480d8549ed217d7605b44fd",
+      "note": "Original JPEG bytes decoded from the official page; not a customer site photograph and not a depiction of a named deployment."
+    },
+    {
+      "asset": "assets/case-automotive.jpg",
+      "role": "Automotive / published official page image",
+      "source": "flextherm.tech Business Solutions page",
+      "bytes": 154496,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ac4b127bcad052c77e8ba73937924d3098007b0db1d5e300ffe9192460cb98e6",
+      "note": "Original JPEG bytes decoded from the official page; illustrative official business imagery, not a named customer deployment."
+    },
+    {
+      "asset": "assets/case-medical.jpg",
+      "role": "Medical / published official page image",
+      "source": "flextherm.tech Business Solutions page",
+      "bytes": 77000,
+      "width": 1200,
+      "height": 900,
+      "sha256": "ba8ce39987fa5833297411eb9530515ab0325f322fbca8aaf99ad703318bd07c",
+      "note": "Original JPEG bytes decoded from the official page; published application imagery, not evidence of clinical results or regulatory approval."
+    }
+  ],
+  "editorialBoundary": "The case studies are constructed from official published enterprise application materials. No named customers, customer logos, testimonials, contract values, signed agreements, audited deployments or independent measurements are invented or implied. Published figures are reproduced with attribution. The medical figures are design claims and the automotive metrics are published claims/calculations/targets; they are not our own tests."
+}
