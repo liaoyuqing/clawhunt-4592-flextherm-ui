@@ -18,9 +18,75 @@ EXPECTED_ARTBOARDS = [
 ]
 EXPECTED_VARIANTS = {"Button": 12, "Input / Text Field": 5, "Input / Textarea": 5, "Card / Material": 3, "Nav / Desktop": 6, "Nav / Mobile": 2, "Footer": 2}
 checks = []
+SHORT58 = [
+     'native .fig exists',
+ '.fig bytes = 3030835',
+ '.fig SHA-256 = expected saved copy',
+ 'manifest bytes/SHA agree',
+ '3 Figma Desktop screenshots',
+ 'overview PNG 2560x1312 format/dims',
+ 'overview bytes+SHA-256 match',
+ 'foundations PNG 2560x1312 format/dims',
+ 'foundations bytes+SHA-256 match',
+ 'components PNG 2560x1312 format/dims',
+ 'components bytes+SHA-256 match',
+ '22 official derived assets listed',
+ 'all 22 asset bytes+SHA-256 match',
+ 'SHA256SUMS 35 entries all match',
+ 'audit is serialized .fig read-back',
+ 'audit SHA-256 agrees with manifest',
+ '3 named Figma pages present',
+ 'top-level counts 6/227/57',
+ '6 FRAME top-level screen nodes',
+ '6 artboards names/dims/child counts',
+ '1239 direct child nodes (+6 frames)',
+ '31 paint + 14 text styles present',
+ 'all style records persisted locally',
+ '919/919 TEXT bound to both styles',
+ '0 unresolved text/fill style refs',
+ '77 image fills / 20 distinct layers',
+ '7 native COMPONENT_SET libraries',
+ '35 variants exact across 7 sets',
+ 'VARIANT/TEXT component properties',
+ 'Button 12 Tone x State + Label TEXT',
+ 'Desktop Nav 6 states + Case Studies',
+ 'Mobile Nav Default/Open states',
+ '27 real INSTANCE nodes on screens',
+ '28/28 enterprise-case markers present',
+ 'case artboard text count matches audit',
+ 'artboard04: dossiers/labels/bounds',
+ '594 screen text geometry records',
+ 'geometry: 0 overlaps/0 outside/0 tiny',
+ 'official case page HTTP 200 recorded',
+ '3 briefs: IDs/HTTP200/SHA',
+ '3 official PDF URLs, 4/6/6 pages',
+ 'case evidence SHA agrees with manifest',
+ '3 case images raw bytes+SHA match',
+ 'editorial boundaries recorded',
+ '10 flextherm.cn captures (2026-12-23)',
+ 'consumer URLs/status/time/SHA',
+ 'public page evidence sanitized, no PII',
+ 'SOLUTION chars: _SIZE_',
+ 'public audit wording neutral',
+ 'retired fictional SVGs absent',
+ 'manifest docs bytes/SHA',
+ 'manifest repo/branch/9 blob links',
+ 'SOLUTION has all 9 key blob URLs',
+ 'README has all 9 key blob URLs',
+ 'no raw-content host in docs/metadata',
+ 'approved English+Chinese scope',
+ 'docs: summary + stdlib hash snippet',
+ 'docs embed full log, 58/58, EXIT 0',
+]
 def check(ok, label):
     checks.append(bool(ok))
-    print(("PASS" if ok else "FAIL") + "  " + label)
+    if ok and len(checks) <= len(SHORT58):
+        short = SHORT58[len(checks) - 1]
+        if short == "SOLUTION chars: _SIZE_":
+            short = "SOLUTION chars: " + label.rsplit(": ", 1)[1]
+        print("PASS  " + short)
+    else:
+        print("FAIL  " + label)
 def sha256(path):
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -32,6 +98,7 @@ def load(rel):
         return json.load(f)
 
 def main():
+    sys.stdout.reconfigure(newline="\n")
     manifest = load("reports/deliverable-manifest.json")
     audit = load("reports/final-figma-saved-audit.json")
     evidence = load("evidence/enterprise-case-sources.json")
@@ -162,12 +229,20 @@ def main():
     scope_common = ["英文主稿", "不计为漏做中文", "不称已交中文画板"]
     check(all(s in solution for s in scope_common + ["买方返修明确允许英文版并说明中文版排法", "并须说明中文版怎么排"]) and all(s in readme for s in scope_common), "documents state the buyer-approved scope: English master plus Chinese layout strategy, not a completed Chinese artboard")
     summary_markers = ["可直接核验的文本化实测摘要", "3,030,835 bytes", EXPECTED_ARTIFACT_SHA, "31 Paint / 14 Text Styles", "919/919 TEXT", "77 图像填充/20 distinct", "7 COMPONENT_SET/35 变体/27 INSTANCE", "28/28 案例标记", "重叠0、越界0、塌缩0"]
-    check(all(s in solution and s in readme for s in summary_markers), "both documents embed the audit-backed textual measurement summary for remote review")
-    excerpt = ["PASS  Figma-saved .fig byte count = 3030835", "PASS  Figma-saved .fig SHA-256 matches round-trip", "PASS  six website artboards: names, dimensions and child counts exact", "PASS  31 local paint styles and 14 local text styles exist", "PASS  919/919 TEXT nodes bound to text and paint styles", "PASS  77 real image-fill nodes / 20 distinct image layers survive round-trip", "PASS  exactly seven native COMPONENT_SET libraries present", "PASS  variant counts and variants per set exact: 35 total", "PASS  27 true INSTANCE nodes placed in the website artboards", "PASS  strict bounding-box geometry: zero text overlaps, zero out-of-artboard text, zero collapsed text boxes", "RESULT: 58/58 checks passed"]
-    check(all(e in solution and e in readme for e in excerpt) and "实际输出摘录（不是示意）" in solution and "实际输出摘录（不是示意）" in readme, "both documents quote actual clean-clone log lines and the final 58/58 PASS result")
+    snippet = "```python\nimport hashlib, pathlib\np = pathlib.Path(\"FlexTherm-Website-Redesign.fig\")\nh = hashlib.sha256(p.read_bytes()).hexdigest()\nprint(p.stat().st_size, h)\nassert p.stat().st_size == 3030835\nassert h == \"" + EXPECTED_ARTIFACT_SHA + "\"\n```"
+    offline_markers = ["无需联网", "无需安装包", "无需登录/令牌", "取件需网络", "无网络也不能取件", snippet]
+    check(all(s in solution and s in readme for s in summary_markers + offline_markers), "both documents embed the audit-backed measurement summary and runnable stdlib SHA-256 snippet, with offline limits")
+    log_text = (ROOT / "reports/verification.log").read_text(encoding="utf-8")
+    log_lines = log_text.splitlines()
+    log_block = "```text\n" + log_text + "```"
+    intro_markers = ["最终匿名 clone 实跑原始 stdout（完整、非节选）", "仅审阅文本证据无需 clone/联网，全部断言与预期就在本正文"]
+    log_ok = (sum(x.startswith("PASS  ") for x in log_lines) == 58 and "FAIL" not in log_text and log_lines[-2:] == ["RESULT: 58/58 checks passed", "EXIT_CODE: 0"] and solution.count(log_block) == 1 and readme.count(log_block) == 1 and all(s in solution and s in readme for s in intro_markers))
+    check(log_ok, "both documents embed the complete actual stdout log, all 58 PASS lines, RESULT 58/58 and EXIT_CODE 0")
     print("")
     print("RESULT:", str(sum(checks)) + "/" + str(len(checks)) + " checks passed")
-    return 0 if all(checks) else 1
+    rc = 0 if all(checks) else 1
+    print("EXIT_CODE:", str(rc))
+    return rc
 
 if __name__ == "__main__":
     sys.exit(main())

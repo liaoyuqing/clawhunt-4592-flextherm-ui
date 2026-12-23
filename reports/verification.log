@@ -1,60 +1,61 @@
-PASS  redesign native .fig source exists
-PASS  Figma-saved .fig byte count = 3030835
-PASS  Figma-saved .fig SHA-256 matches round-trip
-PASS  manifest artifact hash and bytes agree
-PASS  three fresh Figma Desktop evidence screenshots listed
-PASS  PNG dimensions/format screenshots/figma-desktop-overview.png
-PASS  SHA-256/bytes screenshots/figma-desktop-overview.png
-PASS  PNG dimensions/format screenshots/figma-desktop-foundations.png
-PASS  SHA-256/bytes screenshots/figma-desktop-foundations.png
-PASS  PNG dimensions/format screenshots/figma-desktop-components.png
-PASS  SHA-256/bytes screenshots/figma-desktop-components.png
-PASS  22 official website-derived image assets listed
-PASS  all asset SHA-256 digests and byte counts match
-PASS  SHA256SUMS.txt covers .fig, screenshots, assets, audit, two evidence files, five documentation files and manifest; all match
-PASS  structural report is from serialized .fig read-back after Figma saved local copy
-PASS  public audit report hash agrees with manifest
-PASS  three named Figma pages present
-PASS  top-level node counts: 6 screens + 227 foundations + 57 library items
-PASS  all six website top-level nodes are FRAME, not groups/images
-PASS  six website artboards: names, dimensions and child counts exact
-PASS  six artboards contain 1239 direct children; 1245 nodes including frames
-PASS  31 local paint styles and 14 local text styles exist
-PASS  every style has a persisted local style record
-PASS  919/919 TEXT nodes bound to text and paint styles
-PASS  no unresolved text style or fill references
-PASS  77 real image-fill nodes / 20 distinct image layers survive round-trip
-PASS  exactly seven native COMPONENT_SET libraries present
-PASS  variant counts and variants per set exact: 35 total
-PASS  VARIANT/TEXT component property definitions persisted
-PASS  Button has real Tone-by-State variants plus editable Label TEXT property
-PASS  Desktop navigation has six states including Case Studies
-PASS  Mobile navigation exposes Default and Open states
-PASS  27 true INSTANCE nodes placed in the website artboards
-PASS  28/28 required enterprise-case text markers present across serialized screens
-PASS  case-study artboard and text count match serialized evidence
-PASS  artboard 04 contains all three full enterprise dossiers, five-part narrative labels and attribution boundaries
-PASS  594 positioned text geometry records retained for screen text layers
-PASS  strict bounding-box geometry: zero text overlaps, zero out-of-artboard text, zero collapsed text boxes
-PASS  official enterprise source page provenance recorded with HTTP 200
-PASS  three official solution briefs: ids, HTTP 200 and raw PDF SHA-256 recorded
-PASS  brief URLs resolve to the official September 2026 PDFs; 4/6/6 pages recorded
-PASS  enterprise evidence hash agrees with manifest
-PASS  three official enterprise images match recorded raw bytes and SHA-256
-PASS  editorial boundary denies invented customers, deployments or independent tests
-PASS  ten official flextherm.cn page captures recorded from 2026-12-23
-PASS  consumer-site URLs, HTTP 200, capture times and raw SHA-256 present
-PASS  page evidence is sanitized: no personal email, phone number or footer contacts
-PASS  public SOLUTION.md is under 10000 characters: 9935
-PASS  public audit report uses neutral UI wording and no retired terms
-PASS  retired fictional SVG/Figma main deliverables are absent from current tree
-PASS  manifest publication metadata records README, SOLUTION, ASSETS, verification script and real log bytes/hashes
-PASS  manifest publication repository, main branch and nine exact blob/main links agree
-PASS  SOLUTION overview/reproduction include every anonymous-accessible key artifact URL
-PASS  README deliverables/reproduction include every anonymous-accessible key artifact URL
-PASS  delivery docs and metadata link via blob/main only, never the raw-content host
-PASS  documents state the buyer-approved scope: English master plus Chinese layout strategy, not a completed Chinese artboard
-PASS  both documents embed the audit-backed textual measurement summary for remote review
-PASS  both documents quote actual clean-clone log lines and the final 58/58 PASS result
+PASS  native .fig exists
+PASS  .fig bytes = 3030835
+PASS  .fig SHA-256 = expected saved copy
+PASS  manifest bytes/SHA agree
+PASS  3 Figma Desktop screenshots
+PASS  overview PNG 2560x1312 format/dims
+PASS  overview bytes+SHA-256 match
+PASS  foundations PNG 2560x1312 format/dims
+PASS  foundations bytes+SHA-256 match
+PASS  components PNG 2560x1312 format/dims
+PASS  components bytes+SHA-256 match
+PASS  22 official derived assets listed
+PASS  all 22 asset bytes+SHA-256 match
+PASS  SHA256SUMS 35 entries all match
+PASS  audit is serialized .fig read-back
+PASS  audit SHA-256 agrees with manifest
+PASS  3 named Figma pages present
+PASS  top-level counts 6/227/57
+PASS  6 FRAME top-level screen nodes
+PASS  6 artboards names/dims/child counts
+PASS  1239 direct child nodes (+6 frames)
+PASS  31 paint + 14 text styles present
+PASS  all style records persisted locally
+PASS  919/919 TEXT bound to both styles
+PASS  0 unresolved text/fill style refs
+PASS  77 image fills / 20 distinct layers
+PASS  7 native COMPONENT_SET libraries
+PASS  35 variants exact across 7 sets
+PASS  VARIANT/TEXT component properties
+PASS  Button 12 Tone x State + Label TEXT
+PASS  Desktop Nav 6 states + Case Studies
+PASS  Mobile Nav Default/Open states
+PASS  27 real INSTANCE nodes on screens
+PASS  28/28 enterprise-case markers present
+PASS  case artboard text count matches audit
+PASS  artboard04: dossiers/labels/bounds
+PASS  594 screen text geometry records
+PASS  geometry: 0 overlaps/0 outside/0 tiny
+PASS  official case page HTTP 200 recorded
+PASS  3 briefs: IDs/HTTP200/SHA
+PASS  3 official PDF URLs, 4/6/6 pages
+PASS  case evidence SHA agrees with manifest
+PASS  3 case images raw bytes+SHA match
+PASS  editorial boundaries recorded
+PASS  10 flextherm.cn captures (2026-12-23)
+PASS  consumer URLs/status/time/SHA
+PASS  public page evidence sanitized, no PII
+PASS  SOLUTION chars: 9972
+PASS  public audit wording neutral
+PASS  retired fictional SVGs absent
+PASS  manifest docs bytes/SHA
+PASS  manifest repo/branch/9 blob links
+PASS  SOLUTION has all 9 key blob URLs
+PASS  README has all 9 key blob URLs
+PASS  no raw-content host in docs/metadata
+PASS  approved English+Chinese scope
+PASS  docs: summary + stdlib hash snippet
+PASS  docs embed full log, 58/58, EXIT 0
 
 RESULT: 58/58 checks passed
+EXIT_CODE: 0
