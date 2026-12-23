@@ -75,7 +75,7 @@
 ## 6. 复验与打开方式
 
 1. 用 Figma Desktop 导入/打开仓库根目录 `FlexTherm-Website-Rework.fig`，查看三个页面。字体为 Inter，若本机缺字可在 Figma 中替换为可用字体。
-2. 运行 `python tools/verify_delivery.py`（或本机等价的 Python 3 入口），无需联网。脚本固定校验最终 `.fig` 的 SHA-256/字节数、三张 PNG 的真实签名与 2564×1324 尺寸、19 个资产哈希、`SHA256SUMS.txt`、序列化结构审计中的所有关键断言、旧 SVG 主交付缺席。实测输出 `RESULT: 35/35 checks passed`，退出码 0。
+2. 在**全新干净 clone**（包括 Windows 默认 `core.autocrlf=true` 的环境）中运行 `python tools/verify_delivery.py`（或本机等价的 Python 3 入口），无需联网。根目录 `.gitattributes` 以 `* -text` 禁止 Git 对文本做 CRLF/LF 转换，文本、JSON、校验清单及二进制媒体按原字节检出；请勿用会改写行尾的编辑器另存校验文件。脚本固定校验最终 `.fig` 的 SHA-256/字节数、三张 PNG 的真实签名与 2564×1324 尺寸、19 个资产哈希、`SHA256SUMS.txt`、序列化结构审计中的所有关键断言、脱敏官网取证与旧 SVG 主交付缺席。干净 clone 实测输出 `RESULT: 35/35 checks passed`，退出码 0。
 
 ## 7. 版本、范围与限制
 

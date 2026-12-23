@@ -1,0 +1,3 @@
+# Preserve delivered bytes exactly, including on Windows with core.autocrlf=true.
+# These pins are SHA-256 hashes of the LF blobs checked into this repository.
+* -text
