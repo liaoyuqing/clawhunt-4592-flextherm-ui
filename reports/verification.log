@@ -11,7 +11,7 @@ PASS  PNG dimensions/format screenshots/figma-desktop-components.png
 PASS  SHA-256/bytes screenshots/figma-desktop-components.png
 PASS  22 official website-derived image assets listed
 PASS  all asset SHA-256 digests and byte counts match
-PASS  SHA256SUMS.txt covers .fig, screenshots, assets, audit and two evidence files; all match
+PASS  SHA256SUMS.txt covers .fig, screenshots, assets, audit, two evidence files, five documentation files and manifest; all match
 PASS  structural report is from serialized .fig read-back after Figma saved local copy
 PASS  public audit report hash agrees with manifest
 PASS  three named Figma pages present
@@ -45,8 +45,16 @@ PASS  editorial boundary denies invented customers, deployments or independent t
 PASS  ten official flextherm.cn page captures recorded from 2026-12-23
 PASS  consumer-site URLs, HTTP 200, capture times and raw SHA-256 present
 PASS  page evidence is sanitized: no personal email, phone number or footer contacts
-PASS  public SOLUTION.md is under 10000 characters: 7721
+PASS  public SOLUTION.md is under 10000 characters: 9935
 PASS  public audit report uses neutral UI wording and no retired terms
 PASS  retired fictional SVG/Figma main deliverables are absent from current tree
+PASS  manifest publication metadata records README, SOLUTION, ASSETS, verification script and real log bytes/hashes
+PASS  manifest publication repository, main branch and nine exact blob/main links agree
+PASS  SOLUTION overview/reproduction include every anonymous-accessible key artifact URL
+PASS  README deliverables/reproduction include every anonymous-accessible key artifact URL
+PASS  delivery docs and metadata link via blob/main only, never the raw-content host
+PASS  documents state the buyer-approved scope: English master plus Chinese layout strategy, not a completed Chinese artboard
+PASS  both documents embed the audit-backed textual measurement summary for remote review
+PASS  both documents quote actual clean-clone log lines and the final 58/58 PASS result
 
-RESULT: 50/50 checks passed
+RESULT: 58/58 checks passed

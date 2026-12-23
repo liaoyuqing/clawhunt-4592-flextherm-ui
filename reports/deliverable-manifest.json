@@ -1,5 +1,5 @@
 {
-  "schema": "flextherm-4592-redesign/2",
+  "schema": "flextherm-4592-redesign/3",
   "order": "4592",
   "title": "FlexTherm Corporate Website — Native Editable Figma UI Redesign",
   "artifact": "FlexTherm-Website-Redesign.fig",
@@ -14,6 +14,49 @@
   "publicAuditNote": "One paint-style description is published as neutral UI wording (Supporting copy and secondary input hints.) instead of the embedded wording; no node, style, component or binary field was changed.",
   "officialPageEvidenceSha256": "873986942bb1e9c3a2e5184528f4015d03a986c8e5d036bda9e65974f3376fe6",
   "officialEnterpriseEvidenceSha256": "edc813c3c0af6a3cbb634ea47138af9456b04bfc1435793f3a36d4250b82a7a5",
+  "publication": {
+    "repository": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui",
+    "branch": "main",
+    "blobMainBase": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/",
+    "links": {
+      "repo": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui",
+      "artifact": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/FlexTherm-Website-Redesign.fig",
+      "auditReport": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/reports/final-figma-saved-audit.json",
+      "verificationLog": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/reports/verification.log",
+      "deliverableManifest": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/reports/deliverable-manifest.json",
+      "sha256Sums": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/reports/SHA256SUMS.txt",
+      "overview": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/screenshots/figma-desktop-overview.png",
+      "foundations": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/screenshots/figma-desktop-foundations.png",
+      "components": "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui/blob/main/screenshots/figma-desktop-components.png"
+    }
+  },
+  "documentation": [
+    {
+      "path": "README.md",
+      "bytes": 19619,
+      "sha256": "4be325414f4ae6ab24802bb9f1d7cc38bbc2686b56577ccdd5cc253f53483233"
+    },
+    {
+      "path": "SOLUTION.md",
+      "bytes": 14936,
+      "sha256": "20e752eb8daa482333432f9e0aa01160033ae8dc5a989324aeeb3773b2065fcf"
+    },
+    {
+      "path": "ASSETS.md",
+      "bytes": 5948,
+      "sha256": "12ac7e11c5b481f486020ead68dbfe54a3efd5800febe486f451bc86f46d9300"
+    },
+    {
+      "path": "tools/verify_delivery.py",
+      "bytes": 16304,
+      "sha256": "c16e26527beab93281e01bfb0f24ebc2d04a5384a715c5218d5a7d6440058509"
+    },
+    {
+      "path": "reports/verification.log",
+      "bytes": 4208,
+      "sha256": "c962941de9d001186aef0031e37dcb3d44ac217d712718f09966564e2f3ebe9a"
+    }
+  ],
   "screenshots": [
     {
       "path": "screenshots/figma-desktop-overview.png",

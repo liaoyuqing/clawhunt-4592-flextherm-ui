@@ -35,6 +35,20 @@ def main():
     manifest = load("reports/deliverable-manifest.json")
     audit = load("reports/final-figma-saved-audit.json")
     evidence = load("evidence/enterprise-case-sources.json")
+    doc_paths = ["README.md", "SOLUTION.md", "ASSETS.md", "tools/verify_delivery.py", "reports/verification.log"]
+    base = "https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui"
+    blob = base + "/blob/main/"
+    expected_links = {
+        "repo": base,
+        "artifact": blob + FIG,
+        "auditReport": blob + "reports/final-figma-saved-audit.json",
+        "verificationLog": blob + "reports/verification.log",
+        "deliverableManifest": blob + "reports/deliverable-manifest.json",
+        "sha256Sums": blob + "reports/SHA256SUMS.txt",
+        "overview": blob + "screenshots/figma-desktop-overview.png",
+        "foundations": blob + "screenshots/figma-desktop-foundations.png",
+        "components": blob + "screenshots/figma-desktop-components.png",
+    }
     fig = ROOT / FIG
     check(fig.is_file() and manifest["artifact"] == FIG, "redesign native .fig source exists")
     check(fig.stat().st_size == EXPECTED_ARTIFACT_BYTES, "Figma-saved .fig byte count = 3030835")
@@ -53,13 +67,13 @@ def main():
     check(len(assets) == 22, "22 official website-derived image assets listed")
     check(all((ROOT / a["path"]).is_file() and (ROOT / a["path"]).stat().st_size == a["bytes"] and sha256(ROOT / a["path"]) == a["sha256"] for a in assets), "all asset SHA-256 digests and byte counts match")
     sums = (ROOT / "reports/SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
-    expected_sum_count = 1 + len(shots) + len(assets) + 1 + 2
+    expected_sum_count = 1 + len(shots) + len(assets) + 1 + 2 + len(doc_paths) + 1
     sums_ok = len(sums) == expected_sum_count
     for line in sums:
         digest, rel = line.split("  ", 1)
         if not ((ROOT / rel).is_file() and sha256(ROOT / rel) == digest):
             sums_ok = False
-    check(sums_ok, "SHA256SUMS.txt covers .fig, screenshots, assets, audit and two evidence files; all match")
+    check(sums_ok, "SHA256SUMS.txt covers .fig, screenshots, assets, audit, two evidence files, five documentation files and manifest; all match")
     check(audit.get("serializedFileAudited") is True, "structural report is from serialized .fig read-back after Figma saved local copy")
     check(sha256(ROOT / "reports/final-figma-saved-audit.json") == manifest["auditReportSha256"], "public audit report hash agrees with manifest")
     check([p["name"] for p in audit["pages"]] == ["01 · Website Screens", "02 · Foundations", "03 · Component Library"], "three named Figma pages present")
@@ -132,6 +146,25 @@ def main():
     check(not re.search(r"(?i)" + retired_word, audit_text) and "Supporting copy and secondary input hints." in audit_text, "public audit report uses neutral UI wording and no retired terms")
     retired = [FIG.replace("Redesign","Rework"), "design/pages/home.svg", "design/pages/products.svg", "design/components/button.svg"]
     check(not any((ROOT / p).exists() for p in retired), "retired fictional SVG/Figma main deliverables are absent from current tree")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    documentation_ok = [d["path"] for d in manifest["documentation"]] == doc_paths
+    for d in manifest["documentation"]:
+        p = ROOT / d["path"]
+        documentation_ok = documentation_ok and p.is_file() and p.stat().st_size == d["bytes"] and sha256(p) == d["sha256"]
+    check(documentation_ok, "manifest publication metadata records README, SOLUTION, ASSETS, verification script and real log bytes/hashes")
+    pub = manifest.get("publication", {})
+    check(pub == {"repository": base, "branch": "main", "blobMainBase": blob, "links": expected_links}, "manifest publication repository, main branch and nine exact blob/main links agree")
+    check(all(u in solution for u in expected_links.values()), "SOLUTION overview/reproduction include every anonymous-accessible key artifact URL")
+    check(all(u in readme for u in expected_links.values()), "README deliverables/reproduction include every anonymous-accessible key artifact URL")
+    raw_host = "raw." + "githubusercontent.com"
+    docs_and_metadata = [solution, readme, audit_text, json.dumps(manifest, ensure_ascii=False), (ROOT / "ASSETS.md").read_text(encoding="utf-8"), evidence, pages_ev]
+    check(all(raw_host not in json.dumps(x, ensure_ascii=False).lower() if not isinstance(x, str) else raw_host not in x.lower() for x in docs_and_metadata), "delivery docs and metadata link via blob/main only, never the raw-content host")
+    scope_common = ["英文主稿", "不计为漏做中文", "不称已交中文画板"]
+    check(all(s in solution for s in scope_common + ["买方返修明确允许英文版并说明中文版排法", "并须说明中文版怎么排"]) and all(s in readme for s in scope_common), "documents state the buyer-approved scope: English master plus Chinese layout strategy, not a completed Chinese artboard")
+    summary_markers = ["可直接核验的文本化实测摘要", "3,030,835 bytes", EXPECTED_ARTIFACT_SHA, "31 Paint / 14 Text Styles", "919/919 TEXT", "77 图像填充/20 distinct", "7 COMPONENT_SET/35 变体/27 INSTANCE", "28/28 案例标记", "重叠0、越界0、塌缩0"]
+    check(all(s in solution and s in readme for s in summary_markers), "both documents embed the audit-backed textual measurement summary for remote review")
+    excerpt = ["PASS  Figma-saved .fig byte count = 3030835", "PASS  Figma-saved .fig SHA-256 matches round-trip", "PASS  six website artboards: names, dimensions and child counts exact", "PASS  31 local paint styles and 14 local text styles exist", "PASS  919/919 TEXT nodes bound to text and paint styles", "PASS  77 real image-fill nodes / 20 distinct image layers survive round-trip", "PASS  exactly seven native COMPONENT_SET libraries present", "PASS  variant counts and variants per set exact: 35 total", "PASS  27 true INSTANCE nodes placed in the website artboards", "PASS  strict bounding-box geometry: zero text overlaps, zero out-of-artboard text, zero collapsed text boxes", "RESULT: 58/58 checks passed"]
+    check(all(e in solution and e in readme for e in excerpt) and "实际输出摘录（不是示意）" in solution and "实际输出摘录（不是示意）" in readme, "both documents quote actual clean-clone log lines and the final 58/58 PASS result")
     print("")
     print("RESULT:", str(sum(checks)) + "/" + str(len(checks)) + " checks passed")
     return 0 if all(checks) else 1
