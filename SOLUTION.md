@@ -4,13 +4,13 @@
 
 **交付状态：** 第 1 次平台返修的可验收原生设计源。此前仅有 SVG + tokens 的基线已撤出当前主交付；当前文件全集以 FlexTherm 真实官网为品牌与内容依据。
 
-![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](https://raw.githubusercontent.com/liaoyuqing/clawhunt-4592-flextherm-ui/main/screenshots/figma-desktop-overview.png)
+![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](screenshots/figma-desktop-overview.png)
 
 ## 1. 先回应本轮 blocker
 
 | 客户要求 | 本轮实际交付 | 怎么核验 |
 | --- | --- | --- |
-| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](https://raw.githubusercontent.com/liaoyuqing/clawhunt-4592-flextherm-ui/main/FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
+| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
 | 六个页面各一个画板 | `01 Website Screens` 页的顶层节点有且仅有 6 个 `FRAME`，5 个 1440 宽桌面画板 + 1 个 390 宽移动画板，每个都是完整页面。另两个 Figma Page 是 Foundations 与 Component Library，不是网页画板。 | 第 2 节；`reports/final-figma-saved-audit.json`。 |
 | 颜色、文字真正建成 Figma 样式 | 31 个可复用本地 Paint Styles、14 个本地 Text Styles；865/865 个 TEXT 节点均有真实文字样式 ID 和填色样式 ID，未解析引用为 0。 | 审计 `styles`、`textAudit`；Figma Assets 面板。 |
 | 按钮、输入框、卡片、导航、页脚等真正带状态变体质组件 | 7 个原生 `COMPONENT_SET`，共 34 个 `COMPONENT` 变体，均有变体属性；按钮、输入、卡片另有可编辑文字属性。页面放置 27 个真实 `INSTANCE`。 | 第 3 节；Components 截屏。 |
