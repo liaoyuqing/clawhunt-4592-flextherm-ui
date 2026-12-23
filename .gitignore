@@ -1,6 +1,5 @@
 node_modules/
-shots/.cache/
-__pycache__/
 *.pyc
+__pycache__/
 .DS_Store
 Thumbs.db

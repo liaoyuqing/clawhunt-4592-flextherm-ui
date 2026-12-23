@@ -1,0 +1,1806 @@
+{
+  "serializedFileAudited": true,
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "01 · Website Screens",
+      "topLevel": 6
+    },
+    {
+      "id": "1674085705:46",
+      "name": "02 · Foundations",
+      "topLevel": 227
+    },
+    {
+      "id": "1674085705:47",
+      "name": "03 · Component Library",
+      "topLevel": 57
+    }
+  ],
+  "topTypes": [
+    "FRAME",
+    "FRAME",
+    "FRAME",
+    "FRAME",
+    "FRAME",
+    "FRAME"
+  ],
+  "artboards": [
+    {
+      "type": "FRAME",
+      "name": "01 · Home — Desktop",
+      "id": "1674085705:561",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 3724,
+      "children": 376,
+      "types": {
+        "INSTANCE": 5,
+        "RECTANGLE": 28,
+        "TEXT": 96,
+        "FRAME": 12,
+        "ELLIPSE": 235
+      },
+      "texts": 96,
+      "textsWithTextStyle": 96,
+      "textsWithFillStyle": 96,
+      "instances": [
+        {
+          "name": "Navigation / Desktop",
+          "variantProperties": {
+            "State": "Home"
+          },
+          "componentName": "State=Home"
+        },
+        {
+          "name": "Primary CTA / Explore products",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Secondary CTA / Discover technology",
+          "variantProperties": {
+            "Tone": "Secondary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Secondary, State=Default"
+        },
+        {
+          "name": "CTA / Start a project",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Footer / Desktop",
+          "variantProperties": {
+            "State": "Desktop"
+          },
+          "componentName": "State=Desktop"
+        }
+      ]
+    },
+    {
+      "type": "FRAME",
+      "name": "02 · Products & Services — Desktop",
+      "id": "1674085705:938",
+      "x": 1620,
+      "y": 0,
+      "w": 1440,
+      "h": 3226,
+      "children": 144,
+      "types": {
+        "INSTANCE": 3,
+        "RECTANGLE": 24,
+        "TEXT": 89,
+        "FRAME": 16,
+        "ELLIPSE": 12
+      },
+      "texts": 89,
+      "textsWithTextStyle": 89,
+      "textsWithFillStyle": 89,
+      "instances": [
+        {
+          "name": "Navigation / Desktop",
+          "variantProperties": {
+            "State": "Product"
+          },
+          "componentName": "State=Product"
+        },
+        {
+          "name": "Services CTA / Discuss your brief",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Footer / Desktop",
+          "variantProperties": {
+            "State": "Desktop"
+          },
+          "componentName": "State=Desktop"
+        }
+      ]
+    },
+    {
+      "type": "FRAME",
+      "name": "03 · Product Detail — Neck & Shoulder Heating Pad",
+      "id": "1674085705:1083",
+      "x": 3240,
+      "y": 0,
+      "w": 1440,
+      "h": 3680,
+      "children": 154,
+      "types": {
+        "INSTANCE": 4,
+        "RECTANGLE": 36,
+        "TEXT": 96,
+        "FRAME": 10,
+        "ELLIPSE": 8
+      },
+      "texts": 96,
+      "textsWithTextStyle": 96,
+      "textsWithFillStyle": 96,
+      "instances": [
+        {
+          "name": "Navigation / Desktop",
+          "variantProperties": {
+            "State": "Product"
+          },
+          "componentName": "State=Product"
+        },
+        {
+          "name": "Detail CTA / Enquire",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Detail CTA / Specifications",
+          "variantProperties": {
+            "Tone": "Secondary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Secondary, State=Default"
+        },
+        {
+          "name": "Footer / Desktop",
+          "variantProperties": {
+            "State": "Desktop"
+          },
+          "componentName": "State=Desktop"
+        }
+      ]
+    },
+    {
+      "type": "FRAME",
+      "name": "04 · Technology & Applications — Desktop",
+      "id": "1674085705:1238",
+      "x": 4860,
+      "y": 0,
+      "w": 1440,
+      "h": 3378,
+      "children": 195,
+      "types": {
+        "INSTANCE": 3,
+        "RECTANGLE": 22,
+        "TEXT": 90,
+        "FRAME": 14,
+        "ELLIPSE": 66
+      },
+      "texts": 90,
+      "textsWithTextStyle": 90,
+      "textsWithFillStyle": 90,
+      "instances": [
+        {
+          "name": "Navigation / Desktop",
+          "variantProperties": {
+            "State": "Technology"
+          },
+          "componentName": "State=Technology"
+        },
+        {
+          "name": "Path CTA / Start a conversation",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Footer / Desktop",
+          "variantProperties": {
+            "State": "Desktop"
+          },
+          "componentName": "State=Desktop"
+        }
+      ]
+    },
+    {
+      "type": "FRAME",
+      "name": "05 · About & Contact — Desktop",
+      "id": "1674085705:1434",
+      "x": 6480,
+      "y": 0,
+      "w": 1440,
+      "h": 3960,
+      "children": 171,
+      "types": {
+        "INSTANCE": 7,
+        "RECTANGLE": 26,
+        "TEXT": 106,
+        "FRAME": 17,
+        "ELLIPSE": 15
+      },
+      "texts": 106,
+      "textsWithTextStyle": 106,
+      "textsWithFillStyle": 106,
+      "instances": [
+        {
+          "name": "Navigation / Desktop",
+          "variantProperties": {
+            "State": "Brand"
+          },
+          "componentName": "State=Brand"
+        },
+        {
+          "name": "Form field / Full name",
+          "variantProperties": {
+            "State": "Default"
+          },
+          "componentName": "State=Default"
+        },
+        {
+          "name": "Form field / Email",
+          "variantProperties": {
+            "State": "Focus"
+          },
+          "componentName": "State=Focus"
+        },
+        {
+          "name": "Form field / Company",
+          "variantProperties": {
+            "State": "Default"
+          },
+          "componentName": "State=Default"
+        },
+        {
+          "name": "Form field / Project details",
+          "variantProperties": {
+            "State": "Default"
+          },
+          "componentName": "State=Default"
+        },
+        {
+          "name": "Form CTA / Send enquiry",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Footer / Desktop",
+          "variantProperties": {
+            "State": "Desktop"
+          },
+          "componentName": "State=Desktop"
+        }
+      ]
+    },
+    {
+      "type": "FRAME",
+      "name": "06 · Home — Mobile",
+      "id": "1674085705:1606",
+      "x": 8100,
+      "y": 0,
+      "w": 390,
+      "h": 3912,
+      "children": 202,
+      "types": {
+        "INSTANCE": 5,
+        "RECTANGLE": 24,
+        "FRAME": 13,
+        "ELLIPSE": 84,
+        "TEXT": 76
+      },
+      "texts": 76,
+      "textsWithTextStyle": 76,
+      "textsWithFillStyle": 76,
+      "instances": [
+        {
+          "name": "Navigation / Mobile",
+          "variantProperties": {
+            "State": "Default"
+          },
+          "componentName": "State=Default"
+        },
+        {
+          "name": "Primary CTA / Explore products",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Secondary CTA / Discover technology",
+          "variantProperties": {
+            "Tone": "Secondary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Secondary, State=Default"
+        },
+        {
+          "name": "CTA / Start a project",
+          "variantProperties": {
+            "Tone": "Primary",
+            "State": "Default"
+          },
+          "componentName": "Tone=Primary, State=Default"
+        },
+        {
+          "name": "Footer / Mobile",
+          "variantProperties": {
+            "State": "Mobile"
+          },
+          "componentName": "State=Mobile"
+        }
+      ]
+    }
+  ],
+  "styles": {
+    "paintCount": 31,
+    "textCount": 14,
+    "paintStyles": [
+      {
+        "name": "Color/Brand/Ink",
+        "description": "Primary text and dark editorial surfaces.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.08627451211214066,
+            "g": 0.10980392247438431,
+            "b": 0.13333334028720856
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Brand/Ink Soft",
+        "description": "Secondary headings on light surfaces.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.15294118225574493,
+            "g": 0.1921568661928177,
+            "b": 0.23137255012989044
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Neutral/Body",
+        "description": "Body copy; 7.75:1 on white.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.27843138575553894,
+            "g": 0.3294117748737335,
+            "b": 0.3803921639919281
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Neutral/Muted",
+        "description": "Supporting copy and placeholders.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.40784314274787903,
+            "g": 0.45490196347236633,
+            "b": 0.501960813999176
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Neutral/Line",
+        "description": "Hairlines and control borders on warm paper.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8235294222831726,
+            "b": 0.7764706015586853
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Neutral/Line Cool",
+        "description": "Borders on cool mist surfaces.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.843137264251709,
+            "g": 0.8784313797950745,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Surface/Paper",
+        "description": "Primary warm canvas; reflects ceramic heating warmth.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9647058844566345,
+            "g": 0.9490196108818054,
+            "b": 0.9176470637321472
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Surface/Paper Warm",
+        "description": "Quiet band background and hover surface.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9372549057006836,
+            "g": 0.8980392217636108,
+            "b": 0.8470588326454163
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Surface/White",
+        "description": "Cards, fields and reverse type.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Surface/Sand",
+        "description": "Media stage and seasonal warmth.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9058823585510254,
+            "g": 0.843137264251709,
+            "b": 0.7529411911964417
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Surface/Mist",
+        "description": "Cool counterpoint to warm paper.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9098039269447327,
+            "g": 0.9372549057006836,
+            "b": 0.9607843160629272
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Accent/Ember",
+        "description": "Brand energy for decorative heat and iconography.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8392156958580017,
+            "g": 0.27843138575553894,
+            "b": 0.12941177189350128
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Accent/Ember Strong",
+        "description": "Accessible ember for small text and filled actions.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7529411911964417,
+            "g": 0.2235294133424759,
+            "b": 0.10588235408067703
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Accent/Ember Deep",
+        "description": "Pressed / strong ember ink.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5607843399047852,
+            "g": 0.1725490242242813,
+            "b": 0.08235294371843338
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Accent/Ember Soft",
+        "description": "Warm accent wash and tag background.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9843137264251709,
+            "g": 0.8980392217636108,
+            "b": 0.8627451062202454
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Energy/Violet",
+        "description": "Secondary spectral accent for material science.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3529411852359772,
+            "g": 0.2980392277240753,
+            "b": 0.9411764740943909
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Energy/Violet Soft",
+        "description": "Quiet violet wash for decorative fields.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9254902005195618,
+            "g": 0.9137254953384399,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Energy/Cyan",
+        "description": "High-energy accent reserved for dark surfaces.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.3843137323856354,
+            "g": 0.843137264251709,
+            "b": 0.9098039269447327
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Energy/Cobalt",
+        "description": "Links and focus indicators on light surfaces.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.2078431397676468,
+            "g": 0.40392157435417175,
+            "b": 0.8392156958580017
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Energy/Cobalt Soft",
+        "description": "Cool selected or informational wash.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8627451062202454,
+            "g": 0.9098039269447327,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Background",
+        "description": "Deep ink-blue for technology and contrast bands.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.05882352963089943,
+            "g": 0.09019608050584793,
+            "b": 0.13333334028720856
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Surface",
+        "description": "Elevated panels on dark.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.0941176488995552,
+            "g": 0.14509804546833038,
+            "b": 0.21176470816135406
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Surface Raised",
+        "description": "Raised or hover panels on dark.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.1411764770746231,
+            "g": 0.21176470816135406,
+            "b": 0.29019609093666077
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Line",
+        "description": "Quiet structural lines on dark.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.1882352977991104,
+            "g": 0.26274511218070984,
+            "b": 0.3450980484485626
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Text",
+        "description": "Warm white copy on dark; 16.6:1 on ink.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9764705896377563,
+            "g": 0.9607843160629272,
+            "b": 0.9333333373069763
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Dark/Muted",
+        "description": "Secondary copy on dark; 9.39:1.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.6823529601097107,
+            "g": 0.7411764860153198,
+            "b": 0.800000011920929
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Feedback/Success",
+        "description": "Positive feedback and validation.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.0941176488995552,
+            "g": 0.5137255191802979,
+            "b": 0.3764705955982208
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Feedback/Error",
+        "description": "Error borders, icons and messages.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.7686274647712708,
+            "g": 0.23529411852359772,
+            "b": 0.21960784494876862
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Feedback/Error Soft",
+        "description": "Error field wash.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9921568632125854,
+            "g": 0.9254902005195618,
+            "b": 0.9176470637321472
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Feedback/Disabled",
+        "description": "Disabled controls (non-interactive state).",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8705882430076599,
+            "g": 0.8313725590705872,
+            "b": 0.7764706015586853
+          },
+          "boundVariables": {}
+        }
+      },
+      {
+        "name": "Color/Feedback/Disabled Text",
+        "description": "Disabled labels.",
+        "paint": {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.5058823823928833,
+            "g": 0.47058823704719543,
+            "b": 0.4274509847164154
+          },
+          "boundVariables": {}
+        }
+      }
+    ],
+    "textStyles": [
+      {
+        "id": "1674085705:32",
+        "name": "Type/Display/XL",
+        "description": "Campaign hero, one per page.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 700
+          }
+        },
+        "fontSize": 84,
+        "lineHeight": {
+          "value": 88,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -2.799999952316284
+        }
+      },
+      {
+        "id": "1674085705:33",
+        "name": "Type/Display/L",
+        "description": "Manifesto / mobile hero display.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 700
+          }
+        },
+        "fontSize": 68,
+        "lineHeight": {
+          "value": 72,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -2.0999999046325684
+        }
+      },
+      {
+        "id": "1674085705:34",
+        "name": "Type/Heading/H1",
+        "description": "Page-level title.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 56,
+        "lineHeight": {
+          "value": 62,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -1.600000023841858
+        }
+      },
+      {
+        "id": "1674085705:35",
+        "name": "Type/Heading/H2",
+        "description": "Section title.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 44,
+        "lineHeight": {
+          "value": 50,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -1
+        }
+      },
+      {
+        "id": "1674085705:36",
+        "name": "Type/Heading/H3",
+        "description": "Panel and card cluster title.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 32,
+        "lineHeight": {
+          "value": 38,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -0.5
+        }
+      },
+      {
+        "id": "1674085705:37",
+        "name": "Type/Heading/H4",
+        "description": "Component and card title.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "value": 31,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": -0.20000000298023224
+        }
+      },
+      {
+        "id": "1674085705:38",
+        "name": "Type/Heading/H5",
+        "description": "Compact heading and lead card label.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Medium",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 500
+          }
+        },
+        "fontSize": 18,
+        "lineHeight": {
+          "value": 26,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      },
+      {
+        "id": "1674085705:39",
+        "name": "Type/Body/L",
+        "description": "Lead paragraph.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Regular",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 400
+          }
+        },
+        "fontSize": 18,
+        "lineHeight": {
+          "value": 30,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      },
+      {
+        "id": "1674085705:40",
+        "name": "Type/Body/M",
+        "description": "Default supporting paragraph.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Regular",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 400
+          }
+        },
+        "fontSize": 16,
+        "lineHeight": {
+          "value": 26,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      },
+      {
+        "id": "1674085705:41",
+        "name": "Type/Body/S",
+        "description": "Fine print, captions and helper text.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Regular",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 400
+          }
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "value": 22,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      },
+      {
+        "id": "1674085705:42",
+        "name": "Type/Label/L",
+        "description": "Emphasised price or short button.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 17,
+        "lineHeight": {
+          "value": 24,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0
+        }
+      },
+      {
+        "id": "1674085705:43",
+        "name": "Type/Label/M",
+        "description": "Navigation, buttons and field labels.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 15,
+        "lineHeight": {
+          "value": 20,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0.10000000149011612
+        }
+      },
+      {
+        "id": "1674085705:44",
+        "name": "Type/Label/S",
+        "description": "Tags, metadata and overlines.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "value": 16,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 0.800000011920929
+        }
+      },
+      {
+        "id": "1674085705:45",
+        "name": "Type/Label/Overline",
+        "description": "Uppercase section eyebrow. Add tracking in the string.",
+        "fontName": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "variationSettings": {
+            "opsz": 14,
+            "wght": 600
+          }
+        },
+        "fontSize": 12,
+        "lineHeight": {
+          "value": 16,
+          "unit": "PIXELS"
+        },
+        "letterSpacing": {
+          "unit": "PIXELS",
+          "value": 2.4000000953674316
+        }
+      }
+    ]
+  },
+  "textAudit": {
+    "count": 865,
+    "withTextStyle": 865,
+    "withFillStyle": 865,
+    "unresolvedTextFill": 0,
+    "withoutTextStyle": []
+  },
+  "styleUseCount": 14,
+  "fontsUsedInText": {
+    "Inter/Semi Bold": 529,
+    "Inter/Bold": 6,
+    "Inter/Regular": 311,
+    "Inter/Medium": 19
+  },
+  "imageFills": {
+    "totalNodesWithImageFill": 75,
+    "distinctImageFillNodes": 20
+  },
+  "componentSets": [
+    {
+      "id": "1674085705:96",
+      "name": "Button",
+      "w": 984,
+      "h": 252,
+      "variantCount": 12,
+      "propertyDefinitions": [
+        {
+          "key": "Label#0:3",
+          "type": "TEXT",
+          "defaultValue": "Explore products"
+        },
+        {
+          "key": "Tone",
+          "type": "VARIANT",
+          "defaultValue": "Primary"
+        },
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Default"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Tone=Primary, State=Default",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Primary, State=Hover",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Primary, State=Focus",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Primary, State=Disabled",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Secondary, State=Default",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Secondary, State=Hover",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Secondary, State=Focus",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Secondary, State=Disabled",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Inverse, State=Default",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Inverse, State=Hover",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Inverse, State=Focus",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        },
+        {
+          "name": "Tone=Inverse, State=Disabled",
+          "w": 228,
+          "h": 68,
+          "texts": 1,
+          "propsRefs": 1
+        }
+      ]
+    },
+    {
+      "id": "1674085705:132",
+      "name": "Input / Text Field",
+      "w": 1308,
+      "h": 260,
+      "variantCount": 5,
+      "propertyDefinitions": [
+        {
+          "key": "Label#0:6",
+          "type": "TEXT",
+          "defaultValue": "Full name *"
+        },
+        {
+          "key": "Value#0:7",
+          "type": "TEXT",
+          "defaultValue": "Your full name"
+        },
+        {
+          "key": "Helper#0:8",
+          "type": "TEXT",
+          "defaultValue": "Required"
+        },
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Default"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Default",
+          "w": 420,
+          "h": 110,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Focus",
+          "w": 420,
+          "h": 110,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Filled",
+          "w": 420,
+          "h": 110,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Error",
+          "w": 420,
+          "h": 110,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Disabled",
+          "w": 420,
+          "h": 110,
+          "texts": 3,
+          "propsRefs": 3
+        }
+      ]
+    },
+    {
+      "id": "1674085705:166",
+      "name": "Input / Textarea",
+      "w": 1308,
+      "h": 360,
+      "variantCount": 5,
+      "propertyDefinitions": [
+        {
+          "key": "Label#0:10",
+          "type": "TEXT",
+          "defaultValue": "Project details *"
+        },
+        {
+          "key": "Value#0:11",
+          "type": "TEXT",
+          "defaultValue": "Tell us about your product idea, target market and timeline."
+        },
+        {
+          "key": "Helper#0:12",
+          "type": "TEXT",
+          "defaultValue": "A few sentences are enough to start."
+        },
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Default"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Default",
+          "w": 420,
+          "h": 160,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Focus",
+          "w": 420,
+          "h": 160,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Filled",
+          "w": 420,
+          "h": 160,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Error",
+          "w": 420,
+          "h": 160,
+          "texts": 3,
+          "propsRefs": 3
+        },
+        {
+          "name": "State=Disabled",
+          "w": 420,
+          "h": 160,
+          "texts": 3,
+          "propsRefs": 3
+        }
+      ]
+    },
+    {
+      "id": "1674085705:199",
+      "name": "Card / Material",
+      "w": 1216,
+      "h": 320,
+      "variantCount": 3,
+      "propertyDefinitions": [
+        {
+          "key": "Index#0:14",
+          "type": "TEXT",
+          "defaultValue": "01"
+        },
+        {
+          "key": "Title#0:15",
+          "type": "TEXT",
+          "defaultValue": "Carbon nanotube film"
+        },
+        {
+          "key": "Body#0:16",
+          "type": "TEXT",
+          "defaultValue": "A thin, flexible heating film engineered for even warmth and dependable performance."
+        },
+        {
+          "key": "Link#0:17",
+          "type": "TEXT",
+          "defaultValue": "Explore material →"
+        },
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Default"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Default",
+          "w": 384,
+          "h": 320,
+          "texts": 4,
+          "propsRefs": 4
+        },
+        {
+          "name": "State=Hover",
+          "w": 384,
+          "h": 320,
+          "texts": 4,
+          "propsRefs": 4
+        },
+        {
+          "name": "State=Selected",
+          "w": 384,
+          "h": 320,
+          "texts": 4,
+          "propsRefs": 4
+        }
+      ]
+    },
+    {
+      "id": "1674085705:261",
+      "name": "Nav / Desktop",
+      "w": 1440,
+      "h": 608,
+      "variantCount": 5,
+      "propertyDefinitions": [
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Home"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Home",
+          "w": 1440,
+          "h": 96,
+          "texts": 5,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Product",
+          "w": 1440,
+          "h": 96,
+          "texts": 5,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Technology",
+          "w": 1440,
+          "h": 96,
+          "texts": 5,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Brand",
+          "w": 1440,
+          "h": 96,
+          "texts": 5,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Contact",
+          "w": 1440,
+          "h": 96,
+          "texts": 5,
+          "propsRefs": 0
+        }
+      ]
+    },
+    {
+      "id": "1674085705:280",
+      "name": "Nav / Mobile",
+      "w": 812,
+      "h": 72,
+      "variantCount": 2,
+      "propertyDefinitions": [
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Default"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Default",
+          "w": 390,
+          "h": 72,
+          "texts": 0,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Open",
+          "w": 390,
+          "h": 72,
+          "texts": 1,
+          "propsRefs": 0
+        }
+      ]
+    },
+    {
+      "id": "1674085705:332",
+      "name": "Footer",
+      "w": 1440,
+      "h": 1192,
+      "variantCount": 2,
+      "propertyDefinitions": [
+        {
+          "key": "State",
+          "type": "VARIANT",
+          "defaultValue": "Desktop"
+        }
+      ],
+      "variants": [
+        {
+          "name": "State=Desktop",
+          "w": 1440,
+          "h": 460,
+          "texts": 19,
+          "propsRefs": 0
+        },
+        {
+          "name": "State=Mobile",
+          "w": 390,
+          "h": 700,
+          "texts": 14,
+          "propsRefs": 0
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Desktop",
+      "variantProperties": {
+        "State": "Home"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Primary CTA / Explore products",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Secondary CTA / Discover technology",
+      "variantProperties": {
+        "Tone": "Secondary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "CTA / Start a project",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Desktop",
+      "variantProperties": {
+        "State": "Desktop"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Desktop",
+      "variantProperties": {
+        "State": "Product"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Services CTA / Discuss your brief",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Desktop",
+      "variantProperties": {
+        "State": "Desktop"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Desktop",
+      "variantProperties": {
+        "State": "Product"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Detail CTA / Enquire",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Detail CTA / Specifications",
+      "variantProperties": {
+        "Tone": "Secondary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Desktop",
+      "variantProperties": {
+        "State": "Desktop"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Desktop",
+      "variantProperties": {
+        "State": "Technology"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Path CTA / Start a conversation",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Desktop",
+      "variantProperties": {
+        "State": "Desktop"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Desktop",
+      "variantProperties": {
+        "State": "Brand"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Form field / Full name",
+      "variantProperties": {
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Form field / Email",
+      "variantProperties": {
+        "State": "Focus"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Form field / Company",
+      "variantProperties": {
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Form field / Project details",
+      "variantProperties": {
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Form CTA / Send enquiry",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Desktop",
+      "variantProperties": {
+        "State": "Desktop"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Navigation / Mobile",
+      "variantProperties": {
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Primary CTA / Explore products",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Secondary CTA / Discover technology",
+      "variantProperties": {
+        "Tone": "Secondary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "CTA / Start a project",
+      "variantProperties": {
+        "Tone": "Primary",
+        "State": "Default"
+      }
+    },
+    {
+      "page": "01 · Website Screens",
+      "name": "Footer / Mobile",
+      "variantProperties": {
+        "State": "Mobile"
+      }
+    }
+  ]
+}

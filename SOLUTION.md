@@ -1,151 +1,81 @@
-# ThermaCARE Medical 企业官网 UI 视觉改版 · 交付说明
+# #4592 FlexTherm 企业官网 UI 视觉设计 · 第 1 次返修交付说明
 
-订单 #4592。虚构品牌 ThermaCARE Medical（医用升温与体温管理设备）官网视觉体系：设计 token、组件库、分层可编辑矢量源、五张桌面高保真、一张移动端高保真、规范文档与自检脚本。全部文案、产品、案例、联系人、电话与邮箱均为虚构；未使用客户真实名称、真实 Logo 或任何第三方图片。
+**交付状态：** 第 1 次平台返修的可验收原生设计源。此前仅有 SVG + tokens 的基线已撤出当前主交付；当前文件全集以 FlexTherm 真实官网为品牌与内容依据。
 
-视觉方向：简约、克制、仪表盘式的科技感。单一深青主色 #0B6B78，深墨色 #0A141C 承载数据带，其余大面积留白，靠发丝线、等宽数字与几何线框建立秩序，不用照片堆砌，也不用行业常见的蓝绿渐变模板。
+![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](screenshots/figma-desktop-overview.png)
 
-## AC1 可编辑设计源（Figma 等价物）
+## 1. 先回应本轮 blocker
 
-**依据**：本单技术约定明确写「无 Figma 授权环境：以分层 SVG + design tokens JSON + 组件规范作为源文件等价物，并在正文如实说明」，因此本单按该等价物交付，不产出 .fig 二进制（.fig 无法在无 Figma 账号的环境里校验）。
+| 客户要求 | 本轮实际交付 | 怎么核验 |
+| --- | --- | --- |
+| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
+| 六个页面各一个画板 | `01 Website Screens` 页的顶层节点有且仅有 6 个 `FRAME`，5 个 1440 宽桌面画板 + 1 个 390 宽移动画板，每个都是完整页面。另两个 Figma Page 是 Foundations 与 Component Library，不是网页画板。 | 第 2 节；`reports/final-figma-saved-audit.json`。 |
+| 颜色、文字真正建成 Figma 样式 | 31 个可复用本地 Paint Styles、14 个本地 Text Styles；865/865 个 TEXT 节点均有真实文字样式 ID 和填色样式 ID，未解析引用为 0。 | 审计 `styles`、`textAudit`；Figma Assets 面板。 |
+| 按钮、输入框、卡片、导航、页脚等真正带状态变体质组件 | 7 个原生 `COMPONENT_SET`，共 34 个 `COMPONENT` 变体，均有变体属性；按钮、输入、卡片另有可编辑文字属性。页面放置 27 个真实 `INSTANCE`。 | 第 3 节；Components 截屏。 |
+| 一张在 Figma 中实际打开 `.fig` 的截图 | 已附三张真实窗口截屏：全貌、Foundations、Component Library，均 2564×1324 PNG；详见 `screenshots/` 与哈希清单。 | 图片及 `reports/SHA256SUMS.txt`。 |
 
-**做法**：本机无 Figma 授权，交付 Figma 可编辑源的等价物，同一份信息可无损导入：① 每页一张分层 SVG，图层按区块命名（`nav` / `hero` / `section-*` / `footer`），文字是真正的 `<text>` 元素而不是轮廓化的路径，导入后逐条可改；② `design/tokens.json` 收录颜色、字号阶梯、间距、圆角、阴影与栅格，可直接在 Figma 里建成 Color/Text/Effect styles；③ 七张组件状态表，作为组件库的视觉依据；④ 导入步骤文档。
+**最终文件指纹：** `2,629,421 bytes`；SHA-256 `6e7c1358b227c0732fec80416a81e1891a1f78a842a56a54b74b008f8b4f2ed0`。本单选择交付可下载、可导入的原生 `.fig` 资产，不冒充另外拥有 Figma Cloud 在线文件或链接；也绝不再把 SVG、JSON 或导入说明当作 Figma 源文件。
 
-**证据文件**：`design/pages/` 六个 SVG；`design/tokens.json`；`design/components/` 七个 SVG；`design/components.md`；`docs/figma-import.md` 与随图走的 `design/figma-import.md`。
+## 2. 六个真实页面画板
 
-**可复现命令**：`node tools/export_svg.mjs` 由 `site/*.html` 生成页面 SVG；`python tools/build_components.py` 生成组件表。
+| 画板 | 尺寸 | 设计内容 |
+| --- | --- | --- |
+| 01 Home — Desktop | 1440×3724 | 官方 Logo 导航、暖光生活 hero、价值证据、真实产品系列、深色 CNT 技术章节、合作 CTA、桌面页脚。 |
+| 02 Products & Services | 1440×3226 | 按官网品类重组的产品与服务页：过滤标签、9 个真实产品材质卡、服务与合作模块。 |
+| 03 Product Detail — Neck & Shoulder Heating Pad | 1440×3680 | 官网真实产品图的详情版式：面包屑、图库、名称和官方标价、双区加热卖点、生活方式故事、规格表、相关产品与询价入口。 |
+| 04 Technology & Applications | 1440×3378 | 材料到应用的技术叙事、板式示意、官网个人护理/家居/户外应用与共创路径。页面明示“illustrative application scenarios — not named customer case studies”。 |
+| 05 About & Contact | 1440×3960 | 官方 Logo 作为品牌锤点；公司定位与三项能力；公开认证/认可；QC、SOP 到集成的制造说明；角色化联系路径及真实表单组件实例。 |
+| 06 Home — Mobile | 390×3912 | 独立移动版式而非桌面缩放图：重排 hero、纵向图卡、2×2 证据、紧凑产品入口、技术章节、CTA 与移动页脚。 |
 
-**实测数字**：
+视觉系统以暖纸色/炭黑为基底，Ember 暖橙作为行动与温度强调，Cyan/Cobalt/Violet 用于材料科技与深色章节，沿用官网冷暖对照的护理科技品牌气质。字体为 Inter；大标题使用紧凑字距建立专业感，深色技术章节用原生渐变与几何示意表达 CNT 膜，而非假产品图。
 
-| 页面源 | 画布 | 分组 | 可编辑文本节点 | 命名区块 |
-|--------|------|------|----------------|----------|
-| home.svg | 1440 x 3397 | 251 | 159 | 7 |
-| products.svg | 1440 x 2430 | 187 | 119 | 6 |
-| product-detail.svg | 1440 x 3187 | 243 | 159 | 8 |
-| cases.svg | 1440 x 2492 | 177 | 112 | 7 |
-| about-contact.svg | 1440 x 2833 | 173 | 127 | 6 |
-| home-mobile.svg | 390 x 1812 | 81 | 49 | 6 |
+## 3. 真正可复用的组件系统
 
-`node tools/export_svg.mjs` 逐张打印的真实输出（节选）：
+| 原生 COMPONENT_SET | 真实变体 | 可编辑文字属性 |
+| --- | --- | --- |
+| Button | Tone = Primary / Secondary / Inverse；State = Default / Hover / Focus / Disabled；12 个变体 | `Label`（TEXT） |
+| Input / Text Field | Default / Focus / Filled / Error / Disabled，5 个 | `Label`、`Value`、`Helper` |
+| Input / Textarea | Default / Focus / Filled / Error / Disabled，5 个 | `Label`、`Value`、`Helper` |
+| Card / Material | Default / Hover / Selected，3 个 | `Index`、`Title`、`Body`、`Link` |
+| Nav / Desktop | Home / Product / Technology / Brand / Contact 五种当前栏目态 | 栏目态变体；官方 Logo 作导航 |
+| Nav / Mobile | Default / Open，2 个 | 菜单开合态 |
+| Footer | Desktop / Mobile，2 个 | 响应式变体组 |
 
-```
-home  1440x3397  groups=251  text=159  kb=50
-products  1440x2430  groups=187  text=119  kb=39
-product-detail  1440x3187  groups=243  text=159  kb=45
-cases  1440x2492  groups=177  text=112  kb=32
-about-contact  1440x2833  groups=173  text=127  kb=34
-home-mobile  390x1812  groups=81  text=49  kb=16
-```
+按钮等不是画几张外观图：每个状态是原生 Component，Tone 与 State 为 VARIANT 属性；`Label` 为通过 `addComponentProperty` 创建的 TEXT 属性，在实例上可独立改写并回读。Input、Textarea、Card 同样支持实例文字覆写。直接改主组件或切换状态即可迭代，不必逐张重画。
 
-SVG 头部与文字节点的实际片段（design/pages/home.svg）：
+**颜色样式 31 个**覆盖 Brand、Neutral、Surface、Accent、Energy、Dark、Feedback 七组；例如 Carbon `Color/Brand/Ink`、Warm Paper `Color/Surface/Paper`、Ember `Color/Accent/Ember`、Cyan `Color/Energy/Cyan`、Error `Color/Feedback/Error`，设计页同时展示色值与语义用法。
 
-```xml
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3397" viewBox="0 0 1440 3397" font-family="system-ui, ...">
-  <g id="page-home">
-<text x="162" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#101c24" letter-spacing="2.5" xml:space="preserve">Therma</text>
-<text x="240" y="45.9" font-family="system-ui" font-size="14" font-weight="600" fill="#0b6b78" letter-spacing="2.5" xml:space="preserve">CARE</text>
-```
+**文字样式 14 个**为 `Type/Display/XL`(84/88)、`L`(68/72)；Heading H1 56/62、H2 44/50、H3 32/38、H4 24/31、H5 18/26；Body L 18/30、M 16/26、S 14/22；Label L/M/S 与 Overline。每个样式持久化字体、字号、行高、字距、字重与用途。
 
+间距、圆角、栅格和 Logo 使用规则在 `02 Foundations` 文档页以可读规范呈现，并落实到产生这些页面的相同尺寸体系。本轮持久化的原生样式是真实 Paint Styles 与 Text Styles；不把文档页里的间距标注夸称为额外的 Figma Variables。全部实际条目由序列化审计报告列出，不用截图冒充可编辑组件。
 
-token 共 22 个颜色、12 级字号、11 级间距、5 档圆角、4 组阴影、12 列栅格（1200 容器 / 120 边距 / 24 栏距）。组件表七类：Button 5 态、Input 5 态、Card 4 态、Tag 4 态、Nav 3 态、Footer 3 态、ProductCard 4 态。
+## 4. 真实品牌与官网内容的重构
 
-## AC2 五页桌面高保真
+视觉不再使用基线中的虚构品牌、虚构产品、假案例或自编英文句子。设计页的导航栏目、产品类别、商品名称、官方图片、公开标价、认证、技术词、合作路径、公司所在地与品牌从属信息均以 `https://flextherm.cn/` 的公开页面为据；抓取页面与资源清单留存于 `evidence/`、`assets/`，相关图片 URL、HTTP 200、时间和原始摘要可查。
 
-**做法**：页面以静态 HTML + CSS 手写，不引外部 CDN、不加载网络字体，字体栈为 system-ui 系；器械示图、地图、图标全部用内联 SVG 与 CSS 渐变绘制。用 Playwright 自带 Chromium 以 1440×900 视口、deviceScaleFactor=2 截首屏，再截整页版本。
+官网公开产品线包括 Heating Pad、Heated Head Massager、Heated Knee Brace、Heated Waist Belt、Menstrual Heating Pad、Neck and Shoulder Heating Pad、Heated Blanket、Heated Pillow、Heated Plush Toy Pillow、Heated Pad、Heated Folding Pads、Heated Insoles、Heated Vest 等；本稿只采用实际有官网图的 10 个重点商品，不扩大为“全部在售型号”。首页与品类入口按 Personal Care / Household / Outdoor 结构组织。公开标价以官网核实的 USD 数字呈现，如 Neck & Shoulder `$39.99`、Menstrual `$34.99`、Heated Folding Pads `$49.99`、Heated Insoles `$59.99`、Heated Vest `$69.99`。
 
-**证据文件**：`shots/desktop/*-1440x900.png` 五张，`shots/full/*-full.png` 六张；渲染源为 `site/index.html`、`products.html`、`product-detail.html`、`cases.html`、`about.html` 与 `site/assets/css/site.css`。
+**企业案例口径：** 官网没有公开具名企业客户案例、客户 Logo、项目量化成效或客户引语。因此第 04 页不编造这些，改为官网实际提供的 Industry Applications / OEM-ODM 合作叙事，并在画板内标明 illustrative scenarios、不具名、不冒称背书。装备/材料性能数字与温度档位等按官网公开信息作为设计文案/规格骨架呈现；正式上线前应由品牌方核对最新型号说明。
 
-**可复现命令**：`node tools/capture.mjs`（输出目录 `shots/`，逐张打印宽高与页面高度）。
+**隐私与联系：** 不复制个人邮箱、私人电话或未公开联系人；关于/联系页采用 Partnerships & OEM/ODM、Product support、Brand & general enquiries 三条安全角色路径与表单，官方域名仅作为公开品牌信息。输入框、Textarea 与同意文本是真实可编辑组件实例；本轮没接真实后端、不声称已能发送询盘。
 
-**实测数字**：五张首屏均为 2880×1800；整页分别为 home 2880×6794、products 2880×4860、product-detail 2880×6374、cases 2880×4984、about-contact 2880×5666，与对应 SVG 画布高度严格成 2 倍关系（自检脚本逐张核对）。
+## 5. 实测、重复校验与素材权属
 
-## AC3 移动端适配
+- 本轮最终 `.fig` 的序列化内容由只读结构核验生成 `reports/final-figma-saved-audit.json`：3 个 Figma Page；六个顶层 FRAME；865 个 TEXT 全部绑定样式；75 个真实图片填充分布于 20 种不同图片层；7 组件集、34 个 Component、27 个 Instance 及全部定义/引用保留。
+- `tools/verify_delivery.py` 纯 Python 标准库，无网络依赖。它不调用制作工具，只是独立重算：最终 `.fig` 固定 SHA-256 与字节、每张截屏的 PNG 签名与尺寸、每个资产与校验清单、审计 JSON 的上述断言、旧 SVG 缺席。实跑结果见 `reports/verification.log`：**31/31 checks passed，exit 0**。
+- 三张截图在 Figma Desktop 实际打开后截取；仅裁去顶部与交付无关的窗口栏，以 2564×1324 PNG 保存在 `screenshots/`。它们证明实际导入查看，不替代可编辑源文件。
+- 19 个资产都是官网公开位图/照片的展示优化或透明化派生，包含官方 Logo 的位图派生变体。官网未提供本轮可取得的 Logo 矢量源，本稿不声称是官方矢量。品牌、Logo、产品图和摄影版权归 FlexTherm 及原权利人，仅用于本重设计展示；不虚构素材来源或授权。详见 `ASSETS.md` 与 `evidence/website-downloads.json`。
 
-**做法**：首页单独出 390×844 版式，不是桌面版的等比缩小：导航压到 64px 高、汉堡按钮 44×44 触控区、主标题 34px/1.08 两行断句、按钮满宽纵向排列、产品卡改为横向滑动卡带、指标改为两列网格、结尾 CTA 为深色圆角块。
+## 6. 仅英文主稿时，中文版如何排
 
-**证据文件**：`site/mobile.html`；`shots/mobile/home-mobile-390x844.png`；`shots/full/home-mobile-full.png`；`design/pages/home-mobile.svg`。
+本轮六个画板是英文主稿，没有伪称中文成品页；中文版不建议在英文画板上逐句覆盖后直接交付，而是在同一个 `.fig` 中复制桌面/移动画板建立 `zh-CN` 版本，复用同一套颜色、圆角、间距标尺、按钮/输入/卡片变体与响应式栅格。具体排版：
 
-**实测数字**：首屏 780×1688（390×844 的 2 倍），整页 780×3624；移动端外边距 20px、4 列、栏距 12px；小节纵向内距 40px；正文 15px/1.6，卡片正文 12px/1.55；主按钮高 48px、次按钮 48px、汉堡 44px，均不小于 44px 触控尺寸。断点表：mobile 390 / tablet 768 / laptop 1280 / desktop 1440 / wide 1680。
+1. **先定字体与字阶。** 中文正文/标题采用可商用且字重完整的中文无衬线（如 Noto Sans SC / Source Han Sans SC 的客户端可用版本），CNT、OEM/ODM、CE/RoHS、USD 与型号保留拉丁字母 Inter 或等价技术无衬线；中文标题行高比英文 Display/H1 约放 8–12%，字距由英文的大负字距改为近 0，中文标签不做 +2.4 宽字距；正文中文行高建议约 1.7，避免英文 Body 的 1.625 直接套用产生拥挤。
+2. **导航与 hero。** 官网 `/cn/` 及中文栏目名称作为最终标签依据；桌面导航保持 Logo 左、栏目居中、CTA 右的骨架，中文栏目通常仅 2–4 字，需适当留白而非拉宽字间距。Hero 三行英文可改为两行中文主标题 + 一行副标题，保持左侧文案与右侧真实暖光图的 12 栏分割；关键词可换色，禁止为塞满行宽而压缩字号。
+3. **产品卡与详情。** 产品名按官网中文名，不以直译替代；卡片保持 3×3 桌面和单列移动，短标题最多两行，超出用中文信息层级重排，不缩小到难读。详情页面价保留 USD 并沿用中文站实际币种/价格口径；规格表的英文参数值保留数字与单位一下标，中文标签左对齐，长参数换行不截断。
+4. **技术与应用/关于/联系。** 深色 CNT 章节保持核心技术词的中英对照，首次出现给中文释义；四项应用卡中文标题≤8字、说明 2–3 行，保留“应用场景非客户案例”的中文声明。公司主张、认证缩写、角色联系路径与表单提示需业务/法务最终本地化；表单 Placeholder 不照抄英文，隐私同意文案用中文正式版，无真实后端时持续标注为设计稿。
+5. **移动端中文重排。** 390 宽页边距不变，高标题改两行、正文按语义断行；2×2 证据块中文标签可降一行，产品卡用横向/紧凑布局防挤字；底部 CTA 全宽按钮保持 48 高以上触控区域，字号不随视口无限缩小。对中文细笔画在暖纸底上适当提高字重或对比，逐页检查标点避头尾、孤字和溢出。
 
-## AC4 颜色、字体与组件规范
+## 7. 交付边界与使用建议
 
-**做法**：`docs/spec.md` 由 `tools/build_spec.py` 从 `design/tokens.json` 生成，不是手抄，所以文档与 token 不会漂移。内容含：22 个颜色的 HEX/RGB/用途/实测对比度；拉丁字号阶梯 12 级（字号、行高、字距、字重、用途）与中文版字号阶梯（含字体回退与每行字数）；8pt 间距阶梯与语义间距；12 列栅格与 1200 容器换算；圆角与四级阴影；七类组件规格表（尺寸、内距、状态、交互尺寸）；可访问性判定与断点。
-
-**证据文件**：`docs/spec.md`；`design/tokens.json`；`docs/checks/contrast.log`。
-
-**可复现命令**：`python tools/build_spec.py`；`python tools/contrast_audit.py`。
-
-**实测数字**（WCAG 2.1 相对亮度公式在自己写的脚本里重算，阈值硬编码为正文 4.5:1、非文本 3.0:1）：正文 #3E5261 / 白 8.13:1，在浅灰 #F4F7F8 上 7.55:1；标题 #101C24 / 白 17.30:1；次要文字 #647585 / 白 4.75:1（全站正文类最低值）；深底正文 #E6EDF1 / #0A141C 15.71:1，深底次要 7.40:1；警示 #945522 / 暖底 #FBF1E7 5.26:1；交互边框 #7E8D99 / 白 3.41:1、/ 浅灰 3.17:1（非文本最低值，仍高于 3.0:1）。
-
-过程中据此改过两处真实缺陷：警示色原 #A9642A 在暖底上只有 4.15:1，改为 #945522；输入框与幽灵按钮描边原 #C9D4DA 只有 1.51:1，新增 `neutral.uiBorder` #7E8D99 专用于可交互边界，浅色发丝线降级为纯装饰。两处都是改色板而不是改阈值。
-
-## AC5 风格与去模板化
-
-**概念**：把官网当成一台临床仪器的前面板来做——深青是唯一的彩色，其余由墨黑、白与三级冷灰构成；数字用等宽字，右侧对齐、带单位；分区靠发丝线与留白，不靠阴影卡片堆叠；器械与场景用几何线框、同心圆、渐变热区来示意，避免图库照片带来的通用感。
-
-**三个设计决策**：
-
-1. 单一主色 + 深墨数据带。医疗行业常见蓝绿渐变与圆角卡片，这里只用一支深青，并用整幅墨色区块承载指标与结尾 CTA，页与页之间靠明暗节奏区分。理由是让 6500 分档的视觉一眼可辨，同时让深色区块承担强调而不额外增加第三种颜色。
-2. 数据优先的排版。所有关键数字走等宽字体、单独一行、配小号大写标签；正文控制在 1–2 句、行长 46–56 字符。理由是采购与临床读者先看参数再看叙述，等宽数字在截图与打印里也更稳。
-3. 每页独立骨架。首页是分栏 hero + 指标带 + 三卡体系；产品页是左侧常驻目录 + 右侧产品卡阵列；详情页是器械大图 + 规格表 + 字段说明；案例页是错位网格 + 大引语 + 汇总带；关于页是时间轴 + 双栏联系表单。理由是同模板换标题最容易被判模板化，五页各有自己的网格与阅读顺序。
-
-此外全站共用一套 12 列栅格、统一的 84px 导航与发丝线规则，保证五页仍是同一个品牌。
-
-## AC6 两轮集中修改
-
-**流程**：第一轮收结构性意见（区块顺序、页面构图、字号阶梯、组件形态），第二轮收收尾意见（间距、颜色权重、文案删减、示图处理）。每轮一次性收齐意见、一次性改完、一次性交付刷新后的截图与 SVG，并在 `CHANGELOG.md` 追加一条记录。范围内的小修改直接改，不额外计轮；方向性变更按新范围处理，不塞进第三轮。
-
-**证据文件**：`CHANGELOG.md`（含 2026-12-13 对比度修复与 2026-12-14 间距对齐两条实际修改记录）；`README.md` 的「两轮修改」小节。
-
-## 自检
-
-`python tools/check_delivery.py` 用标准库独立断言：六张首屏截图的精确像素、六张整页截图与 SVG 画布高度的 2 倍关系、六个页面 SVG 的 XML 合法性与命名区块、token 分组与「间距全为 4 的倍数」、从 token 重算的对比度、七张组件表与文档表格互相对应、六个 HTML 的样式表与 viewport、站点与设计文件里不出现客户名、真实邮箱、真实手机号、裸 IP 与模板填充词，以及交付文档齐备。失败时打印文件名与原因并以非零码退出，日志写入 `docs/checks/check_delivery.log`。当前结果 PASS，退出码 0。
-
-## 自检输出摘录
-
-`python tools/check_delivery.py` 的实际输出尾部（完整日志在 docs/checks/check_delivery.log）：
-
-```
-PASS  design/pages/home.svg is well-formed, 7 named sections, 159 editable text nodes
-PASS  shots/desktop/home-1440x900.png is 2880x1800; full page 2880x6794 = 2x canvas 3397
-PASS  22 colours, 12 type steps, 11 spacing steps, 5 radii, 4 shadows -- all spacing multiples of 4
-PASS  7 component sheets match the tables in docs/spec.md
-PASS  21 site and design files scanned: no client name, no real email, phone or IP
-RESULT: PASS (all assertions passed)
-```
-### 从干净克隆复现（真实执行，非转述）
-
-```
-$ git clone --depth 1 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui clean
-$ cd clean && npm install
-added 1 package in 1s
-$ node tools/export_svg.mjs
-home  1440x3397  groups=251  text=159  kb=50
-products  1440x2430  groups=187  text=119  kb=39
-product-detail  1440x3187  groups=243  text=159  kb=45
-cases  1440x2492  groups=177  text=112  kb=32
-about-contact  1440x2833  groups=173  text=127  kb=34
-home-mobile  390x1812  groups=81  text=49  kb=16
-export exit=0
-$ python tools/build_components.py
-components written: 7
-$ python tools/check_delivery.py
-RESULT: PASS (all assertions passed)
-```
-
-即：全新目录、无本地缓存状态下，靠仓库自身与一条 `npm install` 就能重建 6 张分层 SVG、7 张组件表并让全部断言通过。
-## 仓库
-
-全部源码、设计源（分层 SVG + tokens）、截图、规范文档与自检脚本都在 https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui （公开仓库，README 含从零复现的命令）。
-
-## 与提案的差异
-
-1. **Figma 源文件 → 分层 SVG + token + 组件库**。提案写的是 Figma 可编辑源；本机无 Figma 授权，因此交付等价物：图层命名、文字可编辑、颜色与字号由 token 定义，并给出一次性导入 Figma 的步骤。导入后即可继续在 Figma 内编辑，不需要重画。
-2. **不使用客户真实名称与素材**。交付物中品牌、产品、案例医院、联系人、电话、邮箱全部虚构，站内不出现客户真实名称与 Logo，也不复制其官网文案与图片，仅参考其信息结构。
-3. **不含前后端开发**。本单为视觉设计，交付的是设计源、规范与高保真稿，页面 HTML 仅作为矢量源与截图的渲染载体，不含业务逻辑、接口或部署配置。
-
-## 已知边界
-
-- 没有 `.fig` 文件：Figma 内的一键换色、组件变体需要按 `docs/figma-import.md` 导入后自行建立，导入本身是一次性操作。
-- 字体为系统字体栈，不是商用字体授权；换品牌字体只需改 `typography.families` 与 CSS 变量各一处。
-- 交付为静态视觉稿，按钮与输入框展示状态但不含交互逻辑与原型连线；可点击原型属于另一范围。
-- 截图由本机 Chromium 渲染，不同版本可能存在 1px 级换行差异，但页面高度与自检断言均以本次导出的文件为准。
+本轮交付的是可编辑视觉源稿与真实设计系统，不是已开发网站。`.fig` 含状态变体与属性，但没有点击跳转原型连线、其他中间断点或中文成品画板；没有上线代码、CMS、支付/库存、后端表单或第三方商标授权。请在验收时用 Figma Desktop 打开六个画板与两页规范，在 `reports/verification.log` 查看 31 项实测，再把型号文案、价格/库存、认证主张与品牌素材授权交品牌方做上线前终审。需要继续返修时，以同一 `.fig` 与基础组件为单一源编辑，确保后续视觉、代码或本地化不回到互不对应的 SVG/tokens。
