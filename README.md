@@ -13,11 +13,11 @@
 | [`FlexTherm-Website-Rework.fig`](FlexTherm-Website-Rework.fig) | 最终原生源文件，**在 Figma Desktop 126.12.8 中实际打开并另存为本地副本**。2,629,421 bytes。SHA-256 `6e7c1358b227c0732fec80416a81e1891a1f78a842a56a54b74b008f8b4f2ed0`。 |
 | [`screenshots/`](screenshots/) | 三张真实 Figma Desktop 窗口截屏：打开后的全貌、Foundations 样式页、Component Library 组件页。 |
 | [`reports/final-figma-saved-audit.json`](reports/final-figma-saved-audit.json) | 对最终 `.fig` 序列化内容的只读结构审计：画板、TEXT、样式、组件集、变体、实例、图片填充等。 |
-| [`reports/verification.log`](reports/verification.log) | 实际运行校验脚本得到的 31/31 通过日志。 |
+| [`reports/verification.log`](reports/verification.log) | 实际运行校验脚本得到的 35/35 通过日志。 |
 | [`tools/verify_delivery.py`](tools/verify_delivery.py) | 仅依赖 Python 标准库的可重复校验脚本。 |
 | [`reports/deliverable-manifest.json`](reports/deliverable-manifest.json)、[`reports/SHA256SUMS.txt`](reports/SHA256SUMS.txt) | 文件字节数、SHA-256、画板与组件摘要。 |
 | [`SOLUTION.md`](SOLUTION.md) | 面向客户的返修说明、验收对照、中文版排版策略与使用边界。 |
-| [`ASSETS.md`](ASSETS.md)、[`evidence/website-downloads.json`](evidence/website-downloads.json) | 官网图片来源、下载 URL、抓取时间、原始文件摘要与资产归属。 |
+| [`ASSETS.md`](ASSETS.md)、[`evidence/website-downloads.json`](evidence/website-downloads.json)、[`evidence/website-pages.json`](evidence/website-pages.json) | 官网图片来源、下载 URL、抓取时间、原始文件摘要与资产归属；10 个公开内容页的 URL、HTTP 200、抓取时间、原始摘要与用途对应。 |
 
 **交付形态说明：** 本轮走“可下载、可导入的原生 `.fig`”路径，不另称拥有已发布到 Figma Cloud 的在线文件。将该 `.fig` 拖入或导入 Figma Desktop 即可查看、编辑；它不是 SVG、JSON、PDF、图片或“可导入说明”的等价替代。
 
@@ -66,7 +66,7 @@
 
 ## 5. 真实品牌、内容与素材纪律
 
-- 品牌与产品依据 `https://flextherm.cn/` 及其公开分类页、产品页与图片，下载清单记录源 URL、HTTP 状态、抓取时间、原始 SHA-256。未引入非 FlexTherm 品牌作为当前视觉主体。
+- 品牌与产品依据 `https://flextherm.cn/` 及其公开分类页、产品页与图片，下载清单记录源 URL、HTTP 状态、抓取时间、原始 SHA-256。未引入非 FlexTherm 品牌作为当前视觉主体。具体内容依据可追溯到 `evidence/website-pages.json` 的 10 个 HTTP 200 页面抓取：英文首页、中文首页、产品总览、技术、品牌关于、联系页，以及 Neck & Shoulder、Menstrual、Heated Vest、Heated Folding Pads 四个产品页（抓取时间 2026-12-23T10:19:03Z 至 10:23:26Z）。公开证据只留无个人联系方式的公开事实摘要；原始 HTML 含官网页脚私人邮箱，不对外复制。
 - 已核实的官网标价在稿件中按 `USD` 原文呈现，例如 Neck & Shoulder Heating Pad `$39.99`、Menstrual Heating Pad `$34.99`、Heated Folding Pads `$49.99`、Heated Insoles `$59.99`、Heated Vest `$69.99`。价格与库存以官网实时页面为准。
 - 官网未公开具名企业客户案例、客户 Logo 或量化成效；因此第 04 页按官网公开行业应用和合作流程重做为应用场景与能力叙事，不编造客户名称、评价、案例数字或品牌背书。
 - 公开稿与仓库不写个人邮箱/电话等 PII，联系区使用安全角色化路径与表单的视觉组件。表单是设计源稿中的可编辑界面，不是已接入后端的生产表单。
@@ -75,7 +75,7 @@
 ## 6. 复验与打开方式
 
 1. 用 Figma Desktop 导入/打开仓库根目录 `FlexTherm-Website-Rework.fig`，查看三个页面。字体为 Inter，若本机缺字可在 Figma 中替换为可用字体。
-2. 运行 `python tools/verify_delivery.py`（或本机等价的 Python 3 入口），无需联网。脚本固定校验最终 `.fig` 的 SHA-256/字节数、三张 PNG 的真实签名与 2564×1324 尺寸、19 个资产哈希、`SHA256SUMS.txt`、序列化结构审计中的所有关键断言、旧 SVG 主交付缺席。实测输出 `RESULT: 31/31 checks passed`，退出码 0。
+2. 运行 `python tools/verify_delivery.py`（或本机等价的 Python 3 入口），无需联网。脚本固定校验最终 `.fig` 的 SHA-256/字节数、三张 PNG 的真实签名与 2564×1324 尺寸、19 个资产哈希、`SHA256SUMS.txt`、序列化结构审计中的所有关键断言、旧 SVG 主交付缺席。实测输出 `RESULT: 35/35 checks passed`，退出码 0。
 
 ## 7. 版本、范围与限制
 

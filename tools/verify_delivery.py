@@ -6,7 +6,7 @@ checks the Figma-saved source against the serialized structural audit, and
 checks the three actual Figma Desktop screenshots. Exit 0 means all checks passed.
 """
 from __future__ import annotations
-import hashlib, json, struct, sys
+import hashlib, json, re, struct, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -63,7 +63,7 @@ def main():
     check(ok_assets, 'all asset SHA-256 digests and byte counts match')
     # SHA256SUMS.txt is a portable checksum list, independent of the JSON manifest.
     sums = (ROOT / 'reports/SHA256SUMS.txt').read_text(encoding='utf-8').splitlines()
-    expected_sum_count = 1 + len(shots) + len(assets) + 1
+    expected_sum_count = 1 + len(shots) + len(assets) + 1 + 1
     sums_ok = len(sums) == expected_sum_count
     for line in sums:
         digest, rel = line.split('  ', 1)
@@ -92,6 +92,14 @@ def main():
     check(btn == {'Label':'TEXT','Tone':'VARIANT','State':'VARIANT'}, 'Button has real Tone-by-State variants plus editable Label TEXT property')
     check(len(audit['instances']) == 27, '27 true INSTANCE nodes placed in the website artboards')
     check(len(audit['artboards']) == 6 and sum(a['children'] for a in audit['artboards']) == 1242, 'six artboards contain 1242 direct children; 1248 nodes including frames')
+    # Sanitized official-page evidence: ten HTTP-200 captures, no personal contact data.
+    pages_ev = load('evidence/website-pages.json')
+    pe = pages_ev['pages']
+    check(pages_ev['schema'] == 'flextherm-4592-official-page-captures/1' and len(pe) == 10, 'ten official source-page captures recorded from 2026-12-23')
+    check(all(p['url'].startswith('https://flextherm.cn/') and p['httpStatus'] == 200 and len(p['rawSha256']) == 64 and p['savedAtUtc'].startswith('2026-12-23T') for p in pe), 'page URLs, HTTP 200, capture times and raw SHA-256 present')
+    pe_text = json.dumps(pages_ev, ensure_ascii=False)
+    check('boenning.com' not in pe_text and '@' not in pe_text and not re.search(r'\+\d[\d ()-]{7,}\d', pe_text) and not re.search(r'(?i)(phone|telephone|tel)\s*[:=]\s*[+\d]', pe_text), 'page evidence is sanitized: no personal email, phone number or site footer contacts')
+    check(all(len(p['publicFacts']) >= 1 and len(p['usedFor']) >= 1 for p in pe), 'each captured official page maps to its design usage and public facts')
     # Guard against accidental regression to placeholder deliverables.
     banned = ['design/pages/home.svg','design/pages/products.svg','design/components/button.svg']
     check(not any((ROOT / p).exists() for p in banned), 'old fictional SVG main-page deliverables are absent from current tree')

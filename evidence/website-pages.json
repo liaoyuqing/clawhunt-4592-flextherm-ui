@@ -1,0 +1,173 @@
+{
+  "schema": "flextherm-4592-official-page-captures/1",
+  "order": 4592,
+  "reworkRound": 1,
+  "capturedOn": "2026-12-23",
+  "note": "Sanitized factual extracts for design provenance. savedAtUtc is the mtime of the raw capture saved during research. Raw official HTML captures are intentionally not republished because the site footer contains personal contact details; only public company/product facts are included here. Quotes are paraphrased or excerpted for content audit, not presented as a verbatim full transcript.",
+  "pages": [
+    {
+      "id": "home-english",
+      "url": "https://flextherm.cn/",
+      "httpStatus": 200,
+      "bytes": 120793,
+      "rawSha256": "6dfaa880bd6ecc371c7a100db0fcf67a38aeff4fb44ef68d09ce459af2031dff",
+      "savedAtUtc": "2026-12-23T10:19:03.608Z",
+      "usedFor": [
+        "Brand tone and public heating technology introduction",
+        "Official assets and product range starting point"
+      ],
+      "publicFacts": [
+        "Carbon nanotube film flexible heating system for everyday warmth",
+        "Public brand name: FlexTherm"
+      ]
+    },
+    {
+      "id": "cn-home",
+      "url": "https://flextherm.cn/cn/",
+      "httpStatus": 200,
+      "bytes": 85050,
+      "rawSha256": "7bdb5c094e0e69aa8a31fc22b1e02264b59464ac7d12d4ca04befcd29f237419",
+      "savedAtUtc": "2026-12-23T10:23:25.450Z",
+      "usedFor": [
+        "Evidence that an official Chinese site exists",
+        "Reference for Chinese localisation, not a delivered Chinese artboard"
+      ],
+      "publicFacts": [
+        "Official Chinese home page exists with Chinese navigation and product names",
+        "Chinese brand copy: 让智无处不在 让暖无所不及"
+      ]
+    },
+    {
+      "id": "products-catalogue",
+      "url": "https://flextherm.cn/h-col-103.html",
+      "httpStatus": 200,
+      "bytes": 171163,
+      "rawSha256": "722023cc9e283379aeaeeb8caa26a20ad97f14f98659bf510a61d9b3b9d8944a",
+      "savedAtUtc": "2026-12-23T10:23:23.916Z",
+      "usedFor": [
+        "Product categories and 10 published product names used across Home, Products and detail pages"
+      ],
+      "publicFacts": [
+        "Categories: Personal Care; Household Products; Outdoor gear",
+        "Listed Personal Care products include Heating Pad, Heated Head Massager, Menstrual Heating Pad and Neck and Shoulder Heating Pad",
+        "Listed Household Products include Heated Blanket, Heating Pad, Heated Mural, Heated Pad, Heated Pillow, Heated Plush Toy Pillow and Pillow Blanket",
+        "Listed Outdoor gear products include Heated Folding Pads, Heated Insoles, Heated Vest and Outdoor Inflatable Folding Seat Pad"
+      ]
+    },
+    {
+      "id": "technology",
+      "url": "https://flextherm.cn/h-col-104.html",
+      "httpStatus": 200,
+      "bytes": 95704,
+      "rawSha256": "f322eacbaf4c77541e50dbc390f1fae13fe81b9fedf48e0f98827e305895c1ab",
+      "savedAtUtc": "2026-12-23T10:23:24.249Z",
+      "usedFor": [
+        "Dark CNT material chapter on Home and Technology & Applications"
+      ],
+      "publicFacts": [
+        "CNT films are thin, soft, washable and have electrothermal conversion properties",
+        "Low sheet resistance, customizable down to 0.6 ohm per square",
+        "Flexible and fold-resistant; more than 200,000 fold cycles at r=0.5",
+        "Metal-free with stable resistance and corrosion resistance",
+        "No power attenuation after 20,000 hours energisation test",
+        "Far-infrared function for electric heating applications"
+      ]
+    },
+    {
+      "id": "about-brand",
+      "url": "https://flextherm.cn/h-col-101.html",
+      "httpStatus": 200,
+      "bytes": 105973,
+      "rawSha256": "600ac58438c58386ab3fa197b07284a692720c2659312d30fe735ca9a422e927",
+      "savedAtUtc": "2026-12-23T10:23:24.741Z",
+      "usedFor": [
+        "About & Contact brand, capability, quality and recognition copy"
+      ],
+      "publicFacts": [
+        "FlexTherm is a brand of Shanghai Burning New Material Co., Ltd.",
+        "Integrates nanotechnology into products for comfort, safety and health benefits",
+        "Production lines for heating pads, heated eye masks and other products use QC procedures and SOP manufacturing processes",
+        "Official page states all products hold CE, RoHS and 3C certifications",
+        "Official page says Flextherm series is FSA/HSA reimbursable in the US and trusted by 180M+ consumers",
+        "Official page refers to co-developed industry standards"
+      ]
+    },
+    {
+      "id": "contact-form",
+      "url": "https://flextherm.cn/h-col-102.html",
+      "httpStatus": 200,
+      "bytes": 111741,
+      "rawSha256": "bcb03c397e9d1bf38dbf0aeae10b7887956be8068307960e9c4849d1f522fca1",
+      "savedAtUtc": "2026-12-23T10:23:25.117Z",
+      "usedFor": [
+        "Role-based contact pattern and field hierarchy inspiration; PII intentionally excluded from public design copy"
+      ],
+      "publicFacts": [
+        "Official contact form fields shown: Name, Company Name, Email Address, Telephone, Application Information, Verification code"
+      ]
+    },
+    {
+      "id": "product-neck-shoulder",
+      "url": "https://flextherm.cn/sys-pd/59.html",
+      "httpStatus": 200,
+      "bytes": 75422,
+      "rawSha256": "d62bd3c64023fa70cc4feb3cf2d10919ed1365b20e51da29aeafbed29872741a",
+      "savedAtUtc": "2026-12-23T10:23:25.838Z",
+      "usedFor": [
+        "Product Detail artboard and featured Home product"
+      ],
+      "publicFacts": [
+        "Neck and Shoulder Heating Pad official price USD 39.99",
+        "Product Name: Heated Neck & Shoulder Pad; heating area Neck + Shoulder",
+        "Dual-Zone Heating (Neck Area + Middle Back Area), Carbon Nanotube Heating Film",
+        "Rated Power 10W; Power Supply 5V/2A; USB interface; compatible power bank source",
+        "3 adjustable levels, 45°C / 50°C / 55°C; Crystal Velvet; product size 19 x 22 cm"
+      ]
+    },
+    {
+      "id": "product-menstrual",
+      "url": "https://flextherm.cn/sys-pd/27.html",
+      "httpStatus": 200,
+      "bytes": 71929,
+      "rawSha256": "6930809ca0a0cba9b79ae04cdf6a97406041e9db11167195ca13d3102c130579",
+      "savedAtUtc": "2026-12-23T10:23:26.182Z",
+      "usedFor": [
+        "Menstrual Heating Pad card price verification"
+      ],
+      "publicFacts": [
+        "Menstrual Heating Pad official price USD 34.99",
+        "CNT heating material; five modes 45-50-55-60-65°C; Lycra laminated fabric"
+      ]
+    },
+    {
+      "id": "product-heated-vest",
+      "url": "https://flextherm.cn/sys-pd/68.html",
+      "httpStatus": 200,
+      "bytes": 72910,
+      "rawSha256": "dae17687279cb59f7fd750dc8cef1860ea4454c09304f0a8f790cddde75a3016",
+      "savedAtUtc": "2026-12-23T10:23:26.588Z",
+      "usedFor": [
+        "Heated Vest card price and technical context"
+      ],
+      "publicFacts": [
+        "Heated Vest official price USD 69.99",
+        "CNT heating film; three modes 45-50-55°C; sizes S/M/L/XL/2XL"
+      ]
+    },
+    {
+      "id": "product-heated-folding-pads",
+      "url": "https://flextherm.cn/sys-pd/70.html",
+      "httpStatus": 200,
+      "bytes": 70778,
+      "rawSha256": "04ff22c502286c9bf34728f3527ac5dd6f0c61a233eab5637702617482828dee",
+      "savedAtUtc": "2026-12-23T10:23:26.970Z",
+      "usedFor": [
+        "Heated Folding Pads card price and technical context"
+      ],
+      "publicFacts": [
+        "Heated Folding Pads official price USD 49.99",
+        "CNT heating film; three modes 45-50-55°C; Oxford fabric"
+      ]
+    }
+  ]
+}
