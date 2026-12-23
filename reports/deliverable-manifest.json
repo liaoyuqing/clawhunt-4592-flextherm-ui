@@ -10,6 +10,8 @@
   "preFigmaSerializationSha256": "57cef1d38495e618d2896853f85a11ce3c3a6b9979eb650fb08c28eba5882244",
   "figmaDesktopSavedAtLocal": "2026-12-23T19:28:24+08:00",
   "verificationDate": "2026-12-23",
+  "auditReportSha256": "4090233f688c1afb402cb9f5d8e7ab8366d991f1855573d1e9edcf249e89ed88",
+  "officialPageEvidenceSha256": "873986942bb1e9c3a2e5184528f4015d03a986c8e5d036bda9e65974f3376fe6",
   "screenshots": [
     {
       "path": "screenshots/figma-desktop-overview.png",

@@ -100,7 +100,7 @@ def main():
     pe_text = json.dumps(pages_ev, ensure_ascii=False)
     check('boenning.com' not in pe_text and '@' not in pe_text and not re.search(r'\+\d[\d ()-]{7,}\d', pe_text) and not re.search(r'(?i)(phone|telephone|tel)\s*[:=]\s*[+\d]', pe_text), 'page evidence is sanitized: no personal email, phone number or site footer contacts')
     check(all(len(p['publicFacts']) >= 1 and len(p['usedFor']) >= 1 for p in pe), 'each captured official page maps to its design usage and public facts')
-    # Guard against accidental regression to placeholder deliverables.
+    # Guard against accidental regression to retired SVG stand-ins.
     banned = ['design/pages/home.svg','design/pages/products.svg','design/components/button.svg']
     check(not any((ROOT / p).exists() for p in banned), 'old fictional SVG main-page deliverables are absent from current tree')
     print('')

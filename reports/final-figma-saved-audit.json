@@ -413,7 +413,7 @@
       },
       {
         "name": "Color/Neutral/Muted",
-        "description": "Supporting copy and placeholders.",
+        "description": "Supporting copy and secondary input hints.",
         "paint": {
           "type": "SOLID",
           "visible": true,

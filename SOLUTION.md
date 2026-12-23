@@ -1,14 +1,16 @@
 # #4592 FlexTherm 企业官网 UI 视觉设计 · 第 1 次返修交付说明
 
+**公开仓库（匿名实测可读）：** https://github.com/liaoyuqing/clawhunt-4592-flextherm-ui
+
 **交付状态：** 第 1 次平台返修的可验收原生设计源。此前仅有 SVG + tokens 的基线已撤出当前主交付；当前文件全集以 FlexTherm 真实官网为品牌与内容依据。
 
-![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](screenshots/figma-desktop-overview.png)
+![Figma Desktop 实际打开最终文件：六个网站画板图层、原生样式与组件集图标](https://raw.githubusercontent.com/liaoyuqing/clawhunt-4592-flextherm-ui/main/screenshots/figma-desktop-overview.png)
 
 ## 1. 先回应本轮 blocker
 
 | 客户要求 | 本轮实际交付 | 怎么核验 |
 | --- | --- | --- |
-| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
+| 真实可编辑的 Figma `.fig`，不是 SVG 等价物 | 已交付 [FlexTherm-Website-Rework.fig](https://raw.githubusercontent.com/liaoyuqing/clawhunt-4592-flextherm-ui/main/FlexTherm-Website-Rework.fig)。在真实 Figma Desktop 126.12.8 中作为本地文件打开、检查三个页面，并用 Save local copy 另存后作为最终文件。重读该最终文件仍为原生可编辑图层、TEXT、样式、组件与实例。 | 直接导入 Figma；底部的 SHA-256、审计报告与三张实际窗口截图。 |
 | 六个页面各一个画板 | `01 Website Screens` 页的顶层节点有且仅有 6 个 `FRAME`，5 个 1440 宽桌面画板 + 1 个 390 宽移动画板，每个都是完整页面。另两个 Figma Page 是 Foundations 与 Component Library，不是网页画板。 | 第 2 节；`reports/final-figma-saved-audit.json`。 |
 | 颜色、文字真正建成 Figma 样式 | 31 个可复用本地 Paint Styles、14 个本地 Text Styles；865/865 个 TEXT 节点均有真实文字样式 ID 和填色样式 ID，未解析引用为 0。 | 审计 `styles`、`textAudit`；Figma Assets 面板。 |
 | 按钮、输入框、卡片、导航、页脚等真正带状态变体质组件 | 7 个原生 `COMPONENT_SET`，共 34 个 `COMPONENT` 变体，均有变体属性；按钮、输入、卡片另有可编辑文字属性。页面放置 27 个真实 `INSTANCE`。 | 第 3 节；Components 截屏。 |
@@ -24,7 +26,7 @@
 | 02 Products & Services | 1440×3226 | 按官网品类重组的产品与服务页：过滤标签、9 个真实产品材质卡、服务与合作模块。 |
 | 03 Product Detail — Neck & Shoulder Heating Pad | 1440×3680 | 官网真实产品图的详情版式：面包屑、图库、名称和官方标价、双区加热卖点、生活方式故事、规格表、相关产品与询价入口。 |
 | 04 Technology & Applications | 1440×3378 | 材料到应用的技术叙事、板式示意、官网个人护理/家居/户外应用与共创路径。页面明示“illustrative application scenarios — not named customer case studies”。 |
-| 05 About & Contact | 1440×3960 | 官方 Logo 作为品牌锤点；公司定位与三项能力；公开认证/认可；QC、SOP 到集成的制造说明；角色化联系路径及真实表单组件实例。 |
+| 05 About & Contact | 1440×3960 | 官方 Logo 作为品牌锚点；公司定位与三项能力；公开认证/认可；QC、SOP 到集成的制造说明；角色化联系路径及真实表单组件实例。 |
 | 06 Home — Mobile | 390×3912 | 独立移动版式而非桌面缩放图：重排 hero、纵向图卡、2×2 证据、紧凑产品入口、技术章节、CTA 与移动页脚。 |
 
 视觉系统以暖纸色/炭黑为基底，Ember 暖橙作为行动与温度强调，Cyan/Cobalt/Violet 用于材料科技与深色章节，沿用官网冷暖对照的护理科技品牌气质。字体为 Inter；大标题使用紧凑字距建立专业感，深色技术章节用原生渐变与几何示意表达 CNT 膜，而非假产品图。
@@ -74,7 +76,7 @@
 1. **先定字体与字阶。** 中文正文/标题采用可商用且字重完整的中文无衬线（如 Noto Sans SC / Source Han Sans SC 的客户端可用版本），CNT、OEM/ODM、CE/RoHS、USD 与型号保留拉丁字母 Inter 或等价技术无衬线；中文标题行高比英文 Display/H1 约放 8–12%，字距由英文的大负字距改为近 0，中文标签不做 +2.4 宽字距；正文中文行高建议约 1.7，避免英文 Body 的 1.625 直接套用产生拥挤。
 2. **导航与 hero。** 官网 `/cn/` 及中文栏目名称作为最终标签依据；桌面导航保持 Logo 左、栏目居中、CTA 右的骨架，中文栏目通常仅 2–4 字，需适当留白而非拉宽字间距。Hero 三行英文可改为两行中文主标题 + 一行副标题，保持左侧文案与右侧真实暖光图的 12 栏分割；关键词可换色，禁止为塞满行宽而压缩字号。
 3. **产品卡与详情。** 产品名按官网中文名，不以直译替代；卡片保持 3×3 桌面和单列移动，短标题最多两行，超出用中文信息层级重排，不缩小到难读。详情页面价保留 USD 并沿用中文站实际币种/价格口径；规格表的英文参数值保留数字与单位一下标，中文标签左对齐，长参数换行不截断。
-4. **技术与应用/关于/联系。** 深色 CNT 章节保持核心技术词的中英对照，首次出现给中文释义；四项应用卡中文标题≤8字、说明 2–3 行，保留“应用场景非客户案例”的中文声明。公司主张、认证缩写、角色联系路径与表单提示需业务/法务最终本地化；表单 Placeholder 不照抄英文，隐私同意文案用中文正式版，无真实后端时持续标注为设计稿。
+4. **技术与应用/关于/联系。** 深色 CNT 章节保持核心技术词的中英对照，首次出现给中文释义；四项应用卡中文标题≤8字、说明 2–3 行，保留“应用场景非客户案例”的中文声明。公司主张、认证缩写、角色联系路径与表单提示需业务/法务最终本地化；输入提示不照抄英文，隐私同意文案用中文正式版，无真实后端时持续标注为设计稿。
 5. **移动端中文重排。** 390 宽页边距不变，高标题改两行、正文按语义断行；2×2 证据块中文标签可降一行，产品卡用横向/紧凑布局防挤字；底部 CTA 全宽按钮保持 48 高以上触控区域，字号不随视口无限缩小。对中文细笔画在暖纸底上适当提高字重或对比，逐页检查标点避头尾、孤字和溢出。
 
 ## 7. 交付边界与使用建议
